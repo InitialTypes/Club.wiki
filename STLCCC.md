@@ -1,0 +1,35 @@
+# Simply-typed lambda calculus and cartesian closed categories
+
+## Part 1: Lambda-calculus
+
+- Recapitulation of simply-typed lambda-calculus (STLC)
+- Explicit substitutions
+- Equational theory for STLC with explicit substitutions
+- Nameless presentation (de Bruijn style)
+- Agda-implementation of STLC
+
+## Part 2: Categories
+
+- Categories: basic definition
+- Cartesian closed categories (CCCs)
+  * Unit type (terminal object)
+  * Product type (product object)
+  * Function type (exponential object)
+- The internal language of CCCs
+- Agda-implementation of this internal language
+
+## Part 3: The connection
+
+- Interpreting STLC in CCCs
+- STLC with products
+- Implementing the internal language of CCCs in STLC with products
+
+## Literature
+
+Reading on this lecture:
+- Wikipedia, [Curry-Howard-Lambek-Correspondence](https://en.wikipedia.org/wiki/Curry%E2%80%93Howard_correspondence#Curry.E2.80.93Howard.E2.80.93Lambek_correspondence)
+- Andreas Abel, [Lambda-Kalkül](http://www.cse.chalmers.se/~abela/lambda.pdf), Kapitel 7 (7.0, 7.3, 7.4) und 9 (9.0, 9.1, 9.3, 9.4) (in German)
+
+Further reading on lambda calculus:
+- Peter Selinger, [Lecture Notes on the Lambda Calculus](http://www.mathstat.dal.ca/~selinger/papers/lambdanotes.pdf)
+- Ralph Loader [Notes on Simply Typed Lambda Calculus](http://www.lfcs.inf.ed.ac.uk/reports/98/ECS-LFCS-98-381/ECS-LFCS-98-381.pdf)
