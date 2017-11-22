@@ -13,8 +13,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 8103
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
-- Curry-Howard-Lambek
-- STLC and CCCs in Agda (Andreas)
+- Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (Andreas)
 - Normalization
 - Logical Relations
 - Parametricity
