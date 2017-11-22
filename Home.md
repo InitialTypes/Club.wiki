@@ -10,8 +10,6 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 8103
 | 07 Dec | ? | ? |
 | 14 Dec | ? | ? |
 
-[[Simply-typed lambda calculus and cartesian closed categories|STLCCC]]
-
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
