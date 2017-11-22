@@ -1,5 +1,7 @@
 # Simply-typed lambda calculus and cartesian closed categories
 
+Lecture scheduled for Thu, 29 Nov 2017.
+
 ## Part 1: Lambda-calculus
 
 - Recapitulation of simply-typed lambda-calculus (STLC)
