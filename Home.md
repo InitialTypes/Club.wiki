@@ -26,7 +26,7 @@ Topic collection from first brain storming session 2017-11-22:
 - Cubical type theory
 - Foundations of mathematics
   * Set theory
-  * Type theory
+  * Type theory (calculus of constructions - invite Thierry)
   * Category theory
 - What is "computational content"?
   * Models using computable functions
