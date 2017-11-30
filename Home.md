@@ -1,13 +1,13 @@
-# Initial Types Club 
+# Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, room EDIT 8103
+Meetings are Thursdays, 16.00 - 17.30, room EDIT ~~8103~~ 3364
 
 ## Schedule 2017
 
 | Date | Leader | Topic |
 |---|---|---|
-| 30 Nov | Andreas | [[Simply-typed lambda calculus and cartesian closed categories\|STLCCC]] |
-| 07 Dec | ? | ? |
+| 30 Nov | Andreas | [[From simply-typed lambda calculus to cartesian closed categories\|STLCCC]] |
+| 07 Dec | Andreas | [[Cartesian closed categories\|STLCCC]] |
 | 14 Dec | ? | ? |
 
 ## Topics and suggestions
