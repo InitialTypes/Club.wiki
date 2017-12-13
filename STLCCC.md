@@ -26,6 +26,10 @@ Lecture scheduled for Thu, 29 Nov 2017.
 - STLC with products
 - Implementing the internal language of CCCs in STLC with products
 
+## Exercises
+
+[Exercises](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
+
 ## Literature
 
 Reading on this lecture:
