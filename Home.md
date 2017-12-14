@@ -54,3 +54,4 @@ Topic collection from first brain storming session 2017-11-22:
 - Intuitionistic vs. classical logic
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
+- Functors, natural transformations, F-algebras, inductive types and folds.
