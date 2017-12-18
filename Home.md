@@ -1,16 +1,6 @@
 # Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, room EDIT ~~8103~~ 3364
-
-## Schedule 2017
-
-| Date | Leader | Topic |
-|---|---|---|
-| 30 Nov | Andreas | [[From simply-typed lambda calculus to cartesian closed categories\|STLCCC]] |
-| 07 Dec | Andreas | [[Cartesian closed categories\|STLCCC]] |
-| 14 Dec | Andreas | Exercises around STL and CCC (on paper and/or in Agda) |
-
-To celebrate the end of the term, we meet afterwards in the [Rotary Pub](http://www.rotarypub.se) which opens 7pm.
+Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364
 
 ## Schedule 2018
 
@@ -55,3 +45,7 @@ Topic collection from first brain storming session 2017-11-22:
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
 - Functors, natural transformations, F-algebras, inductive types and folds.
+
+## Previous schedules
+
+- [[2017|Schedule.2017]]
