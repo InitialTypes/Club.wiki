@@ -1,6 +1,6 @@
 # Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364
+Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 
 ## Schedule 2018
 
@@ -10,7 +10,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364
 | 18 Jan | ? | ? | |
 | 25 Jan | ? | ? | |
 | 01 Feb | ? | ? | Agda meeting in Budapest |
-| 08 Feb | ? | ? | |
+| 08 Feb | ? | ? | room EDIT 8103 |
 | 15 Feb | ? | ? | Studentkårens dag |
 | 22 Feb | ? | ? | |
 | 01 Mar | ? | ? | |
