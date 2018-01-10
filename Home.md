@@ -21,7 +21,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 (yes = interested, maybe = indifferent, no = less interested.)
 
 Results of the voting:
-[[http://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_polularity_chart]]
+[[https://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_polularity_chart]]
 
 ## Topics and suggestions
 
