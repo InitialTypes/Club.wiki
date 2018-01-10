@@ -6,7 +6,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
-| 11 Jan | ? | ? | Exam week LP2, POPL 18 |
+| 11 Jan | Andreas | Planning, exercises ctd. | Exam week LP2, POPL 18 |
 | 18 Jan | ? | ? | |
 | 25 Jan | ? | ? | |
 | 01 Feb | ? | ? | Agda meeting in Budapest |
@@ -45,6 +45,8 @@ Topic collection from first brain storming session 2017-11-22:
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
 - Functors, natural transformations, F-algebras, inductive types and folds.
+
+[[http://github.com/InitialTypes/Club/blob/master/img/Poll2017.png|alt=topic polularity chart]]
 
 ## Previous schedules
 
