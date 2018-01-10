@@ -20,6 +20,9 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 [Please vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
 (yes = interested, maybe = indifferent, no = less interested.)
 
+Results of the voting:
+[[http://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_polularity_chart]]
+
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
@@ -45,8 +48,6 @@ Topic collection from first brain storming session 2017-11-22:
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
 - Functors, natural transformations, F-algebras, inductive types and folds.
-
-[[http://github.com/InitialTypes/Club/blob/master/img/Poll2017.png|alt=topic polularity chart]]
 
 ## Previous schedules
 
