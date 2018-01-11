@@ -12,8 +12,8 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 | 01 Feb | Short presentations? | ? | Agda meeting in Budapest (Max opens the room!) |
 | 08 Feb | Ulf? | ? | room EDIT 8103 |
 | 15 Feb | Jesper | Unification, exercises | Studentkårens dag, Andreas away |
-| 22 Feb | Konstantinos | CwFs, exercises | Lambda Days (Krakow) |
-| 01 Mar | Andreas | Normalization, exercises | |
+| 22 Feb | Andreas | Normalization, exercises | Lambda Days (Krakow) |
+| 01 Mar | Konstantinos | CwFs, exercises | |
 | 08 Mar | Nachi, Frederik | Equality issues when formalizing categories in Agda | |
 | 15 Mar | Short presentations? | ? | Exam week LP3 |
 
