@@ -9,19 +9,19 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 | 11 Jan | Andreas | Planning, exercises ctd. | Exam week LP2, POPL 18 |
 | 18 Jan | Andrea  | Cubical Agda tutorial, exercises| |
 | 25 Jan | Sandro? | ? | |
-| 01 Feb | Short presentations? | ? | Agda meeting in Budapest (Max opens the room!) |
-| 08 Feb | Ulf? | ? | room EDIT 8103 |
+| 01 Feb | ? | Short presentations? | Agda meeting in Budapest (Max opens the room!) |
+| 08 Feb | Matthias Olsson | Constructive set theory | room EDIT 8103 |
 | 15 Feb | Jesper | Unification, exercises | Studentkårens dag, Andreas away |
 | 22 Feb | Andreas | Normalization, exercises | Lambda Days (Krakow) |
 | 01 Mar | Konstantinos | CwFs, exercises | |
 | 08 Mar | Nachi, Frederik | Equality issues when formalizing categories in Agda | |
-| 15 Mar | Short presentations? | ? | Exam week LP3 |
+| 15 Mar | Ulf? / Short presentations? | ? | Exam week LP3 |
 
-[Please vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
+December 2017: [vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
 (yes = interested, maybe = indifferent, no = less interested.)
 
 Results of the voting:
-[[https://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_polularity_chart]]
+[[https://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_popularity_chart]]
 
 ## Topics and suggestions
 
