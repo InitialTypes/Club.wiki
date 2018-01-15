@@ -19,8 +19,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 
 December 2017: [vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
 (yes = interested, maybe = indifferent, no = less interested.)
-
-Results of the voting:
+Results (green = yes, yellow = maybe):
 [[https://github.com/InitialTypes/Club/blob/master/img/Poll2017.png | alt=topic_popularity_chart]]
 
 ## Topics and suggestions
