@@ -10,7 +10,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 | 18 Jan | Andrea  | Cubical Agda tutorial, exercises | |
 | 25 Jan | ? | Short presentations? | Sandro in Paris |
 | 01 Feb | Sandro | Categories: Functors etc. | Agda meeting in Budapest (Max opens the room!) |
-| 08 Feb | Matthias Olsson | Constructive set theory | room EDIT 8103 |
+| 08 Feb | Matthias Olsson | Set theory (ZFC) | room EDIT 8103 |
 | 15 Feb | Jesper | Unification, exercises | Studentkårens dag, Andreas away |
 | 22 Feb | Andreas | Normalization, exercises | Lambda Days (Krakow) |
 | 01 Mar | Konstantinos | CwFs, exercises | |
