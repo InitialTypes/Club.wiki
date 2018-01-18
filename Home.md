@@ -8,7 +8,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 |---|---|---|---|
 | 11 Jan | Andreas | Planning, exercises ctd. | Exam week LP2, POPL 18 |
 | 18 Jan | Andrea  | Cubical Agda tutorial, exercises | |
-| 25 Jan | ? | Short presentations? | Sandro in Paris |
+| 25 Jan | Frederik R, Jannis, Matthías, Nachi, Sólrún  | Short presentations | (Away: Sandro, Andrea, Frederik HI) |
 | 01 Feb | Sandro | Categories: Functors etc. | Agda meeting in Budapest (Max opens the room!) |
 | 08 Feb | Matthias Olsson | Set theory (ZFC) | room EDIT 8103 |
 | 15 Feb | Jesper | Unification, exercises | Studentkårens dag, Andreas away |
