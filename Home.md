@@ -4,6 +4,37 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 
 ## Schedule 2018
 
+LP4:
+
+| Date | Leader | Topic | Remark |
+|---|---|---|---|
+| 22 Mar | Konstantinos | Dependent type theory: judgements and rules | absent: AA,SS |
+| 29 Mar | Frederik HI | Proofs in Homotopy Type Theory | Thu before Easter; absent: AA |
+| 5 Apr  | Andreas | Logical relations, normalization | |
+| 12 Apr | Sandro  | Pure type systems | Department day |
+| 19 Apr | Thierry? | | absent: AA |
+| 26 Apr | | | absent: AA? |
+| 3 May  | | | |
+| 10 May | --- | --- | Ascension day
+| 17 May | Frederik HI | Univalent categories | |
+| 24 May | | | absent: AA |
+| 31 May | | | absent: AA? |
+| 7 Jun  | | | |
+
+Topics:
+* Logical framework and higher-order abstract syntax (Twelf)
+* Dependent type theory (mathematical presentation, judgements and rules) (Konstantinos)
+* Logical relations and normalization for dependent types (Andreas)
+* Pure type systems and the lambda-cube, (im)predicativity
+* Categories: natural transformations, algebras, presheaves
+* Frederik HI's master thesis: Univalent categories
+* Syntax and semantics of inductive data types / sized types
+* Motivations for HoTT and Univalent foundations (Thierry?)
+* Tree automata (Frederik R)
+* Reflection in Agda (Ulf?)
+
+LP3:
+
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 11 Jan | Andreas | Planning, exercises ctd. | Exam week LP2, POPL 18 |
@@ -15,7 +46,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 | 22 Feb | Andreas | Normalization, exercises | Lambda Days (Krakow) |
 | 01 Mar | Konstantinos | CwFs, exercises | |
 | 08 Mar | Nachi, Frederik | Equality issues when formalizing categories in Agda | |
-| 15 Mar | Ulf? / Short presentations? | ? | Exam week LP3 |
+| 15 Mar | Andreas | Planning LP4 | Exam week LP3 |
 
 December 2017: [vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
 (yes = interested, maybe = indifferent, no = less interested.)
@@ -47,6 +78,7 @@ Topic collection from first brain storming session 2017-11-22:
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
 - Functors, natural transformations, F-algebras, inductive types and folds.
+- Tree automata (Folkmar could give a lecture)
 
 ## Previous schedules
 
