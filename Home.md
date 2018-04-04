@@ -13,11 +13,11 @@ LP4:
 | 5 Apr  | Andreas | Logical relations, normalization | |
 | 12 Apr | Sandro  | Pure type systems | Department day |
 | 19 Apr | Thierry? | | absent: AA |
-| 26 Apr | | | absent: AA? |
+| 26 Apr | | | absent: AA |
 | 3 May  | | | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |
-| 24 May | | | absent: AA |
+| 24 May | | | Room: EDIT 8103; absent: AA |
 | 31 May | | | absent: AA? |
 | 7 Jun  | | | |
 
@@ -32,6 +32,7 @@ Topics:
 * Motivations for HoTT and Univalent foundations (Thierry?)
 * Tree automata (Frederik R)
 * Reflection in Agda (Ulf?)
+* Contributing to agda/agda and agda/std-lib
 
 LP3:
 
