@@ -11,7 +11,7 @@ LP4:
 | 22 Mar | Konstantinos | Dependent type theory: judgements and rules | absent: AA,SS |
 | 29 Mar | Frederik HI | Proofs in Homotopy Type Theory | Thu before Easter; absent: AA |
 | 5 Apr  | Andreas | Logical relations, normalization | |
-| 12 Apr | Sandro  | Pure type systems | Department day |
+| 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
 | 19 Apr | Thierry? | | absent: AA |
 | 26 Apr | | | absent: AA |
 | 3 May  | | | |
