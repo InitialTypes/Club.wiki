@@ -13,7 +13,7 @@ LP4:
 | 5 Apr  | Andreas | Logical relations, normalization | |
 | 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
 | 19 Apr | Thierry? | | absent: AA |
-| 26 Apr | | | absent: AA |
+| 26 Apr | Sandro  | More on [[PTSs\|Pure-Type-Systems-(PTS)]] | absent: AA |
 | 3 May  | Jesper | The Agda's New Sorts: a pure type system with universe polymorphism | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |
