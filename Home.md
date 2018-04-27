@@ -14,7 +14,7 @@ LP4:
 | 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
 | 19 Apr | Thierry? | | absent: AA |
 | 26 Apr | | | absent: AA |
-| 3 May  | | | |
+| 3 May  | Jesper | The Agda's New Sorts: a pure type system with universe polymorphism | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |
 | 24 May | | | Room: EDIT 8103; absent: AA |
