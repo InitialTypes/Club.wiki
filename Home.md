@@ -19,7 +19,7 @@ LP4:
 | 17 May | Frederik HI | Univalent categories | |
 | 24 May | | | Room: EDIT 8103; absent: AA |
 | 31 May | | | absent: AA? |
-| 7 Jun  | | | |
+| 7 Jun  | | | [Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII)  |
 
 Topics:
 * Logical framework and higher-order abstract syntax (Twelf)
