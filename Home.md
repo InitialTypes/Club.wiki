@@ -19,7 +19,7 @@ LP4:
 | 17 May | Frederik HI | Univalent categories | |
 | 24 May | | | Room: EDIT 8103; absent: AA |
 | 31 May | | Karin Wibergh: The Agda refactoring tool project (short presentation) | absent: AA? |
-| 7 Jun  | | ITCxAIM | Joint talk with the [27th Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII) ? |
+| 7 Jun  | Pierre | MSc: Actors formalized in Agda | [27th Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII) ? |
 
 
 Topics:
