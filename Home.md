@@ -17,8 +17,8 @@ LP4:
 | 3 May  | Jesper | The Agda's New Sorts: a pure type system with universe polymorphism | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |
-| 24 May | | | Room: EDIT 8103; absent: AA |
-| 31 May | | Karin Wibergh: The Agda refactoring tool project (short presentation) | absent: AA? |
+| 24 May | David | Presheaf models of dependent type theory | Room: EDIT 8103; absent: AA |
+| 31 May | | Karin Wibergh: The Agda refactoring tool project (short presentation) | absent: AA |
 | 7 Jun  | Pierre | MSc: Actors formalized in Agda | [27th Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII) ? |
 
 
