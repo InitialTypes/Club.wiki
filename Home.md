@@ -36,6 +36,13 @@ Topics:
 * Reflection in Agda (Ulf?)
 * Contributing to agda/agda and agda/std-lib
 
+New topics added on 31/05/2018:
+* Kripke semantics (Jesper, following Aaron Stump's Agda book)
+* Initiality of CwF in cubical Agda (Andreas)
+* Higher inductive types (Andrea?)
+* Models of type theory (set models, CwF's, contextual categories, ...)
+* Topoi (David)
+
 LP3:
 
 | Date | Leader | Topic | Remark |
