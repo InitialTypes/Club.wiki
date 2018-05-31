@@ -42,6 +42,7 @@ New topics added on 31/05/2018:
 * Higher inductive types (Andrea?)
 * Models of type theory (set models, CwF's, contextual categories, ...)
 * Topoi (David)
+* Higher-order unification (Victor?)
 
 LP3:
 
