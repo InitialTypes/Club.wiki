@@ -7,7 +7,7 @@ Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 LP1/2:
 
 EDIT 3364 booked 30 August - 20 December.
-Exceptions: EDIT 8103 on 13 Sep and 15 Nov.
+Exceptions: EDIT 8103 on 30 Aug, 13 Sep and 15 Nov.
 
 
 LP4:
