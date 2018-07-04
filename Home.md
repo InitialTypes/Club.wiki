@@ -18,15 +18,19 @@ LP4:
 | 29 Mar | Frederik HI | Proofs in Homotopy Type Theory | Thu before Easter; absent: AA |
 | 5 Apr  | Andreas | Logical relations, normalization | |
 | 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
-| 19 Apr | Thierry? | | absent: AA |
+| 19 Apr | ---     | --- | absent: AA |
 | 26 Apr | Sandro  | More on [[PTSs\|Pure-Type-Systems-(PTS)]] | absent: AA |
 | 3 May  | Jesper | The Agda's New Sorts: a pure type system with universe polymorphism | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |
 | 24 May | David | Presheaf models of dependent type theory | Room: EDIT 8103; absent: AA |
-| 31 May | | Karin Wibergh: The Agda refactoring tool project (short presentation) | absent: AA |
+| 31 May | Karin Wibergh | The Agda refactoring tool project (short presentation) | absent: AA |
 | 7 Jun  | Pierre | MSc: Actors formalized in Agda | [27th Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII) ? |
-| 14 Jun  | Frederik R | Tree Automata | |
+| 14 Jun | Frederik R | Tree Automata | |
+| 21 Jun | ---        | --- | --- |
+| 28 Jun | Jesper     | Vectors are Records, Too! ([abstract](https://jesper.sikanda.be/files/vectors-are-records-too.pdf), [slides](https://jesper.sikanda.be/files/TYPES2018-presentation.pdf)) | |
+| 5 Jul  | ---        | --- | --- |
+| 12 Jul | David      | Models of dependent type theory and the univalence axiom | |
 
 
 Topics:
