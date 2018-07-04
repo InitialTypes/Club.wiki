@@ -32,28 +32,6 @@ LP4:
 | 5 Jul  | ---        | --- | --- |
 | 12 Jul | David      | Models of dependent type theory and the univalence axiom | |
 
-
-Topics:
-* Logical framework and higher-order abstract syntax (Twelf)
-* Dependent type theory (mathematical presentation, judgements and rules) (Konstantinos)
-* Logical relations and normalization for dependent types (Andreas)
-* Pure type systems and the lambda-cube, (im)predicativity
-* Categories: natural transformations, algebras, presheaves
-* Frederik HI's master thesis: Univalent categories
-* Syntax and semantics of inductive data types / sized types
-* Motivations for HoTT and Univalent foundations (Thierry?)
-* Tree automata (Frederik R)
-* Reflection in Agda (Ulf?)
-* Contributing to agda/agda and agda/std-lib
-
-New topics added on 31/05/2018:
-* Kripke semantics (Jesper, following Aaron Stump's Agda book)
-* Initiality of CwF in cubical Agda (Andreas)
-* Higher inductive types (Andrea?)
-* Models of type theory (set models, CwF's, contextual categories, ...)
-* Topoi (David)
-* Higher-order unification (Victor?)
-
 LP3:
 
 | Date | Leader | Topic | Remark |
@@ -77,17 +55,17 @@ Results (green = yes, yellow = maybe):
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
-- Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (Andreas)
-- Normalization
-- Logical Relations
+- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (Andreas)~~
+- ~~Normalization~~
+- ~~Logical Relations~~
 - Parametricity
 - Moggi's Computational Lambda Calculus and Monads
 - How to formalize stuff in Agda
 - Session types
 - (Categorical) models of type theory
-- Internal type theory (Categories with Families)
-- Homotopy type theory
-- Cubical type theory
+- ~~Internal type theory (Categories with Families)~~
+- ~~Homotopy type theory~~
+- ~~Cubical type theory~~
 - Foundations of mathematics
   * Set theory
   * Type theory (calculus of constructions - invite Thierry)
@@ -98,8 +76,27 @@ Topic collection from first brain storming session 2017-11-22:
 - Intuitionistic vs. classical logic
 - Reflection in Agda (invite Ulf)
 - How to write a paper with literal Agda
-- Functors, natural transformations, F-algebras, inductive types and folds.
-- Tree automata (Folkmar could give a lecture)
+- ~~Functors, natural transformations, F-algebras, inductive types and folds.~~
+- ~~Tree automata (Folkmar could give a lecture)~~
+
+New topics added on 15/03/2018:
+* Logical framework and higher-order abstract syntax (Twelf)
+* ~~Dependent type theory (mathematical presentation, judgements and rules) (Konstantinos)~~
+* ~~Logical relations and normalization for dependent types (Andreas)~~
+* ~~Pure type systems and the lambda-cube, (im)predicativity~~
+* ~~Categories: presheaves~~
+* ~~Frederik HI's master thesis: Univalent categories~~
+* Syntax and semantics of inductive data types / sized types
+* Motivations for HoTT and Univalent foundations (Thierry?)
+* Contributing to agda/agda and agda/agda-stdlib
+
+New topics added on 31/05/2018:
+* Kripke semantics (Jesper, following Aaron Stump's Agda book)
+* Initiality of CwF in cubical Agda (Andreas K)
+* Higher inductive types (Andrea?)
+* Models of type theory (set models, CwF's, contextual categories, ...)
+* Topoi (David)
+* Higher-order unification (Víctor?)
 
 ## Previous schedules
 
