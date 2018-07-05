@@ -32,7 +32,7 @@ LP4:
 | 5 Jul  | ---        | --- | --- |
 | 12 Jul | David      | Models of dependent type theory and the univalence axiom | at *3pm* in EDIT 8103 |
 | 19 Jul | Andreas?   | Kripke models of intuitionistic propositional logic (?) | BBQ/Pub after meeting |
-| 30 Aug | Frederik?  | Theorems for free / parametricity (?) | BBQ/Pub after meeting |
+| 30 Aug | Frederik?  | Theorems for free / parametricity (?) | |
 
 LP3:
 
