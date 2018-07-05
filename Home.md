@@ -30,7 +30,7 @@ LP4:
 | 21 Jun | ---        | --- | --- |
 | 28 Jun | Jesper     | Vectors are Records, Too! ([abstract](https://jesper.sikanda.be/files/vectors-are-records-too.pdf), [slides](https://jesper.sikanda.be/files/TYPES2018-presentation.pdf)) | |
 | 5 Jul  | ---        | --- | --- |
-| 12 Jul | David      | Models of dependent type theory and the univalence axiom | |
+| 12 Jul | David      | Models of dependent type theory and the univalence axiom | at *3pm* in EDIT 8103 |
 
 LP3:
 
