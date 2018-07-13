@@ -16,7 +16,7 @@ LP4:
 |---|---|---|---|
 | 22 Mar | Konstantinos | Dependent type theory: judgements and rules | absent: AA,SS |
 | 29 Mar | Frederik HI | Proofs in Homotopy Type Theory | Thu before Easter; absent: AA |
-| 5 Apr  | Andreas | Logical relations, normalization | |
+| 5 Apr  | AA      | Logical relations, normalization | |
 | 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
 | 19 Apr | ---     | --- | absent: AA |
 | 26 Apr | Sandro  | More on [[PTSs\|Pure-Type-Systems-(PTS)]] | absent: AA |
@@ -26,28 +26,28 @@ LP4:
 | 24 May | David | Presheaf models of dependent type theory | Room: EDIT 8103; absent: AA |
 | 31 May | Karin Wibergh | The Agda refactoring tool project (short presentation) | absent: AA |
 | 7 Jun  | Pierre | MSc: Actors formalized in Agda | [27th Agda meeting](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Main.AIMXXVII) ? |
-| 14 Jun | Frederik R | Tree Automata | |
+| 14 Jun | Folkmar    | Tree Automata | |
 | 21 Jun | ---        | --- | --- |
 | 28 Jun | Jesper     | Vectors are Records, Too! ([abstract](https://jesper.sikanda.be/files/vectors-are-records-too.pdf), [slides](https://jesper.sikanda.be/files/TYPES2018-presentation.pdf)) | |
 | 5 Jul  | ---        | --- | --- |
 | 12 Jul | David      | Models of dependent type theory and the univalence axiom | at *3pm* in EDIT 8103 |
-| 19 Jul | Andreas?   | Kripke models of intuitionistic propositional logic (?) | BBQ/Pub after meeting |
+| 19 Jul | AA?        | Kripke models of intuitionistic propositional logic (?) | BBQ/Pub after meeting |
 | 30 Aug | Frederik?  | Theorems for free / parametricity (?) | |
 
 LP3:
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
-| 11 Jan | Andreas | Planning, exercises ctd. | Exam week LP2, POPL 18 |
+| 11 Jan | AA      | Planning, exercises ctd. | Exam week LP2, POPL 18 |
 | 18 Jan | Andrea  | Cubical Agda tutorial, exercises | |
-| 25 Jan | Frederik R, Jannis, Matthías, Nachi, Sólrún  | Short presentations | (Away: Sandro, Andrea, Frederik HI) |
+| 25 Jan | Folkmar, Jannis, Matthías, Nachi, Sólrún | Short presentations | (Away: Sandro, Andrea, Frederik HI) |
 | 01 Feb | Sandro | Categories: Functors etc. | Agda meeting in Budapest (Max opens the room!) |
 | 08 Feb | Matthias Olsson | Set theory (ZFC) | room EDIT 8103 |
-| 15 Feb | Jesper | Unification, exercises | Studentkårens dag, Andreas away |
-| 22 Feb | Andreas | Normalization, exercises | Lambda Days (Krakow) |
+| 15 Feb | Jesper | Unification, exercises | Studentkårens dag, AA away |
+| 22 Feb | AA     | Normalization, exercises | Lambda Days (Krakow) |
 | 01 Mar | Konstantinos | CwFs, exercises | |
-| 08 Mar | Nachi, Frederik | Equality issues when formalizing categories in Agda | |
-| 15 Mar | Andreas | Planning LP4 | Exam week LP3 |
+| 08 Mar | Nachi, Frederik HI | Equality issues when formalizing categories in Agda | |
+| 15 Mar | AA | Planning LP4 | Exam week LP3 |
 
 December 2017: [vote](https://framadate.org/UaomrHR9HYgeyHLt) on the suggested topics
 (yes = interested, maybe = indifferent, no = less interested.)
@@ -57,7 +57,7 @@ Results (green = yes, yellow = maybe):
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
-- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (Andreas)~~
+- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (AA)~~
 - ~~Normalization~~
 - ~~Logical Relations~~
 - Parametricity
@@ -84,7 +84,7 @@ Topic collection from first brain storming session 2017-11-22:
 New topics added on 15/03/2018:
 * Logical framework and higher-order abstract syntax (Twelf)
 * ~~Dependent type theory (mathematical presentation, judgements and rules) (Konstantinos)~~
-* ~~Logical relations and normalization for dependent types (Andreas)~~
+* ~~Logical relations and normalization for dependent types (AA)~~
 * ~~Pure type systems and the lambda-cube, (im)predicativity~~
 * ~~Categories: presheaves~~
 * ~~Frederik HI's master thesis: Univalent categories~~
