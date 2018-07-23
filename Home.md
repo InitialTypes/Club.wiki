@@ -31,7 +31,7 @@ LP4:
 | 28 Jun | Jesper     | Vectors are Records, Too! ([abstract](https://jesper.sikanda.be/files/vectors-are-records-too.pdf), [slides](https://jesper.sikanda.be/files/TYPES2018-presentation.pdf)) | |
 | 5 Jul  | ---        | --- | --- |
 | 12 Jul | David      | Models of dependent type theory and the univalence axiom | at *3pm* in EDIT 8103 |
-| 19 Jul | AA?        | Kripke models of intuitionistic propositional logic (?) | BBQ/Pub after meeting |
+| 19 Jul | Andreas    | [Kripke models of intuitionistic propositional logic](https://github.com/andreasabel/ipl) | BBQ after meeting |
 | 30 Aug | Frederik?  | Theorems for free / parametricity (?) | |
 
 LP3:
