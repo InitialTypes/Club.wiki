@@ -15,7 +15,7 @@ LP1/2 (Sep-Dec 2018):
 | 20 Sep | | | EDIT 3364 as usual |
 | 27 Sep | | |
 | 04 Oct | | |
-| 11 Oct | | |
+| 11 Oct | | | Room "Analysen" (EDIT 3xxx)
 | 18 Oct | | |
 | 25 Oct | | |
 | 01 Nov | | |
