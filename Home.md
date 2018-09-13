@@ -14,18 +14,18 @@ LP1/2 (Sep-Dec 2018):
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 13 Sep | AA | Planning | EDIT 8103 |
-| 20 Sep | | | EDIT 3364 as usual |
-| 27 Sep | | |
-| 04 Oct | | |
-| 11 Oct | | | Room "Analysen" (EDIT 3xxx)
-| 18 Oct | | |
+| 20 Sep | Jannis | The Yoneda Embedding | EDIT 3364 as usual |
+| 27 Sep | | ICFP livestreaming | ICFP |
+| 04 Oct | Sandro | Formal biology + categorical semantics |
+| 11 Oct | Jesper | Inductive/coinductive types | Room "Analysen" (EDIT 3xxx)
+| 18 Oct | | (break?) | Agda meeting in Nottingham
 | 25 Oct | | |
-| 01 Nov | | |
+| 01 Nov | | | absent: JC
 | 08 Nov | | |
 | 15 Nov | | | EDIT 8103 |
 | 22 Nov | | |
-| 29 Nov | | |
-| 06 Dec | | |
+| 29 Nov | Matti | Type-driven conditional compilation |
+| 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) |
 | 13 Dec | | |
 | 20 Dec | | |
 
@@ -52,7 +52,7 @@ Topic collection from first brain storming session 2017-11-22:
   * Realizability models
 - Intuitionistic vs. classical logic
 - Reflection in Agda (invite Ulf)
-- How to write a paper with literal Agda
+- How to write a paper with literate Agda
 - ~~Functors, natural transformations, F-algebras, inductive types and folds.~~
 - ~~Tree automata (Folkmar gave a lecture)~~
 
@@ -75,6 +75,16 @@ New topics added on 31/05/2018:
 * Topoi (David)
 * Higher-order unification (Víctor?)
 * The Yoneda Embedding, Adjoints (Jannis)
+
+New topics on 13/09/2018:
+* Formal biology (Sandro)
+* Inductive and coinductive types, (co)pattern matching (Jesper)
+* Models of type theory (invite Christian?)
+* Type intervals and subtyping (Sandro)
+* Polarities in type theory (Sandro or Andreas A)
+* Sized types: practice/tutorial + theory (in that order (according to Sandro)) (Andreas or Andrea)
+* Beta-eta equality for coproducts and the empty type (Andreas?)
+
 
 ## Previous schedules
 
