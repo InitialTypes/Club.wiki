@@ -2,6 +2,8 @@
 
 Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
 
+Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
+
 ## Academic year 2018/19
 
 LP1/2 (Sep-Dec 2018):
