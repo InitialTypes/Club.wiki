@@ -15,7 +15,7 @@ LP1/2 (Sep-Dec 2018):
 |---|---|---|---|
 | 13 Sep | AA | Planning | EDIT 8103 |
 | 20 Sep | Jannis | The Yoneda Embedding | EDIT 3364 as usual |
-| 27 Sep | | ICFP livestreaming | ICFP |
+| 27 Sep | | Yoneda exercises and more | EDIT 3364; ICFP |
 | 04 Oct | Sandro | Formal biology + categorical semantics |
 | 11 Oct | Jesper | Inductive/coinductive types | Room "Analysen" (EDIT 3xxx)
 | 18 Oct | | (break?) | Agda meeting in Nottingham
