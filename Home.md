@@ -25,7 +25,7 @@ LP1/2 (Sep-Dec 2018):
 | 25 Oct | Jesper? | Inductive/coinductive types | 
 | 01 Nov | | | absent: JC
 | 08 Nov | | |
-| 15 Nov | | | EDIT 8103 |
+| 15 Nov | Ulf Norell | TBD | EDIT 8103 |
 | 22 Nov | | |
 | 29 Nov | Matti | Type-driven conditional compilation |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) |
