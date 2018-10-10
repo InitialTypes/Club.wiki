@@ -9,7 +9,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 LP1/2 (Sep-Dec 2018):
 
 - EDIT 3364 booked 30 August - 20 December.
-- Exceptions: EDIT 8103 on 30 Aug, 13 Sep and 15 Nov.
+- Exceptions:
+  * EDIT 8103 on 30 Aug, 13 Sep and 15 Nov.
+  * EDIT Analysen (3rd floor) on 11 Oct ([map to the room](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70))
+
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
@@ -17,7 +20,7 @@ LP1/2 (Sep-Dec 2018):
 | 20 Sep | Jannis | The Yoneda Embedding | EDIT 3364 as usual |
 | 27 Sep | | Yoneda exercises and more | EDIT 3364; ICFP |
 | 04 Oct | Sandro | Formal biology + categorical semantics | absent: AA
-| 11 Oct | | | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
+| 11 Oct | Sandro | Recap of [STLC-CCCs](../STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
 | 18 Oct | | (break?) | Agda meeting in Nottingham; absent: AA, JC, AV
 | 25 Oct | Jesper? | Inductive/coinductive types | 
 | 01 Nov | | | absent: JC
@@ -74,10 +77,10 @@ New topics added on 31/05/2018:
 * Models of type theory (set models, CwF's, contextual categories, ...)
 * Topoi (David)
 * Higher-order unification (Víctor?)
-* The Yoneda Embedding, Adjoints (Jannis)
+* ~~The Yoneda Embedding, Adjoints (Jannis)~~
 
 New topics on 13/09/2018:
-* Formal biology (Sandro)
+* ~~Formal biology (Sandro)~~
 * Inductive and coinductive types, (co)pattern matching (Jesper)
 * Models of type theory (invite Christian?)
 * Type intervals and subtyping (Sandro)
