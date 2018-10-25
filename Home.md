@@ -22,7 +22,7 @@ LP1/2 (Sep-Dec 2018):
 | 04 Oct | Sandro | Formal biology + categorical semantics | absent: AA
 | 11 Oct | Sandro | Recap of [STLC-CCCs](../STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
 | 18 Oct | | (break?) | Agda meeting in Nottingham; absent: AA, JC, AV
-| 25 Oct | Jesper? | Inductive/coinductive types | 
+| 25 Oct | Jesper | Datatypes and generic programming | 
 | 01 Nov | | | absent: JC
 | 08 Nov | | |
 | 15 Nov | Ulf Norell | TBD | EDIT 8103 |
