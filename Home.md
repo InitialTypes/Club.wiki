@@ -20,7 +20,7 @@ LP1/2 (Sep-Dec 2018):
 | 20 Sep | Jannis | The Yoneda Embedding | EDIT 3364 as usual |
 | 27 Sep | | Yoneda exercises and more | EDIT 3364; ICFP |
 | 04 Oct | Sandro | Formal biology + categorical semantics | absent: AA
-| 11 Oct | Sandro | Recap of [STLC-CCCs](../STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
+| 11 Oct | Sandro | Recap of [STLC-CCCs](STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
 | 18 Oct | | (break?) | Agda meeting in Nottingham; absent: AA, JC, AV
 | 25 Oct | Jesper? | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
