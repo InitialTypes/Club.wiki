@@ -32,6 +32,13 @@ it is essentially GLC [1] which was superseded by chemlambda
 understood how to use it yet. For normalizing lambda terms,
 either will do.
 
+[Edit: The extent of normalization will correspond not to the
+usual untyped lambda calculus, but to the variant of lambda
+calculus which has explicit weakening and contraction. A
+counterexample to my claim just above is the application
+(3 3), where 3 is a church numeral (a -> a) -> (a -> a),
+which reduces to something akin to 3 * 3 * 3 but not 27. ]
+
 References:
 - Non-local rewriting:
   * [1] M. Buliga, _Graphic lambda calculus_ 
