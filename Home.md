@@ -32,7 +32,7 @@ LP1/2 (Sep-Dec 2018):
 | 13 Dec | | |
 | 20 Dec | | |
 
-Abstracts
+### Abstracts
 
 - Joel Sjögren, [[A graphical calculus interpreting lambda-calculus|Abstracts.2018.GraphLam]]
 
