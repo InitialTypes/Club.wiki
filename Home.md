@@ -17,12 +17,12 @@ LP1/2 (Sep-Dec 2018):
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 13 Sep | AA | Planning | EDIT 8103 |
-| 20 Sep | Jannis | The Yoneda Embedding | EDIT 3364 as usual |
+| 20 Sep | Jannis Limperg | The Yoneda Embedding | EDIT 3364 as usual |
 | 27 Sep | | Yoneda exercises and more | EDIT 3364; ICFP |
-| 04 Oct | Sandro | Formal biology + categorical semantics | absent: AA
-| 11 Oct | Sandro | Recap of [STLC-CCCs](STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
-| 18 Oct | | (break?) | Agda meeting in Nottingham; absent: AA, JC, AV
-| 25 Oct | Jesper? | Inductive/coinductive types | 
+| 04 Oct | Sandro Stucki | Formal biology + categorical semantics | absent: AA
+| 11 Oct | Sandro Stucki | Recap of [STLC-CCCs](STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
+| 18 Oct | | _no Meeting_ | Agda meeting in Nottingham; absent: AA, JC, AV
+| 25 Oct | Jesper Cockx | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
 | 08 Nov | Joel Sjögren | A graphical calculus interpreting lambda-calculus |
 | 15 Nov | Ulf Norell | TBD | EDIT 8103 |
