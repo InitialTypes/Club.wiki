@@ -24,13 +24,17 @@ LP1/2 (Sep-Dec 2018):
 | 18 Oct | | (break?) | Agda meeting in Nottingham; absent: AA, JC, AV
 | 25 Oct | Jesper? | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
-| 08 Nov | Joel Sjögren | [[A graphical calculus interpreting lambda-calculus|Abstracts.2018.GraphLam]] |
+| 08 Nov | Joel Sjögren | A graphical calculus interpreting lambda-calculus |
 | 15 Nov | Ulf Norell | TBD | EDIT 8103 |
 | 22 Nov | | |
 | 29 Nov | Matti | Type-driven conditional compilation |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) |
 | 13 Dec | | |
 | 20 Dec | | |
+
+Abstracts
+
+- Joel Sjögren, [[A graphical calculus interpreting lambda-calculus|Abstracts.2018.GraphLam]]
 
 ## Topics and suggestions
 
