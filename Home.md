@@ -27,7 +27,7 @@ LP1/2 (Sep-Dec 2018):
 | 08 Nov | Joel Sjögren | A graphical calculus interpreting lambda-calculus |
 | 15 Nov | Ulf Norell | TBD | EDIT 8103 |
 | 22 Nov | | |
-| 29 Nov | Matti | Type-driven conditional compilation |
+| 29 Nov | | |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) |
 | 13 Dec | | |
 | 20 Dec | | |
