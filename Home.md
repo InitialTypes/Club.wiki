@@ -25,7 +25,7 @@ LP1/2 (Sep-Dec 2018):
 | 25 Oct | Jesper Cockx | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
 | 08 Nov | Joel Sjögren | A graphical calculus interpreting lambda-calculus |
-| 15 Nov | Ulf Norell | TBD | EDIT 8103 |
+| 15 Nov | Ulf Norell | A case study in dependently-typed programmming | EDIT 8103 |
 | 22 Nov | Ayberk Tosun | Classical proofs as programs | |
 | 29 Nov | | | |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) | |
@@ -35,6 +35,7 @@ LP1/2 (Sep-Dec 2018):
 ### Abstracts
 
 - Joel Sjögren, [[A graphical calculus interpreting lambda-calculus|Abstracts.2018.GraphLam]]
+- Ulf Norell, [[A case study in dependently-typed programming|Abstracts.2018.CaseStudyDTP]]
 
 ## Topics and suggestions
 
