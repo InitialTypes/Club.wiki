@@ -24,8 +24,8 @@ LP1/2 (Sep-Dec 2018):
 | 18 Oct | | _no Meeting_ | Agda meeting in Nottingham; absent: AA, JC, AV
 | 25 Oct | Jesper Cockx | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
-| 08 Nov | Joel Sjögren | A graphical calculus interpreting lambda-calculus |
-| 15 Nov | Ulf Norell | A case study in dependently-typed programmming | EDIT 8103 |
+| 08 Nov | Joel Sjögren | [A graphical calculus interpreting lambda-calculus](Abstracts.2018.GraphLam) |
+| 15 Nov | Ulf Norell | [A case study in dependently-typed programmming](Abstracts.2018.CaseStudyDTP) | EDIT 8103 |
 | 22 Nov | Ayberk Tosun | Classical proofs as programs | |
 | 29 Nov | | | |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) | |
