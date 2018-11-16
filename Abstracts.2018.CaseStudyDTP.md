@@ -7,3 +7,5 @@ properties in the type of the program itself. When done right, the extra precisi
 in the type doesn't get in the way, and in many cases help, when writing the program.
 In this talk we'll write a correct-by-construction type checker for the simply typed
 lambda calculus, illustrating the power of dependently typed programming.
+
+Agda code at: https://github.com/InitialTypes/Club/tree/master/lectures/stlc-typechecker
