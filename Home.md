@@ -27,7 +27,7 @@ LP1/2 (Sep-Dec 2018):
 | 08 Nov | Joel Sjögren | [A graphical calculus interpreting lambda-calculus](Abstracts.2018.GraphLam) |
 | 15 Nov | Ulf Norell | [A case study in dependently-typed programmming](Abstracts.2018.CaseStudyDTP) | EDIT 8103 |
 | 22 Nov | Ayberk Tosun | [Classical proofs as programs](Abstracts.2018.ClassicalProofsAsPrograms) | |
-| 29 Nov | | | |
+| 29 Nov | Frederik Folkmar Ramcke | Parametricity | |
 | 06 Dec | Nachi | Beta-eta equality of coproducts (if he knows it by then (no pressure)) | |
 | 13 Dec | | | |
 | 20 Dec | | | |
