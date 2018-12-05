@@ -29,7 +29,7 @@ LP1/2 (Sep-Dec 2018):
 | 22 Nov | Ayberk Tosun | [Classical proofs as programs](Abstracts.2018.ClassicalProofsAsPrograms) | |
 | 29 Nov | Frederik Folkmar Ramcke | [Parametricity](Abstracts.2018.TheoremsForFree) | |
 | 06 Dec | Nachi Valliappan | [NbE for STLC](Abstracts.2018.NbE.STLC) | |
-| 13 Dec | Sandro Stucki | Coeffects and comonads | |
+| 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
 | 20 Dec | | | |
 
 ### Abstracts
