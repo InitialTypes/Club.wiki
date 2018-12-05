@@ -8,5 +8,7 @@ We will discuss the lightweight free theorems library [2] and some applications,
 
 
 [1] [Types, Abstraction and Parametric Polymorphism](http://www.cse.chalmers.se/edu/year/2010/course/DAT140_Types/Reynolds_typesabpara.pdf) In IFIP Congress (1983), pp. 513-523 by John C. Reynolds
+
 [2] [Lightweight Free Theorems](http://wiki.portal.chalmers.se/agda/pmwiki.php?n=Libraries.LightweightFreeTheorems)
+
 [3] [Parametric Quantifiers for Dependent Type Theory](http://doi.org/10.1145/3110276) doi: 10.1145/3110276
