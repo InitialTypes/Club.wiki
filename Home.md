@@ -30,7 +30,32 @@ LP1/2 (Sep-Dec 2018):
 | 29 Nov | Frederik Folkmar Ramcke | [Parametricity](Abstracts.2018.TheoremsForFree) | |
 | 06 Dec | Nachi Valliappan | [NbE for STLC](Abstracts.2018.NbE.STLC) | |
 | 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
-| 20 Dec | | | |
+| 20 Dec | Sandro Stucki | Coeffects and comonads | |
+
+LP1/2 (Jan-May 2019):
+
+| Date | Leader | Topic | Remark |
+|---|---|---|---|
+| 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
+| 31 Jan | Karin Wibergh? | Refactor Agda | MSc presentation |
+| 07 Feb | | | |
+| 14 Feb | | | |
+| 21 Feb | | | |
+| 28 Feb | | | |
+| 07 Mar | | | |
+| 14 Mar | | | |
+| 21 Mar | | | |
+| 28 Mar | | | |
+| 04 Apr | | | |
+| 11 Apr | | | |
+| 18 Apr | | | |
+| 25 Apr | | | |
+| 02 May | | | |
+| 09 May | | | |
+| 16 May | | | |
+| 23 May | | | |
+| 30 May | | | |
+| 06 Jun | | | |
 
 ### Abstracts
 
