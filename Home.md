@@ -32,7 +32,7 @@ LP1/2 (Sep-Dec 2018):
 | 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
 | 20 Dec | Sandro Stucki | Coeffects and comonads | |
 
-LP1/2 (Jan-May 2019):
+LP3/4 (Jan-May 2019):
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
