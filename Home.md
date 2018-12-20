@@ -30,7 +30,7 @@ LP1/2 (Sep-Dec 2018):
 | 29 Nov | Frederik Folkmar Ramcke | [Parametricity](Abstracts.2018.TheoremsForFree) | |
 | 06 Dec | Nachi Valliappan | [NbE for STLC](Abstracts.2018.NbE.STLC) | |
 | 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
-| 20 Dec | Sandro Stucki | Coeffects and comonads | |
+| 20 Dec | Sandro Stucki | [Coeffects and comonads](Abstracts.2018.Coeffects) | |
 
 LP3/4 (Jan-May 2019):
 
