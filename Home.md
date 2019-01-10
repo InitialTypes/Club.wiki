@@ -1,10 +1,14 @@
 # Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, room EDIT 3364 (with exceptions)
+Meetings are Thursdays, 16.00 - 17.30, ~~room EDIT 3364 (with exceptions)~~ room EDIT Analysen (3rd floor).
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
 ## Academic year 2018/19
+
+LP3/4 (Jan-Jun 2019):
+
+- EDIT Analysen (3rd floor) booked 21 January - 6 June.
 
 LP1/2 (Sep-Dec 2018):
 
@@ -32,7 +36,7 @@ LP1/2 (Sep-Dec 2018):
 | 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
 | 20 Dec | Sandro Stucki | [Coeffects and comonads](Abstracts.2018.Coeffects) | |
 
-LP3/4 (Jan-May 2019):
+LP3/4 (Jan-Jun 2019):
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
