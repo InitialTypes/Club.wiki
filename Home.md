@@ -44,7 +44,7 @@ LP3/4 (Jan-Jun 2019):
 | 31 Jan | Karin Wibergh | Refactor Agda | MSc presentation |
 | 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | |
 | 14 Feb | Frederik | Kripke semantics of STLC | |
-| 21 Feb | | | |
+| 21 Feb | Mattias | Fixpoint theory in intuitionistic FO logic | |
 | 28 Feb | Sandro | Polarities & natural transformations | |
 | 07 Mar | | | |
 | 14 Mar | | | Agda meeting in Tokyo |
