@@ -42,7 +42,7 @@ LP3/4 (Jan-Jun 2019):
 |---|---|---|---|
 | 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
 | 31 Jan | Karin Wibergh | Refactor Agda | MSc presentation |
-| 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf) | |
+| 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | |
 | 14 Feb | Frederik | Kripke semantics of STLC | |
 | 21 Feb | | | |
 | 28 Feb | Sandro | Polarities & natural transformations | |
