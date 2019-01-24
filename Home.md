@@ -41,25 +41,25 @@ LP3/4 (Jan-Jun 2019):
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
-| 31 Jan | Karin Wibergh? | Refactor Agda | MSc presentation |
-| 07 Feb | | | |
-| 14 Feb | | | |
+| 31 Jan | Karin Wibergh | Refactor Agda | MSc presentation |
+| 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf) | |
+| 14 Feb | Frederik | Kripke semantics of STLC | |
 | 21 Feb | | | |
-| 28 Feb | | | |
+| 28 Feb | Sandro | Polarities & natural transformations | |
 | 07 Mar | | | |
-| 14 Mar | | | |
+| 14 Mar | | | Agda meeting in Tokyo |
 | 21 Mar | | | |
 | 28 Mar | | | |
 | 04 Apr | | | |
-| 11 Apr | | | |
-| 18 Apr | | | |
-| 25 Apr | | | |
-| 02 May | | | |
+| 11 Apr | | | JC & SS gone |
+| 18 Apr | / | / | Easter break |
+| 25 Apr | / | / | Exam week |
+| 02 May | Elias | Formally verified parsing (?) | |
 | 09 May | | | |
 | 16 May | | | |
 | 23 May | | | |
-| 30 May | | | |
-| 06 Jun | | | |
+| 30 May | | | public holiday (Ascension day) |
+| 06 Jun | | BBQ! | public holiday (national day) |
 
 ### Abstracts
 
