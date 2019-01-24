@@ -48,14 +48,14 @@ LP3/4 (Jan-Jun 2019):
 | 28 Feb | Sandro | Polarities & natural transformations | |
 | 07 Mar | | | |
 | 14 Mar | | | Agda meeting in Tokyo |
-| 21 Mar | | | |
+| 21 Mar | | | Exam week |
 | 28 Mar | | | |
 | 04 Apr | | | |
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
-| 25 Apr | / | / | Exam week |
+| 25 Apr | | | Re-exam week |
 | 02 May | Elias | Formally verified parsing (?) | |
-| 09 May | | | |
+| 09 May | Joel | Lambda calculus for polynomial equations | |
 | 16 May | | | |
 | 23 May | | | |
 | 30 May | | | public holiday (Ascension day) |
