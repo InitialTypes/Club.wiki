@@ -6,17 +6,40 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 ## Academic year 2018/19
 
-LP3/4 (Jan-Jun 2019):
+### LP3/4 (Jan-Jun 2019):
 
 - EDIT Analysen (3rd floor) booked 21 January - 6 June.
 
-LP1/2 (Sep-Dec 2018):
+| Date | Leader | Topic | Remark |
+|---|---|---|---|
+| 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
+| 31 Jan | Karin Wibergh | [Refactor Agda](Abstracts.2018.RefactoringAgda) | MSc presentation |
+| 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | |
+| 14 Feb | Frederik | Kripke semantics of STLC | |
+| 21 Feb | Mattias | Fixpoint theory in intuitionistic FO logic | |
+| 28 Feb | Sandro | Polarities & natural transformations | |
+| 07 Mar | | | |
+| 14 Mar | | | Agda meeting in Tokyo |
+| 21 Mar | | | Exam week |
+| 28 Mar | | | |
+| 04 Apr | | | |
+| 11 Apr | | | JC & SS gone |
+| 18 Apr | / | / | Easter break |
+| 25 Apr | | | Re-exam week |
+| 02 May | Elias | Formally verified parsing (?) | |
+| 09 May | Joel | Lambda calculus for polynomial equations | |
+| 16 May | | | |
+| 23 May | | | |
+| 30 May | | | public holiday (Ascension day) |
+| 06 Jun | | BBQ! | public holiday (national day) |
+
+
+### LP1/2 (Sep-Dec 2018):
 
 - EDIT 3364 booked 30 August - 20 December.
 - Exceptions:
   * EDIT 8103 on 30 Aug, 13 Sep and 15 Nov.
   * EDIT Analysen (3rd floor) on 11 Oct ([map to the room](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70))
-
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
@@ -36,30 +59,6 @@ LP1/2 (Sep-Dec 2018):
 | 13 Dec | Andrea Vezzosi | [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT) | |
 | 20 Dec | Sandro Stucki | [Coeffects and comonads](Abstracts.2018.Coeffects) | |
 
-LP3/4 (Jan-Jun 2019):
-
-| Date | Leader | Topic | Remark |
-|---|---|---|---|
-| 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
-| 31 Jan | Karin Wibergh | Refactor Agda | MSc presentation |
-| 07 Feb | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | |
-| 14 Feb | Frederik | Kripke semantics of STLC | |
-| 21 Feb | Mattias | Fixpoint theory in intuitionistic FO logic | |
-| 28 Feb | Sandro | Polarities & natural transformations | |
-| 07 Mar | | | |
-| 14 Mar | | | Agda meeting in Tokyo |
-| 21 Mar | | | Exam week |
-| 28 Mar | | | |
-| 04 Apr | | | |
-| 11 Apr | | | JC & SS gone |
-| 18 Apr | / | / | Easter break |
-| 25 Apr | | | Re-exam week |
-| 02 May | Elias | Formally verified parsing (?) | |
-| 09 May | Joel | Lambda calculus for polynomial equations | |
-| 16 May | | | |
-| 23 May | | | |
-| 30 May | | | public holiday (Ascension day) |
-| 06 Jun | | BBQ! | public holiday (national day) |
 
 ### Abstracts
 
