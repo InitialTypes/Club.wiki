@@ -1,6 +1,6 @@
 # Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, ~~room EDIT 3364 (with exceptions)~~ room EDIT Analysen (3rd floor).
+Meetings are Thursdays, 16.00 - 17.30, ~~room EDIT 3364 (with exceptions)~~ room EDIT Analysen (3rd floor &ndash; [map](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70)).
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
