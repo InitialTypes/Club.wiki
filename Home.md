@@ -14,7 +14,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |---|---|---|---|
 | 24 Jan | Jesper Cockx | Edit-time tactics in Agda | AA gone |
 | 31 Jan | Karin Wibergh | [Refactor Agda](Abstracts.2018.RefactoringAgda) | MSc presentation |
-| 07 Feb | Janis Limperg | [Proof by reflection](Abstracts.2018.ProofByReflection) | |
+| 07 Feb | Jannis Limperg | [Proof by reflection](Abstracts.2018.ProofByReflection) | |
 | 14 Feb | Frederik | Kripke semantics of STLC | |
 | 21 Feb | Mattias | Fixpoint theory in intuitionistic FO logic | |
 | 28 Feb | Sandro | Polarities & natural transformations | |
