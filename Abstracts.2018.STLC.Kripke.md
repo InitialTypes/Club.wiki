@@ -5,7 +5,7 @@ This week I will present two ways of giving semantics to the simply typed lambda
 
 If time permits I would also like to discuss one or multiple of the following related points:
 
-- the different notions of completeness and their relation to the presentation of STLC as a computational calculus vs. an inuitionistic propositional logic
+- the different notions of completeness and their relation to the presentation of STLC as a computational calculus vs. an intuitionistic propositional logic
 - how 'normalisation by evaluation' arises from the completeness proof
 - how we can frame both Henkin and Kripke semantics as special cases of categorical semantics in cartesian closed categories 
 
