@@ -20,7 +20,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 28 Feb | Sandro | [Polarities & natural transformations](Abstracts.2018.InternalizingVariance) | |
 | 07 Mar | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | AA JC gone |
 | 14 Mar | Frederik | [Kripke semantics of STLC](Abstracts.2018.STLC.Kripke) reloaded | Agda meeting in Tokyo (AA JC UN) |
-| 21 Mar | | | Exam week, AA gone |
+| 21 Mar | | | Exam week, AA, SSt gone |
 | 28 Mar | | | |
 | 04 Apr | | | |
 | 11 Apr | | | JC & SS gone |
