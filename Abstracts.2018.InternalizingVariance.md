@@ -7,3 +7,5 @@ The notion of "variance", "monotonicity" or "polarity" of operations is ubiquito
 
  * A. Abel. [Polarized Subtyping for Sized Types](http://www.cse.chalmers.se/~abela/publications.html#mscs06), MSCS'06.
  * A. Abel. [The Next 700 Modal Type Assignment Systems](http://www.cse.chalmers.se/~abela/publications.html#types15), TYPES'15.
+
+Also, the polarity lattice I described in the talk forms a *coeffect* structure.  For more info on coeffects (including their categorical semantics), see [the references to papers on coeffects](https://github.com/InitialTypes/Club/wiki/Abstracts.2018.Coeffects) included in the abstract for my earlier talk on that subject.
