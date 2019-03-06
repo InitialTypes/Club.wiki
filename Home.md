@@ -18,7 +18,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 Feb | Frederik | [Kripke semantics of STLC](Abstracts.2018.STLC.Kripke) | |
 | 21 Feb | Mattias | [Fixpoint theory in intuitionistic FO logic](Abstracts.2018.FixpointTheoriesFOL) | Pub |
 | 28 Feb | Sandro | [Polarities & natural transformations](Abstracts.2018.InternalizingVariance) | |
-| 07 Mar | Ayberk (tentative?) | Sequential games, Tychonov theorem and double negation shift ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [pdf](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf)) | AA JC gone |
+| 07 Mar | Ayberk | [Seemingly impossible programs](Abstracts.2018.SeeminglyImpossible) ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [paper](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf) on Sequential games, Tychonov theorem and double negation shift) | AA JC gone |
 | 14 Mar | Frederik | [Kripke semantics of STLC](Abstracts.2018.STLC.Kripke) reloaded | Agda meeting in Tokyo (AA JC UN) |
 | 21 Mar | | | Exam week, AA, SSt gone |
 | 28 Mar | Ayberk | Formalizing Domain Theory in Agda | |
