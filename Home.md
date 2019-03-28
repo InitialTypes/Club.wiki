@@ -28,7 +28,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 25 Apr | | | Re-exam week |
 | 02 May | Elias | Formally verified parsing (?) | |
 | 09 May | Joel | Lambda calculus for polynomial equations | |
-| 16 May | | | |
+| 16 May | Nachi | Linear logic | |
 | 23 May | | | |
 | 30 May | | | public holiday (Ascension day) |
 | 06 Jun | | BBQ! | public holiday (national day) |
