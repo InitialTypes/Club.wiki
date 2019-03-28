@@ -22,7 +22,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 Mar | Frederik | [Kripke semantics of STLC](Abstracts.2018.STLC.Kripke) reloaded | Agda meeting in Tokyo (AA JC UN) |
 | 21 Mar | | | Exam week, AA, SSt gone |
 | 28 Mar | Ayberk | Formalizing Domain Theory in Agda | |
-| 04 Apr | | | |
+| 04 Apr | Joel | The logic of linear equations, electrical resistance, and statistical noise| |
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
 | 25 Apr | | | Re-exam week |
