@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 04 Apr | Joel | The logic of linear equations, electrical resistance, and statistical noise| |
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
-| 25 Apr | | | Re-exam week |
+| 25 Apr | Jannis | Introduction to Homotopy Type Theory | Re-exam week |
 | 02 May | Elias | Formally verified parsing (?) | |
 | 09 May | Joel | Lambda calculus for polynomial equations | |
 | 16 May | Nachi | Linear logic | |
