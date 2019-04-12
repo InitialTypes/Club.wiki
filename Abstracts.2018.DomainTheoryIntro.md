@@ -9,4 +9,8 @@ to domain theory, the study of domains which are the kind of structures suitable
 for giving semantics to general recursive languages. In my talk, I will give a
 brief introduction to domain theory and present an Agda formalization of it
 I have been working on.
+
+## References
+
+[1] Scott, Dana S. "A type-theoretical alternative to ISWIM, CUCH, OWHY." Theoretical Computer Science 121.1-2 (1993): 411-440.
  
