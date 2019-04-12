@@ -21,13 +21,13 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 07 Mar | Ayberk | [Seemingly impossible programs](Abstracts.2018.SeeminglyImpossible) ([blog post](http://math.andrej.com/2007/09/28/seemingly-impossible-functional-programs/), [paper](https://www.cs.bham.ac.uk/~mhe/papers/msfp2010/Escardo-Oliva-MSFP2010-corrected.pdf) on Sequential games, Tychonov theorem and double negation shift) | AA JC gone |
 | 14 Mar | Frederik | [Kripke semantics of STLC](Abstracts.2018.STLC.Kripke) reloaded | Agda meeting in Tokyo (AA JC UN) |
 | 21 Mar | | | Exam week, AA, SSt gone |
-| 28 Mar | Ayberk | Introduction to Domain Theory with Agda | |
-| 04 Apr | Joel | The logic of linear equations, electrical resistance, and statistical noise| |
+| 28 Mar | Ayberk | [Introduction to Domain Theory with Agda](Abstracts.2018.DomainTheoryIntro) | |
+| 04 Apr | Joel | [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq) | |
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
 | 25 Apr | Jannis | Introduction to Homotopy Type Theory | Re-exam week |
 | 02 May | Elias | Formally verified parsing (?) | |
-| 09 May | Joel | Lambda calculus for polynomial equations | |
+| 09 May | Joel | Lambda calculus for polynomial equations | EDIT 8103 |
 | 16 May | Nachi | Linear logic | |
 | 23 May | | | |
 | 30 May | | | public holiday (Ascension day) |
