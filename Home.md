@@ -26,8 +26,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
 | 25 Apr | Jannis | Introduction to Homotopy Type Theory | Re-exam week |
-| 02 May | Elias | Formally verified parsing (?) | |
-| 09 May | Joel | Lambda calculus for polynomial equations | EDIT 8103 |
+| 02 May | Jesper | How to Tame Your Rewrite Rules | |
+| 09 May | Jesper?? | Cubical Agda | EDIT 8103 |
 | 16 May | Nachi | Linear logic | |
 | 23 May | | | |
 | 30 May | | | public holiday (Ascension day) |
