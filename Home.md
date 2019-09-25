@@ -125,3 +125,4 @@ New topics on 13/09/2018:
 ## Previous schedules
 
 - [[Academic year 2017-2018|Schedule.2017]]
+- [[Academic year 2018-2019|Schedule.2018]]
