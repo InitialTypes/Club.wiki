@@ -15,7 +15,19 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 26 Sep | _ | Planning | EDIT Analysen |
-| 3 Oct | ?? | ?? | EDIT 8103 |
+| 3 Oct | Andreas? | STLC and CCCs | EDIT 8103 |
+| 10 Oct | ?? | ?? | absent: Sandro, Andreas |
+| 17 Oct | Sandro? | ?? | ?? |
+| 24 Oct | Sandro | Moggi's Computational Lambda Calculus and Monads | ?? |
+| 31 Oct | _ | _ | Exams |
+| 7 Nov  | ?? | ?? | ?? |
+| 14 Nov | ?? | ?? | absent: Nachi, Carlos |
+| 21 Nov | Nachi | Proof by Normalization? | EDIT 8103 |
+| 28 Nov | Carlos | Categories and PL | ?? |
+| 5 Dec | ?? | ?? | EDIT 8103 |
+| 12 Dec | ?? | ?? | ?? |
+| 19 Dec | ?? | ?? | ?? |
+
 
 ## Topics and suggestions
 
@@ -24,11 +36,11 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Normalization~~
 - ~~Logical Relations~~
 - Parametricity
-- Moggi's Computational Lambda Calculus and Monads
+- Moggi's Computational Lambda Calculus and Monads (Sandro)
 - How to formalize stuff in Agda
 - Session types
 - (Categorical) models of type theory
-- ~~Internal type theory (Categories with Families)~~
+- Internal type theory (Categories with Families) (invite Peter Dybjer)
 - ~~Homotopy type theory~~
 - ~~Cubical type theory~~
 - Foundations of mathematics
@@ -73,6 +85,9 @@ New topics on 13/09/2018:
 * Sized types: practice/tutorial + theory (in that order (according to Sandro)) (Andreas or Andrea)
 * Beta-eta equality for coproducts and the empty type (Andreas?)
 
+New topics on 26/09/2019:
+* Induction recursion (invite Peter Dybjer)
+* NbE and Partial Evaluation (Peter Dybjer/Andreas Abel)
 
 ## Previous schedules
 
