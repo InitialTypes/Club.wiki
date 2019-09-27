@@ -15,16 +15,16 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 26 Sep | _ | Planning | EDIT Analysen |
-| 3 Oct | Andreas? | STLC and CCCs | EDIT 8103 |
-| 10 Oct | ?? | ?? | Absent: Sandro, Andreas |
-| 17 Oct | ?? | ?? | CCCs by Sandro? |
+|  3 Oct | ?? | ?? | EDIT 8103; Absent: Andreas |
+| 10 Oct | ?? | ?? | Absent: Sandro, Andreas, Nachi? |
+| 17 Oct | Andreas? | STLC and CCCs | CCCs by Sandro? |
 | 24 Oct | Sandro | Moggi's Computational Lambda Calculus and Monads |  |
 | 31 Oct | _ | _ | Exams |
-| 7 Nov  | ?? | ?? | _ |
+|  7 Nov | ?? | ?? | _ |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | Nachi | Proof by Normalization | EDIT 8103 |
 | 28 Nov | Carlos | Categories and PL | |
-| 5 Dec | ?? | ?? | EDIT 8103 |
+|  5 Dec | ?? | ?? | EDIT 8103 |
 | 12 Dec | ?? | ?? | ?? |
 | 19 Dec | ?? | ?? | ?? |
 
