@@ -15,7 +15,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 26 Sep | _ | Planning | EDIT Analysen |
-|  3 Oct | ?? | ?? | EDIT 8103; Absent: Andreas |
+|  3 Oct | Jesper | (TBD) | EDIT 8103; Absent: Andreas |
 | 10 Oct | ?? | ?? | Absent: Sandro, Andreas, Nachi? |
 | 17 Oct | Andreas? | STLC and CCCs | CCCs by Sandro? |
 | 24 Oct | Sandro | Moggi's Computational Lambda Calculus and Monads |  |
