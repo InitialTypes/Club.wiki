@@ -4,4 +4,6 @@ Languages based on dependent type theory can be used for two different purposes:
 
 Ps: no previous knowledge of Agda is required to follow the talk!
 
-Link to the code: [https://gist.github.com/jespercockx/ddb5b31d4566fe189b455fab755fc0b3](https://gist.github.com/jespercockx/ddb5b31d4566fe189b455fab755fc0b3)
+Link to starting code: [https://gist.github.com/jespercockx/ddb5b31d4566fe189b455fab755fc0b3](https://gist.github.com/jespercockx/ddb5b31d4566fe189b455fab755fc0b3)
+
+Link to complete code (including final proofs): [https://gist.github.com/jespercockx/392e98b32ad98e57016ee416c2424d4e](https://gist.github.com/jespercockx/392e98b32ad98e57016ee416c2424d4e)
