@@ -23,7 +23,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |  7 Nov | Abraham Wolk | MLTT / An intuitionistic theory of types | _ |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | Nachi | Proof by Normalization | EDIT 8103 |
-| 28 Nov | Carlos | Categories and PL | |
+| 28 Nov | Carlos | General Programming in Agda | |
 |  5 Dec | ?? | ?? | EDIT 8103 |
 | 12 Dec | ?? | ?? | ?? |
 | 19 Dec | ?? | ?? | ?? |
