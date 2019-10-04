@@ -20,7 +20,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 17 Oct | Andreas? | STLC and CCCs | CCCs by Sandro? |
 | 24 Oct | Sandro | Moggi's Computational Lambda Calculus and Monads |  |
 | 31 Oct | _ | _ | Exams |
-|  7 Nov | Abraham Wolk | MLTT / An intuitionistic theory of types | _ |
+|  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | _ |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | Nachi | Proof by Normalization | EDIT 8103 |
 | 28 Nov | Carlos | General Programming in Agda | |
