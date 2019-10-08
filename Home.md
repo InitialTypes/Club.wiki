@@ -10,7 +10,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 - EDIT Analysen booked 26 September - 19 December.
 - Exceptions:
-  * EDIT 8103 on 3 Oct, 21 Nov and 5 Dec.
+  * EDIT 8103 on 3 Oct, 21 Nov, 28 Nov and 5 Dec.
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
@@ -23,7 +23,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | _ |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | Nachi | Proof by Normalization | EDIT 8103 |
-| 28 Nov | Carlos | General Programming in Agda | |
+| 28 Nov | Carlos | General Programming in Agda | EDIT 8103 |
 |  5 Dec | ?? | ?? | EDIT 8103 |
 | 12 Dec | ?? | ?? | ?? |
 | 19 Dec | ?? | ?? | ?? |
