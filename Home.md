@@ -23,7 +23,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | _ |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | Nachi | Proof by Normalization | EDIT 8103 |
-| 28 Nov | Carlos | General Programming in Agda | EDIT 8103 |
+| 28 Nov | Carlos | Generic Programming in Agda | EDIT 8103 |
 |  5 Dec | ?? | ?? | EDIT 8103 |
 | 12 Dec | ?? | ?? | ?? |
 | 19 Dec | ?? | ?? | ?? |
