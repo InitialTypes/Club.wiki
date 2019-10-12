@@ -16,8 +16,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |---|---|---|---|
 | 26 Sep | _ | Planning | EDIT Analysen |
 |  3 Oct | Jesper | [How to formalize stuff in Agda](Abstracts.2019.AgdaIntro) | EDIT 8103; Absent: Andreas |
-| 10 Oct | ?? | Hackathon: [Correct by Construction Programming in Agda](https://jespercockx.github.io/popl19-tutorial/) | Absent: Sandro, Andreas |
-| 17 Oct | Andreas? | STLC and CCCs | CCCs by Sandro? |
+| 10 Oct | Jesper | Hackathon: [Correct by Construction Programming in Agda](https://jespercockx.github.io/popl19-tutorial/) | Absent: Sandro, Andreas |
+| 17 Oct | Andreas | STLC and CCCs | |
 | 24 Oct | Sandro | Moggi's Computational Lambda Calculus and Monads |  |
 | 31 Oct | _ | _ | Exams |
 |  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | _ |
