@@ -23,8 +23,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | Absent: Nachi |
 | 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
 | 21 Nov | ?? | ?? | EDIT 8103 |
-| 28 Nov | Andreas? | NbE course presentations | EDIT 8103 |
-|  5 Dec | ?? | ?? | EDIT 8103 |
+| 28 Nov | Jannis | MSc thesis: A reflexive graph model for sized types  | EDIT 8103 |
+|  5 Dec | Andreas? | NbE course presentations | EDIT 8103 |
 | 12 Dec | ?? | ?? | ?? |
 | 19 Dec | ?? | ?? | ?? |
 
