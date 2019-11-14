@@ -21,7 +21,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 24 Oct | Sandro | [Moggi's Computational Lambda Calculus and Monads](Abstracts.2019.Monads) |  |
 | 31 Oct | Sandro | [Gray-Box Monitoring of Hyperproperties](Abstracts.2019.GrayBoxMonitoring) | Exams |
 |  7 Nov | Abraham Wolk | Constructive mathematics and computer programming | Absent: Nachi |
-| 14 Nov | ?? | ?? | Absent: Nachi, Carlos |
+| 14 Nov | Jesper | Observational equality, now! | Absent: Nachi, Carlos |
 | 21 Nov | ?? | ?? | EDIT 8103 |
 | 28 Nov | Jannis | MSc thesis: A reflexive graph model for sized types  | EDIT 8103 |
 |  5 Dec | Andreas | NbE course presentations | EDIT 8103 |
