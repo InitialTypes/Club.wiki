@@ -24,8 +24,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 Nov | Jesper | [Observational equality, now!](http://www.strictlypositive.org/obseqnow.pdf) | Absent: Nachi, Carlos |
 | 21 Nov | ?? | ?? | EDIT 8103 |
 | 28 Nov | Jannis | [MSc thesis: A reflexive graph model for sized types](Abstracts.2019.SizedTypes) | EDIT 8103 |
-|  5 Dec | Andreas | NbE course presentations | EDIT 8103 |
-| 12 Dec | Andreas? | NbE course presentations ctd.? | ?? |
+|  5 Dec | ?? | ?? | EDIT 8103 |
+| 12 Dec | Andreas? | NbE course presentations | ?? |
 | 19 Dec | ?? | ?? | ?? |
 
 
