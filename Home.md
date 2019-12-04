@@ -1,6 +1,6 @@
 # Initial Types Club
 
-Meetings are Thursdays, 16.00 - 17.30, room EDIT Analysen (3rd floor &ndash; [map to the room](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70)).
+Meetings are Thursdays, 16.00 - 17.30 (usually), room EDIT Analysen (3rd floor &ndash; [map to the room](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70)).
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
@@ -24,7 +24,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 Nov | Jesper | [Observational equality, now!](http://www.strictlypositive.org/obseqnow.pdf) | Absent: Nachi, Carlos |
 | 21 Nov | _ | _ | No meeting |
 | 28 Nov | Jannis | [MSc thesis: A reflexive graph model for sized types](Abstracts.2019.SizedTypes) | EDIT 8103 |
-|  5 Dec | ?? | ?? | EDIT 8103 |
+|  5 Dec | [Cătălin Hrițcu](https://prosecco.gforge.inria.fr/personal/hritcu/) | [When Good Components Go Bad: Formally Secure Compilation Despite Dynamic Compromise](https://www.cse.chalmers.se/research/group/security/talk/css-talk27/) | At **14:00**, Room ES52  |
 | 12 Dec | Andreas? | NbE course presentations | ?? |
 | 19 Dec | ?? | ?? | ?? |
 
