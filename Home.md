@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 21 Nov | _ | _ | No meeting |
 | 28 Nov | Jannis | [MSc thesis: A reflexive graph model for sized types](Abstracts.2019.SizedTypes) | EDIT 8103 |
 |  5 Dec | [Cătălin Hrițcu](https://prosecco.gforge.inria.fr/personal/hritcu/) | [When Good Components Go Bad: Formally Secure Compilation Despite Dynamic Compromise](https://www.cse.chalmers.se/research/group/security/talk/css-talk27/) | At **14:00**, Room ES52  |
-| 12 Dec | Andreas | NbE course presentation (Nachi) | ?? |
+| 12 Dec | Andreas, Nachi | [From syntax to semantics and back: Demystifying NbE](Abstracts.2019.DemystifyingNbE) | NbE course presentation |
 | 19 Dec | ?? | ?? | ?? |
 
 
