@@ -10,6 +10,8 @@ In this talk, I intend to motivate a syntactic explanation for this semantic pro
 
 All the ideas in this talk are based on the paper "Intuitionistic model constructions and normalization proofs" by Dybjer and Coquand. If time permits, I will also briefly discuss the glueing construction from this paper in the context of NbE.
 
+Link to code: https://github.com/nachivpn/gluetn
+
 ## Reading
 
 1. [Intuitionistic model constructions and normalization proofs. T Coquand and P Dybjer](http://www.cse.chalmers.se/~peterd/papers/GlueingTypes93.pdf)
