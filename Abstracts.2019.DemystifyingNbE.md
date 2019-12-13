@@ -10,7 +10,11 @@ In this talk, I intend to motivate a syntactic explanation for this semantic pro
 
 All the ideas in this talk are based on the paper "Intuitionistic model constructions and normalization proofs" by Dybjer and Coquand. If time permits, I will also briefly discuss the glueing construction from this paper in the context of NbE.
 
-Link to code: https://github.com/nachivpn/gluetn
+## Code and Exercises
+
+* [Code from the talk (with exercises)](https://github.com/InitialTypes/Club/blob/master/lectures/demystifying-nbe.agda)
+* [Full implementation of the paper and more](https://github.com/nachivpn/gluetn)
+* [Normalization using initial algebra semantics (by Fabien and Carlos)](https://github.com/nachivpn/nbe-course/blob/cl/src/CL.agda)
 
 ## Reading
 
