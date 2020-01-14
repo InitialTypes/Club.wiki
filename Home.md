@@ -23,10 +23,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 27 Feb |  |  |  |
 | 5 Mar |  |  |  |
 | 12 Mar |  |  |  |
-| 19 Mar |  |  |  |
+| 19 Mar |  |  | Exams |
 | 26 Mar |  |  |  |
 | 2 Apr |  |  |  |
-| 9 Apr |  |  |  |
+| 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
 | 23 Apr |  |  |  |
 | 30 Apr |  |  |  |
@@ -34,7 +34,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 May |  |  |  |
 | 21 May |  |  |  |
 | 28 May |  |  |  |
-| 4 Jun |  |  |  |
+| 4 Jun |  |  | Exams |
 | 11 Jun |  |  |  |
 | 18 Jun |  |  |  |
 
