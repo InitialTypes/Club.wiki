@@ -6,6 +6,44 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 ## Academic year 2019/20
 
+### LP3/4 (Jan-Jun 2020):
+
+- EDIT Analysen booked 16 January - 18 June.
+- Exceptions:
+  * EDIT 8103 on 30 January and 16 April.
+
+| Date | Leader | Topic | Remark |
+|---|---|---|---|
+| 16 Jan | _ | Planning | |
+| 23 Jan |  |  |  |
+| 30 Jan |  |  | EDIT 8103 |
+| 6 Feb |  |  |  |
+| 13 Feb |  |  |  |
+| 20 Feb |  |  |  |
+| 27 Feb |  |  |  |
+| 5 Mar |  |  |  |
+| 12 Mar |  |  |  |
+| 19 Mar |  |  |  |
+| 26 Mar |  |  |  |
+| 2 Apr |  |  |  |
+| 9 Apr |  |  |  |
+| 16 Apr |  |  | EDIT 8103 |
+| 23 Apr |  |  |  |
+| 30 Apr |  |  |  |
+| 7 May |  |  |  |
+| 14 May |  |  |  |
+| 21 May |  |  |  |
+| 28 May |  |  |  |
+| 4 Jun |  |  |  |
+| 11 Jun |  |  |  |
+| 18 Jun |  |  |  |
+
+
+
+
+
+
+
 ### LP1/2 (Sep-Dec 2019):
 
 - EDIT Analysen booked 26 September - 19 December.
