@@ -74,8 +74,8 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Normalization~~
 - ~~Logical Relations~~
 - Parametricity
-- Moggi's Computational Lambda Calculus and Monads (Sandro)
-- How to formalize stuff in Agda
+- ~~Moggi's Computational Lambda Calculus and Monads~~ (Sandro's [abstract](Abstracts.2019.Monads))
+- ~~How to formalize stuff in Agda~~ (Jesper's [abstract](Abstracts.2019.AgdaIntro))
 - Session types
 - (Categorical) models of type theory
 - Internal type theory (Categories with Families) (invite Peter Dybjer)
