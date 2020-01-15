@@ -1,3 +1,7 @@
+# Classical proofs as programs
+
+*by Ayberk Tosun*
+
 ## Abstract
 
 The insight that Felleisen et al's control operator `C` has the typing `¬¬A →

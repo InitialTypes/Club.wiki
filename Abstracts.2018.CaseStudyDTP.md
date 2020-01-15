@@ -1,4 +1,6 @@
-# Ulf Norell, A case study in dependently typed programming
+# A case study in dependently typed programming
+
+*by Ulf Norell*
 
 In traditional program verification you first write a program and then prove that
 it satisfies the desired properties. Correct-by-construction dependently typed

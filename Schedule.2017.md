@@ -40,9 +40,9 @@ Results (green = yes, yellow = maybe):
 | 22 Mar | Konstantinos | Dependent type theory: judgements and rules | absent: AA,SS |
 | 29 Mar | Frederik HI | Proofs in Homotopy Type Theory | Thu before Easter; absent: AA |
 | 5 Apr  | AA      | Logical relations, normalization | |
-| 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Pure-Type-Systems-(PTS)]] | Department day |
+| 12 Apr | Sandro  | [[Pure Type Systems (PTS)\|Abstracts.2017.PTS]] | Department day |
 | 19 Apr | ---     | --- | absent: AA |
-| 26 Apr | Sandro  | More on [[PTSs\|Pure-Type-Systems-(PTS)]] | absent: AA |
+| 26 Apr | Sandro  | More on [[PTSs\|Abstracts.2017.PTS]] | absent: AA |
 | 3 May  | Jesper | The Agda's New Sorts: a pure type system with universe polymorphism | |
 | 10 May | --- | --- | Ascension day
 | 17 May | Frederik HI | Univalent categories | |

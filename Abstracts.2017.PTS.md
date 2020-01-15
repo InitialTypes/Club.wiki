@@ -1,6 +1,10 @@
+# Pure Type Systems (PTS)
+
+*by Sandro Stucki*
+
 ITC Meeting on Thursday, 11 April 2018, 4pm in EDIT 3364.
 
-# Abstract
+## Abstract
 
 The framework of _Pure Type Systems_ (PTS) captures many interesting typed lambda calculi
 including the simply typed lambda calculus, System F and the Calculus

@@ -1,5 +1,6 @@
-A graphical calculus interpreting lambda-calculus
-=================================================
+# A graphical calculus interpreting lambda-calculus
+
+*by Joel Sjögren*
 
 We use graphs to look at symmetries and asymmetries of the
 lambda calculus. A function t is typically thought of as a
