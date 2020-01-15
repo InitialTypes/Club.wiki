@@ -127,6 +127,9 @@ New topics on 26/09/2019:
 * Induction recursion (invite Peter Dybjer)
 * NbE and Partial Evaluation (Peter Dybjer/Andreas Abel)
 
+New topics on 16/01/2020:
+* Partiality and general recursion in type theory (invite Ana)
+
 ## Previous schedules
 
 - [[Academic year 2017-2018|Schedule.2017]]
