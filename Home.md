@@ -14,7 +14,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
-| 16 Jan | _ | Planning | |
+| 16 Jan | _ | Planning | Absent: Andreas |
 | 23 Jan |  |  |  |
 | 30 Jan |  |  | EDIT 8103 |
 | 6 Feb |  |  |  |
