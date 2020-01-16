@@ -16,8 +16,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |---|---|---|---|
 | 16 Jan | _ | Planning | Absent: Andreas |
 | 23 Jan | Peter Dybjer | [Categories with Families and their variations](Abstracts.2019.CwFs) |  |
-| 30 Jan | Riccardo | Compiler optimization in functional languages | EDIT 8103. |
-| 6 Feb | Matthi | Abstract Interpretation |  |
+| 30 Jan | Riccardo | Compiler optimization in functional languages | EDIT 8103 |
+| 6 Feb | Matthí | Abstract Interpretation |  |
 | 13 Feb | Joel | Kan extensions, the big picture of limits and colimits |  |
 | 20 Feb | Carlos | Completeness for Modal logic and IPL |  |
 | 27 Feb | Mattias | Set Theory |  |
@@ -134,7 +134,6 @@ New topics on 16/01/2020:
 * Team semantics for dependence logic (Irene)
 * F-algebras, inductive types and folds (invite Patrik)
 * Linear types (invite Jean-Philippe)
-* Models of type theory (Fabien?)
 
 ## Previous schedules
 
