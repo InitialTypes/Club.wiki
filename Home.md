@@ -82,7 +82,7 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Homotopy type theory~~
 - ~~Cubical type theory~~
 - Foundations of mathematics
-  * ~~Set theory~~ (Matthias' [notes](https://github.com/InitialTypes/Club/blob/master/lectures/ZFC/Lecture%5BZFC-FOM%5D.pdf))
+  * ~~Set theory~~ (Mattias' [notes](https://github.com/InitialTypes/Club/blob/master/lectures/ZFC/Lecture%5BZFC-FOM%5D.pdf))
   * Type theory (calculus of constructions - invite Thierry)
   * Category theory
 - What is "computational content"?
