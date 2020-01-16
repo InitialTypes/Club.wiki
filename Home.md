@@ -18,11 +18,11 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 23 Jan | Peter Dybjer | [Categories with Families and their variations](Abstracts.2019.CwFs) |  |
 | 30 Jan | Riccardo | Compiler optimization in functional languages | EDIT 8103 |
 | 6 Feb | Matthí | Abstract Interpretation |  |
-| 13 Feb | Joel | Kan extensions, the big picture of limits and colimits |  |
-| 20 Feb | Carlos | Completeness for Modal logic and IPL |  |
-| 27 Feb | Mattias | Set Theory |  |
-| 5 Mar |  |  | Invite Ana? |
-| 12 Mar | Nachi | Normalization for categorical combinators |  |
+| 13 Feb | Joel | Kan extensions: the big picture of limits and colimits |  |
+| 20 Feb | Carlos | Completeness for Modal and Intuitionistic Propositional Logic |  |
+| 27 Feb | Mattias | Set Theory | |
+| 5 Mar |  | | Invite Ana? |
+| 12 Mar | Nachi | Categorical Combinators | |
 | 19 Mar |  |  | Exams |
 | 26 Mar |  |  | Invite Ana? |
 | 2 Apr |  |  | Invite Victor? |
