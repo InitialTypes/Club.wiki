@@ -129,6 +129,9 @@ New topics on 26/09/2019:
 
 New topics on 16/01/2020:
 * Partiality and general recursion in type theory (invite Ana)
+* Abstract interpretation (invite Matthías)
+* Semantic completeness for modal and intuitionistic logic
+* Team semantics for dependence logic
 
 ## Previous schedules
 
