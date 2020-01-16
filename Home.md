@@ -15,7 +15,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 16 Jan | _ | Planning | Absent: Andreas |
-| 23 Jan | Peter Dybjer | Categories with Families |  |
+| 23 Jan | Peter Dybjer | Categories with Families and their variations |  |
 | 30 Jan |  |  | EDIT 8103 |
 | 6 Feb |  |  |  |
 | 13 Feb |  |  |  |
