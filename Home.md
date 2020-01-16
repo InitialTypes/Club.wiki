@@ -19,7 +19,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Jan |  |  | EDIT 8103 |
 | 6 Feb |  |  |  |
 | 13 Feb |  |  |  |
-| 20 Feb | Carlos | Completeness for Modal logic and IPL |  |
+| 20 Feb | Carlos | [Completeness for Modal logic and IPL](Abstracts.2019.Logic.Kripke) |  |
 | 27 Feb |  |  |  |
 | 5 Mar |  |  |  |
 | 12 Mar |  |  |  |
@@ -130,7 +130,7 @@ New topics on 26/09/2019:
 New topics on 16/01/2020:
 * Partiality and general recursion in type theory (invite Ana)
 * Abstract interpretation (invite Matthías)
-* Semantic completeness for modal and intuitionistic logic
+* ~~Semantic completeness for modal and intuitionistic logic~~ (Carlos' [abstract](Abstracts.2019.Logic.Kripke))
 * Team semantics for dependence logic
 
 ## Previous schedules
