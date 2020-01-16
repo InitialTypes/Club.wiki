@@ -19,7 +19,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Jan |  |  | EDIT 8103 |
 | 6 Feb |  |  |  |
 | 13 Feb |  |  |  |
-| 20 Feb |  |  |  |
+| 20 Feb | Carlos | Completeness for Modal logic and IPL |  |
 | 27 Feb |  |  |  |
 | 5 Mar |  |  |  |
 | 12 Mar |  |  |  |
