@@ -25,7 +25,7 @@ Results (green = yes, yellow = maybe):
 | 18 Jan | Andrea  | Cubical Agda tutorial, exercises | |
 | 25 Jan | Folkmar, Jannis, Matthías, Nachi, Sólrún | Short presentations | (Away: Sandro, Andrea, Frederik HI) |
 | 01 Feb | Sandro | Categories: Functors etc. | Agda meeting in Budapest (Max opens the room!) |
-| 08 Feb | Matthias Olsson | Set theory (ZFC) | room EDIT 8103 |
+| 08 Feb | Mattias Olsson | Set theory (ZFC) | room EDIT 8103 |
 | 15 Feb | Jesper | Unification, exercises | Studentkårens dag, AA away |
 | 22 Feb | AA     | Normalization, exercises | Lambda Days (Krakow) |
 | 01 Mar | Konstantinos | CwFs, exercises | |
