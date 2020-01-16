@@ -16,16 +16,16 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 |---|---|---|---|
 | 16 Jan | _ | Planning | Absent: Andreas |
 | 23 Jan | Peter Dybjer | [Categories with Families and their variations](Abstracts.2019.CwFs) |  |
-| 30 Jan |  |  | EDIT 8103 |
-| 6 Feb |  |  |  |
-| 13 Feb |  |  |  |
-| 20 Feb | Carlos | [Completeness for Modal logic and IPL](Abstracts.2019.Logic.Kripke) |  |
-| 27 Feb |  |  |  |
-| 5 Mar |  |  |  |
-| 12 Mar |  |  |  |
+| 30 Jan | Riccardo | Compiler optimization in functional languages | EDIT 8103. |
+| 6 Feb | Matthi | Abstract Interpretation |  |
+| 13 Feb | Joel | Kan extensions, the big picture of limits and colimits |  |
+| 20 Feb | Carlos | Completeness for Modal logic and IPL |  |
+| 27 Feb | Mattias | Set Theory |  |
+| 5 Mar |  |  | Invite Ana? |
+| 12 Mar | Nachi | Normalization for categorical combinators |  |
 | 19 Mar |  |  | Exams |
-| 26 Mar |  |  | Pub? |
-| 2 Apr |  |  |  |
+| 26 Mar |  |  | Invite Ana? |
+| 2 Apr |  |  | Invite Victor? |
 | 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
 | 23 Apr |  |  | [MGS](http://www.cs.nott.ac.uk/MGS/) |
