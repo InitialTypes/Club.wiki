@@ -15,7 +15,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 16 Jan | _ | Planning | Absent: Andreas |
-| 23 Jan | Peter Dybjer | Categories with Families and their variations |  |
+| 23 Jan | Peter Dybjer | [Categories with Families and their variations](Abstracts.2019.CwFs) |  |
 | 30 Jan |  |  | EDIT 8103 |
 | 6 Feb |  |  |  |
 | 13 Feb |  |  |  |
@@ -78,7 +78,7 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~How to formalize stuff in Agda~~ (Jesper's [abstract](Abstracts.2019.AgdaIntro))
 - Session types
 - (Categorical) models of type theory
-- Internal type theory (Categories with Families) (invite Peter Dybjer)
+- ~~Internal type theory (Categories with Families)~~ (Peter's [abstract](Abstracts.2019.CwFs), Konstantinos' [code](https://github.com/InitialTypes/Club/tree/master/lectures/cwfs-ex))
 - ~~Homotopy type theory~~
 - ~~Cubical type theory~~
 - Foundations of mathematics
