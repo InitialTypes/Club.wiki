@@ -73,7 +73,7 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (AA)~~
 - ~~Normalization~~
 - ~~Logical Relations~~
-- Parametricity
+- Parametricity (invite Jean-Philippe) 
 - ~~Moggi's Computational Lambda Calculus and Monads~~ (Sandro's [abstract](Abstracts.2019.Monads))
 - ~~How to formalize stuff in Agda~~ (Jesper's [abstract](Abstracts.2019.AgdaIntro))
 - Session types
@@ -131,7 +131,10 @@ New topics on 16/01/2020:
 * Partiality and general recursion in type theory (invite Ana)
 * Abstract interpretation (invite Matthías)
 * ~~Semantic completeness for modal and intuitionistic logic~~ (Carlos' [abstract](Abstracts.2019.Logic.Kripke))
-* Team semantics for dependence logic
+* Team semantics for dependence logic (Irene)
+* F-algebras, inductive types and folds (invite Patrik)
+* Linear types (invite Jean-Philippe)
+* Models of type theory (Fabien?)
 
 ## Previous schedules
 
