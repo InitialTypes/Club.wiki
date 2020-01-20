@@ -32,6 +32,6 @@
 * Sandro Stucki, [Gray-Box Monitoring of Hyperproperties](Abstracts.2019.GrayBoxMonitoring)
 * Jannis Limperg, [A Reflexive Graph Model of Sized Types](Abstracts.2019.SizedTypes)
 * Nachiappan Valliappan, [From syntax to semantics and back: Demystifying NbE](Abstracts.2019.DemystifyingNbE)
-* Peter Dybjer, [Categories with Families and their variations](Abstracts.2019.CwFs)
+* Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs)
 
 ## [2020](Schedule.2020)
