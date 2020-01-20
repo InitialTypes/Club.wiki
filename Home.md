@@ -15,7 +15,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 16 Jan | _ | Planning | Absent: Andreas |
-| 23 Jan | Peter Dybjer | [Categories with Families and their variations](Abstracts.2019.CwFs) |  |
+| 23 Jan | Peter Dybjer | [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs) |  |
 | 30 Jan | Riccardo | Compiler optimization in functional languages | EDIT 8103 |
 | 6 Feb | Matthí | Abstract Interpretation |  |
 | 13 Feb | Joel | Kan extensions: the big picture of limits and colimits |  |
