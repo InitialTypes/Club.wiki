@@ -1,5 +1,9 @@
-# Categories with Families and their variations
+# Categories with Families: Unityped, Simply Typed, and Dependently Typed
 
 *by Peter Dybjer*
 
-*TBD*
+## Abstract
+
+We show how the categorical logic of untyped, simply typed and dependently typed lambda calculus can be structured around the notion of category with families (cwf). To this end we introduce subcategories of simply typed cwfs (scwfs), where types do not depend on variables, and unityped cwfs (ucwfs), where there is only one type.
+
+This is joint work with Simon Castellan, IRISA Rennes and Pierre Clairambault, ENS Lyon.
