@@ -8,6 +8,14 @@ We show how the categorical logic of untyped, simply typed and dependently typed
 
 This is joint work with Simon Castellan, IRISA Rennes and Pierre Clairambault, ENS Lyon.
 
+## Keywords
+
+Essentially algebraic theory, generalized algebraic theory, covariant
+functor, contravariant functor, presheaf, natural transformation,
+category of elements (of a functor), category with families,
+contextual category, multicategory, cartesian operad, Lawvere theory,
+hyperdoctrine.
+
 ## References
 
 1. Simon Castellan, Pierre Clairambault, Peter Dybjer. Categories
