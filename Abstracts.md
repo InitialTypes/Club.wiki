@@ -2,11 +2,11 @@
 
 *(in chronological order)*
 
-## [2017](Schedule.2017)
+## [2017-2018](Schedule.2017)
 
 * Sandro Stucki, [Pure Type Systems (PTS)](Abstracts.2017.PTS)
 
-## [2018](Schedule.2018)
+## [2018-2019](Schedule.2018)
 
 * Joel Sjögren, [A graphical calculus interpreting lambda-calculus](Abstracts.2018.GraphLam)
 * Ulf Norell, [A case study in dependently typed programming](Abstracts.2018.CaseStudyDTP)
@@ -25,7 +25,7 @@
 * Joel Sjögren, [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq)
 * Nachiappan Valliappan, [Fine structure of linear logic](Abstracts.2018.LinLog)
 
-## [2019](Schedule.2019)
+## [2019-2020](Schedule.2019)
 
 * Jesper Cockx, [How to formalize stuff in Agda](Abstracts.2019.AgdaIntro)
 * Sandro Stucki, [Moggi's Computational Lambda Calculus and Monads](Abstracts.2019.Monads)
@@ -33,5 +33,7 @@
 * Jannis Limperg, [A Reflexive Graph Model of Sized Types](Abstracts.2019.SizedTypes)
 * Nachiappan Valliappan, [From syntax to semantics and back: Demystifying NbE](Abstracts.2019.DemystifyingNbE)
 * Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs)
+* Riccardo Zanetti, [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing)
 
-## [2020](Schedule.2020)
+
+## [2020-2021](Schedule.2020)
