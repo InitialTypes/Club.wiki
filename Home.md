@@ -33,7 +33,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 7 May |  |  |  |
 | 14 May |  |  |  |
 | 21 May |  |  |  |
-| 28 May |  |  |  |
+| 28 May |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
 | 4 Jun |  |  | Exams |
 | 11 Jun |  |  | BBQ? |
 | 18 Jun |  |  |  |
