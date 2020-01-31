@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 12 Mar | Nachi | Categorical Combinators | |
 | 19 Mar |  |  | Exams |
 | 26 Mar |  |  | Invite Ana? |
-| 2 Apr |  |  | Invite Victor? |
+| 2 Apr |  |  | Invite Víctor? |
 | 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
 | 23 Apr |  |  | [MGS](http://www.cs.nott.ac.uk/MGS/) |
