@@ -132,7 +132,7 @@ New topics on 16/01/2020:
 * Abstract interpretation (invite Matthías)
 * ~~Semantic completeness for modal and intuitionistic logic~~ (Carlos' [abstract](Abstracts.2019.Logic.Kripke))
 * Team semantics for dependence logic (Irene)
-* F-algebras, inductive types and folds (invite Patrik)
+* Fixpoints of functors, *F*-algebras/algebras for endofunctors, inductive types and folds (invite Patrik)
 * Linear types (invite Jean-Philippe)
 
 ## Previous schedules
