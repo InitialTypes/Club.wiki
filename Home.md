@@ -17,7 +17,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 16 Jan | _ | Planning | Absent: Andreas |
 | 23 Jan | Peter Dybjer | [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs) |  |
 | 30 Jan | Riccardo | [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing) | EDIT 8103 |
-| 6 Feb | Matthí | Abstract Interpretation |  |
+| 6 Feb | Matthí | [Abstract Interpretation](Abstracts.2019.AI) |  |
 | 13 Feb | Joel | Kan extensions: the big picture of limits and colimits |  |
 | 20 Feb | Carlos | Completeness for Modal and Intuitionistic Propositional Logic |  |
 | 27 Feb | Mattias | Set Theory | |
