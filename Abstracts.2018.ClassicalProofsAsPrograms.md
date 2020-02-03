@@ -33,10 +33,9 @@ presentation of [2] that addresses three main questions:
 
 ## Other Reading
 
-There is also a note on the same topic written by Robert Constable
-http://www.nuprl.org/documents/Constable/LecturesOn.html.
+There are also [lecture notes](http://www.nuprl.org/documents/Constable/ClassicalProofsasPrograms.pdf) on the same topic written by Robert Constable.
 
-## An [Example](../raw/master/lectures/classical-proofs-as-programs.agda) in Agda
+## An [Example](../raw/master/lectures/classical-proofs-as-programs.agda) in Agda (cf. Constable's lecture notes, pp. 25-27)
 
 ```agda
 module TopLevel where
