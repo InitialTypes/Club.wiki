@@ -32,7 +32,7 @@ presentation of [2] that addresses three main questions:
 There is also a note on the same topic written by Robert Constable
 http://www.nuprl.org/documents/Constable/LecturesOn.html.
 
-## An Example in Agda
+## An [Example](../raw/master/lectures/classical-proofs-as-programs.agda) in Agda
 
 ```agda
 module TopLevel where
