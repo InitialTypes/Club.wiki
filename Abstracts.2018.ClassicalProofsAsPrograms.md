@@ -18,17 +18,19 @@ presentation of [2] that addresses three main questions:
   proof?
 * Why is this restricted to Π⁰₂ sentences?
 
-[1] Griffin, Timothy G. "A formulae-as-type notion of control." Proceedings of
-the 17th ACM SIGPLAN-SIGACT symposium on Principles of programming languages.
-ACM, 1989.
+## References
 
-[2] Murthy, Chetan R. "Classical proofs as programs: How, what and why."
-Constructivity in Computer Science. Springer, Berlin, Heidelberg, 1992. 71-88.
+1. Griffin, Timothy G. "A formulae-as-type notion of control." Proceedings of
+   the 17th ACM SIGPLAN-SIGACT symposium on Principles of programming languages.
+   ACM, 1989.
+
+2. Murthy, Chetan R. "Classical proofs as programs: How, what and why."
+   Constructivity in Computer Science. Springer, Berlin, Heidelberg, 1992. 71-88.
 
 ## Other Reading
 
 There is also a note on the same topic written by Robert Constable
-http://www.nuprl.org/documents/Constable/LecturesOn.html. 
+http://www.nuprl.org/documents/Constable/LecturesOn.html.
 
 ## An Example in Agda
 
