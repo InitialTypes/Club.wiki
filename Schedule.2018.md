@@ -51,3 +51,4 @@
 | 23 May | Carlos | Normalization by evaluation for a monadic language with subtyping | |
 | 30 May | | | public holiday (Ascension day) |
 | 06 Jun | | BBQ! | public holiday (national day) |
+| 12 Jul | David Reboullet | Models of dependent type theory and the univalence axiom |
