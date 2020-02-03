@@ -27,6 +27,10 @@ presentation of [2] that addresses three main questions:
 2. Murthy, Chetan R. "Classical proofs as programs: How, what and why."
    Constructivity in Computer Science. Springer, Berlin, Heidelberg, 1992. 71-88.
 
+3. Friedman, Harvey. "Classically and intuitionistically provably
+   recursive functions." Proceedings of Higher Set Theory,
+   Oberwolfach. Springer, Berlin, Heidelberg, 1978. 21-28.
+
 ## Other Reading
 
 There is also a note on the same topic written by Robert Constable
