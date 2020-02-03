@@ -30,6 +30,7 @@
 * Jesper Cockx, [How to formalize stuff in Agda](Abstracts.2019.AgdaIntro)
 * Sandro Stucki, [Moggi's Computational Lambda Calculus and Monads](Abstracts.2019.Monads)
 * Sandro Stucki, [Gray-Box Monitoring of Hyperproperties](Abstracts.2019.GrayBoxMonitoring)
+* Abraham Wolk, [Constructive Mathematics and Computer Programming](Abstracts.2019.ConstructiveMathsAndProgramming)
 * Jannis Limperg, [A Reflexive Graph Model of Sized Types](Abstracts.2019.SizedTypes)
 * Nachiappan Valliappan, [From syntax to semantics and back: Demystifying NbE](Abstracts.2019.DemystifyingNbE)
 * Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs)
