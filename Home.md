@@ -77,7 +77,7 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Moggi's Computational Lambda Calculus and Monads~~ (Sandro's [abstract](Abstracts.2019.Monads))
 - ~~How to formalize stuff in Agda~~ (Jesper's [abstract](Abstracts.2019.AgdaIntro))
 - Session types
-- (Categorical) models of type theory
+- ~~(Categorical) models of type theory~~ (Christian presented locally cartesian closed categories)
 - ~~Internal type theory (Categories with Families)~~ (Peter's [abstract](Abstracts.2019.CwFs), Konstantinos' [code](https://github.com/InitialTypes/Club/tree/master/lectures/cwfs-ex))
 - ~~Homotopy type theory~~
 - ~~Cubical type theory~~
@@ -117,7 +117,6 @@ New topics added on 31/05/2018:
 New topics on 13/09/2018:
 * ~~Formal biology (Sandro)~~
 * Inductive and coinductive types, (co)pattern matching (Jesper)
-* Models of type theory (invite Christian?)
 * Type intervals and subtyping (Sandro)
 * Polarities in type theory (Sandro or Andreas A)
 * Sized types: practice/tutorial + theory (in that order (according to Sandro)) (Andreas or Andrea)
