@@ -127,7 +127,7 @@ New topics on 26/09/2019:
 * NbE and Partial Evaluation (Peter Dybjer/Andreas Abel)
 
 New topics on 16/01/2020:
-* Partiality and general recursion in type theory (invite Ana)
+* Partiality and general recursion in type theory (Ana)
 * ~~Abstract interpretation~~ (Matthías' [abstract](Abstracts.2019.AI))
 * ~~Semantic completeness for modal and intuitionistic logic~~ (Carlos' [abstract](Abstracts.2019.Logic.Kripke))
 * Team semantics for dependence logic (invite Irene)
