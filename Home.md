@@ -21,10 +21,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 13 Feb | Joel | Kan extensions: the big picture of limits and colimits |  |
 | 20 Feb | Carlos | Completeness for Modal and Intuitionistic Propositional Logic |  |
 | 27 Feb | Mattias | Set Theory | |
-| 5 Mar |  | | Invite Ana?; Absent: Andreas |
+| 5 Mar |  | | Absent: Andreas |
 | 12 Mar | Nachi | Categorical Combinators | |
 | 19 Mar |  |  | Exams |
-| 26 Mar |  |  | Invite Ana? |
+| 26 Mar | Ana | Partiality and general recursion in type theory | |
 | 2 Apr |  |  | Invite Víctor? |
 | 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
