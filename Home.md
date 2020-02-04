@@ -134,6 +134,7 @@ New topics on 16/01/2020:
 * Fixpoints of functors, *F*-algebras/algebras for endofunctors, inductive types and folds (invite Patrik)
 * Linear types (invite Jean-Philippe)
 * Classical proofs as programs: Parigot's lambda-mu calculus, continuation semantics
+* Monadic reflection, and delimited continuations
 
 ## Previous schedules
 
