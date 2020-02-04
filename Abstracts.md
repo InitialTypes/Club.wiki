@@ -8,6 +8,7 @@
 
 ## [2018-2019](Schedule.2018)
 
+* Jannis Limperg, [The Yoneda Embedding](Abstracts.2018.Yoneda)
 * Joel Sjögren, [A graphical calculus interpreting lambda-calculus](Abstracts.2018.GraphLam)
 * Ulf Norell, [A case study in dependently typed programming](Abstracts.2018.CaseStudyDTP)
 * Ayberk Tosun, [Classical proofs as programs](Abstracts.2018.ClassicalProofsAsPrograms)

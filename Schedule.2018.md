@@ -10,8 +10,8 @@
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
 | 13 Sep | AA | Planning | EDIT 8103 |
-| 20 Sep | Jannis Limperg | The Yoneda Embedding | EDIT 3364 as usual |
-| 27 Sep | | Yoneda exercises and more | EDIT 3364; ICFP |
+| 20 Sep | Jannis Limperg | [The Yoneda Embedding](Abstracts.2018.Yoneda) | EDIT 3364 as usual |
+| 27 Sep | Jannis Limperg | [Yoneda exercises and more](Abstracts.2018.Yoneda#Exercises) | EDIT 3364; ICFP |
 | 04 Oct | Sandro Stucki | Formal biology + categorical semantics | absent: AA
 | 11 Oct | Sandro Stucki | Recap of [STLC-CCCs](STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
 | 18 Oct | | _no Meeting_ | Agda meeting in Nottingham; absent: AA, JC, AV
