@@ -23,3 +23,10 @@ Abstract Interpretation formalizes the idea of "abstraction" and "approximation"
    In Conference Record of the Fourth Annual ACM SIGPLAN-SIGACT
    Symposium on Principles of Programming Languages, pages 238—252,
    Los Angeles, California, 1977. ACM Press, New York, NY, USA.
+
+## Other reading
+
+A simple, intuitive, and informal introduction to abstract
+interpretation by Patrick Cousot is available from his web page:
+["Abstract Interpretation in a
+Nutshell."](https://www.di.ens.fr/~cousot/AI/IntroAbsInt.html)
