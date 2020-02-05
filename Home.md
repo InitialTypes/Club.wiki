@@ -135,6 +135,7 @@ New topics on 16/01/2020:
 * Linear types (invite Jean-Philippe)
 * Classical proofs as programs: Parigot's lambda-mu calculus, continuation semantics
 * Monadic reflection, and delimited continuations
+* Nominal sets, and their logic for freshness, abstraction and scoping of bound names
 
 ## Previous schedules
 
