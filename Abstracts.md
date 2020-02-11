@@ -37,5 +37,6 @@
 * Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs)
 * Riccardo Zanetti, [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing)
 * Matthías Páll Gissuarson, [Abstract Interpretation](Abstracts.2019.AI)
+* Joel Sjögren, [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan)
 
 ## [2020-2021](Schedule.2020)
