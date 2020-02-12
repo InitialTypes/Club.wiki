@@ -38,12 +38,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 11 Jun |  |  | BBQ? |
 | 18 Jun |  |  |  |
 | 25 Jun |  |  | [NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/) |
-
-
-
-
-
-
+| 30 Jul |  |  | [UniMath](https://unimath.github.io/cortona2020/) |
 
 ### LP1/2 (Sep-Dec 2019):
 
