@@ -19,7 +19,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Jan | Riccardo | [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing) | EDIT 8103 |
 | 6 Feb | Matthí | [Abstract Interpretation](Abstracts.2019.AI) |  |
 | 13 Feb | Joel | [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan) |  |
-| 20 Feb | Carlos | Completeness for Modal and Intuitionistic Propositional Logic |  |
+| 20 Feb | Carlos | [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC) |  |
 | 27 Feb | Mattias | Set Theory | |
 | 5 Mar |  | | [EWSCS](http://cs.ioc.ee/ewscs/2020/)<br>Absent: Andreas |
 | 12 Mar | Ana Bove | Partiality and general recursion in type theory | |
