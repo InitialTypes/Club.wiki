@@ -38,5 +38,6 @@
 * Riccardo Zanetti, [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing)
 * Matthías Páll Gissuarson, [Abstract Interpretation](Abstracts.2019.AI)
 * Joel Sjögren, [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan)
+* Carlos Tomé Cortiñas, [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC)
 
 ## [2020-2021](Schedule.2020)
