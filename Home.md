@@ -106,7 +106,7 @@ New topics added on 31/05/2018:
 * Kripke semantics (Jesper, following Aaron Stump's Agda book)
 * Initiality of CwF in cubical Agda (Andreas K)
 * Higher inductive types (Andrea?)
-* Models of type theory (set models, CwF's, contextual categories, ...)
+* Models of type theory (set models, comprehension categories, categories with families (CwF's), contextual categories, ...)
 * Topoi (David)
 * Higher-order unification (Víctor?)
 * ~~The Yoneda Embedding, Adjoints (Jannis)~~
