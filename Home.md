@@ -20,7 +20,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 6 Feb | Matthí | [Abstract Interpretation](Abstracts.2019.AI) |  |
 | 13 Feb | Joel | [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan) |  |
 | 20 Feb | Carlos | [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC) |  |
-| 27 Feb | Mattias | Set Theory | |
+| 27 Feb | ~~Mattias~~ | ~~Set Theory~~ | Stockholm-Göteborg type theory seminar at EDIT 8103 |
 | 5 Mar |  | | [EWSCS](http://cs.ioc.ee/ewscs/2020/)<br>Absent: Andreas |
 | 12 Mar | Ana Bove | Partiality and general recursion in type theory | |
 | 19 Mar |  |  | Exams |
