@@ -135,6 +135,7 @@ New topics on 16/01/2020:
 * Nominal sets, and their logic for freshness, abstraction and scoping of bound names
 * Some group theory as the theory of pointed connected groupoids in HoTT/UF
 * Domain-theoretic foundations of functional programming: The Scott model of PCF (Programming Computable Functionals)
+* Games…emantics
 
 ## Previous schedules
 
