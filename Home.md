@@ -131,7 +131,7 @@ New topics on 16/01/2020:
 * Fixpoints of functors, *F*-algebras/algebras for endofunctors, inductive types and folds (invite Patrik)
 * Linear types (invite Jean-Philippe)
 * Classical proofs as programs: Parigot's lambda-mu calculus, continuation semantics
-* Monadic reflection, and delimited continuations
+* Monadic reflection ("bridge between _value_ and _behaviour_ views of computational effects"), and delimited continuations
 * Nominal sets, and their logic for freshness, abstraction and scoping of bound names
 * Some group theory as the theory of pointed connected groupoids in HoTT/UF
 
