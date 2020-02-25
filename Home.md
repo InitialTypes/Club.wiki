@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 12 Mar | Ana Bove | Partiality and general recursion in type theory | |
 | 19 Mar |  |  | Exams |
 | 26 Mar | Nachi | Categorical Combinators | |
-| 2 Apr |  |  | Invite Víctor? |
+| 2 Apr |  |  | |
 | 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
 | 23 Apr |  |  | [MGS](http://www.cs.nott.ac.uk/MGS/) |
