@@ -134,6 +134,7 @@ New topics on 16/01/2020:
 * Monadic reflection ("bridge between _value_ and _behaviour_ views of computational effects"), and delimited continuations
 * Nominal sets, and their logic for freshness, abstraction and scoping of bound names
 * Some group theory as the theory of pointed connected groupoids in HoTT/UF
+* Domain-theoretic foundations of functional programming: The Scott model of PCF (Programming Computable Functionals)
 
 ## Previous schedules
 
