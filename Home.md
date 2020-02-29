@@ -40,6 +40,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 25 Jun |  |  | [NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/) |
 | 2–9 Jul |  |  | [OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/) |
 | 30 Jul |  |  | [UniMath](https://unimath.github.io/cortona2020/) |
+| 24 Sep |  |  | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php) |
 
 ### LP1/2 (Sep-Dec 2019):
 
