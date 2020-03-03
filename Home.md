@@ -76,8 +76,6 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Moggi's Computational Lambda Calculus and Monads~~ (Sandro's [abstract](Abstracts.2019.Monads))
 - ~~How to formalize stuff in Agda~~ (Jesper's [abstract](Abstracts.2019.AgdaIntro))
 - Session types
-- ~~(Categorical) models of type theory~~ (Christian presented locally cartesian closed categories)
-- ~~Internal type theory (Categories with Families)~~ (Peter's [abstract](Abstracts.2019.CwFs), Konstantinos' [code](https://github.com/InitialTypes/Club/tree/master/lectures/cwfs-ex))
 - ~~Homotopy type theory~~
 - ~~Cubical type theory~~
 - Foundations of mathematics
@@ -108,7 +106,18 @@ New topics added on 31/05/2018:
 * Kripke semantics (following Aaron Stump's Agda book, Andreas' [repo](https://github.com/andreasabel/ipl), Frederik's [abstract](Abstracts.2018.STLC.Kripke))
 * Initiality of CwF in cubical Agda (Andreas K)
 * Higher inductive types (Andrea?)
-* Models of type theory (set models, comprehension categories, categories with families (CwF's), contextual categories, ...)
+* [(Categorical) models of type
+  theory](https://ncatlab.org/nlab/show/categorical+model+of+dependent+types)
+  * set models
+  * (split, full) comprehension categories (Christian presented
+    locally cartesian closed categories)
+  * categories with attributes
+  * ~~categories with families (CwF's)~~/natural models (Peter's
+    [abstract](Abstracts.2019.CwFs), Konstantinos'
+    [code](https://github.com/InitialTypes/Club/tree/master/lectures/cwfs-ex))
+  * contextual categories
+  * ...
+  * tribes/type-theoretic fibration categories
 * Topoi (David)
 * Higher-order unification (Víctor?)
 * ~~The Yoneda Embedding~~ (Jannis' [abstract](Abstracts.2018.Yoneda))
