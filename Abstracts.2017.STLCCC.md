@@ -1,6 +1,8 @@
 # Simply-typed lambda calculus and cartesian closed categories
 
-Lecture scheduled for Thu, 29 Nov 2017.
+*by Andreas Abel*
+
+Lecture scheduled for Thu, 30 Nov 2017.
 
 ## Part 1: Lambda-calculus
 

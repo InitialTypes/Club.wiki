@@ -4,6 +4,7 @@
 
 ## [2017-2018](Schedule.2017)
 
+* Andreas Abel, [Simply-typed lambda calculus and cartesian closed categories](Abstracts.2017.STLCCC)
 * Sandro Stucki, [Pure Type Systems (PTS)](Abstracts.2017.PTS)
 
 ## [2018-2019](Schedule.2018)

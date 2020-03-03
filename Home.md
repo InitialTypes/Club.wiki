@@ -54,7 +54,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 26 Sep | _ | Planning | EDIT Analysen |
 |  3 Oct | Jesper | [How to formalize stuff in Agda](Abstracts.2019.AgdaIntro) | EDIT 8103; Absent: Andreas |
 | 10 Oct | Jesper | Hackathon: [Correct by Construction Programming in Agda](https://jespercockx.github.io/popl19-tutorial/) | Absent: Sandro, Andreas |
-| 17 Oct | Andreas | [STLC and CCCs](STLCCC) | |
+| 17 Oct | Andreas | [STLC and CCCs](Abstracts.2017.STLCCC) | |
 | 24 Oct | Sandro | [Moggi's Computational Lambda Calculus and Monads](Abstracts.2019.Monads) |  |
 | 31 Oct | Sandro | [Gray-Box Monitoring of Hyperproperties](Abstracts.2019.GrayBoxMonitoring) | Exams |
 |  7 Nov | Abraham Wolk | [Constructive mathematics and computer programming](Abstracts.2019.ConstructiveMathsAndProgramming) | Absent: Nachi |
@@ -69,7 +69,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
-- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda (AA)~~
+- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda~~ (Andreas' [abstract](Abstracts.2017.STLCCC), [notes](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf), and [code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src))
 - ~~Normalization~~
 - ~~Logical Relations~~
 - Parametricity (invite Jean-Philippe)

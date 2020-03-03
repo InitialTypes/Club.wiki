@@ -13,7 +13,7 @@
 | 20 Sep | Jannis Limperg | [The Yoneda Embedding](Abstracts.2018.Yoneda) | EDIT 3364 as usual |
 | 27 Sep | Jannis Limperg | [Yoneda exercises and more](Abstracts.2018.Yoneda#Exercises) | EDIT 3364; ICFP |
 | 04 Oct | Sandro Stucki | Formal biology + categorical semantics | absent: AA
-| 11 Oct | Sandro Stucki | Recap of [STLC-CCCs](STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
+| 11 Oct | Sandro Stucki | Recap of [STLC-CCCs](Abstracts.2017.STLCCC) (Curry-Howard-Lambek) | Room "Analysen" (EDIT 3xxx); absent: AA, JC, AV (Division meeting)
 | 18 Oct | | _no Meeting_ | Agda meeting in Nottingham; absent: AA, JC, AV
 | 25 Oct | Jesper Cockx | Inductive/coinductive types | 
 | 01 Nov | Christian Sattler | Locally cartesian closed categories (for modelling dependent types) | absent: JC
