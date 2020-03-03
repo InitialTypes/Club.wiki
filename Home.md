@@ -105,7 +105,7 @@ New topics added on 15/03/2018:
 * Contributing to agda/agda and agda/agda-stdlib
 
 New topics added on 31/05/2018:
-* Kripke semantics (Jesper, following Aaron Stump's Agda book)
+* Kripke semantics (following Aaron Stump's Agda book, Andreas' [repo](https://github.com/andreasabel/ipl), Frederik's [abstract](Abstracts.2018.STLC.Kripke))
 * Initiality of CwF in cubical Agda (Andreas K)
 * Higher inductive types (Andrea?)
 * Models of type theory (set models, comprehension categories, categories with families (CwF's), contextual categories, ...)
