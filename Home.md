@@ -111,7 +111,8 @@ New topics added on 31/05/2018:
 * Models of type theory (set models, comprehension categories, categories with families (CwF's), contextual categories, ...)
 * Topoi (David)
 * Higher-order unification (Víctor?)
-* ~~The Yoneda Embedding, Adjoints (Jannis)~~
+* ~~The Yoneda Embedding~~ (Jannis' [abstract](Abstracts.2018.Yoneda))
+* Adjoints
 
 New topics on 13/09/2018:
 * ~~Formal biology (Sandro)~~
