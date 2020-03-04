@@ -31,7 +31,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 23 Apr |  |  | [MGS](http://www.cs.nott.ac.uk/MGS/) |
 | 30 Apr |  |  |  |
 | 7 May |  |  |  |
-| 14 May |  |  |  |
+| 14 May | Mattias | Set Theory |  |
 | 21 May |  |  |  |
 | 28 May |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
 | 4 Jun |  |  | Exams |
