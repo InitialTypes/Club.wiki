@@ -148,6 +148,7 @@ New topics on 16/01/2020:
 * Some group theory as the theory of pointed connected groupoids in HoTT/UF
 * Domain-theoretic foundations of functional programming: The Scott model of PCF (Programming Computable Functionals)
 * Games…emantics
+* "Reynolds programme for category theory and programming languages" (logical relations and parametricity)
 
 ## Previous schedules
 
