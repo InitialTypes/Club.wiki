@@ -38,7 +38,7 @@ w is bound to 10
 
 > A value _is_, a computation _does_.
 
-> CBPV decomposes the [monad](Abstracts.2019.Monads) of Moggi and Filinski into an adjunction.
+> CBPV decomposes the [monad](Abstracts.2019.Monads) `T` of Moggi and Filinski into an adjunction `F ⊣ U`.
 
 > The belief that the categorical semantics of functionspace in call-by-name are easy is a consequence of a longstanding bias (going back to Church) towards functionspace, at the expense of other connectives. Try formulating a categorical semantics for sum type in call-by-name.
 > [..]
