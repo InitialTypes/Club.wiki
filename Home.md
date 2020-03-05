@@ -23,7 +23,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 27 Feb | ~~Mattias~~ | ~~Set Theory~~ | Stockholm-Göteborg type theory seminar in EDIT 8103 |
 | 5 Mar | _ | _ | No meeting.<br> [EWSCS](http://cs.ioc.ee/ewscs/2020/) |
 | 12 Mar | Ana Bove | [Partiality and general recursion in type theory](Abstracts.2019.Partiality) | |
-| 19 Mar | _ | Discussion: [Call-By-Push-Value (CBPV)](Abstracts.2019.CBPV) | Exams |
+| 19 Mar | _ | Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV) | Exams |
 | 26 Mar | Andreas | [Normalization by Evaluation for Call-By-Push-Value](Abstracts.2019.NbE.CBPV) | |
 | 2 Apr | Nachi | Categorical Combinators | |
 | 9 Apr |  |  | Easter? |
