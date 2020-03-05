@@ -2,7 +2,7 @@
 
 ## Discussion
 
-> A value is, a computation does.
+> A value _is_, a computation _does_.
 
 > CBPV decomposes the [monad](Abstracts.2019.Monads) of Moggi and Filinski into an adjunction.
 
