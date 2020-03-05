@@ -1,5 +1,39 @@
 # Call-By-Push-Value (CBPV)
 
+## Example
+
+The program
+
+```
+print "hello0";
+let x be 3.
+let y {- : U (nat → F nat) -} be thunk (print "hello1";
+                                        λz.                      -- "pop z"
+                                        print "we just popped"z;
+                                        produce x+z).
+print "hello2";
+(print "hello3";
+ 7'                                                              -- "push 7"
+ print "we just pushed 7";
+ force y) to w.                                                  -- "... >>= λw. ..."
+print "w is bound to"w;
+produce w+5                                                      -- "return $ w+5"
+```
+
+of type `F nat` outputs
+
+```
+hello0
+hello2
+hello3
+we just pushed 7
+hello1
+we just popped 7
+w is bound to 10
+```
+
+(see Section 1.5.2 for the example program, Section 3.2 and Figure 3.1 for the syntax of basic/effect-free CBPV, Section 3.4 for the extended syntax of printing CBPV)
+
 ## Discussion
 
 > A value _is_, a computation _does_.
