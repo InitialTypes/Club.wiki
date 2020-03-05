@@ -7,6 +7,8 @@
 > CBPV decomposes the [monad](Abstracts.2019.Monads) of Moggi and Filinski into an adjunction.
 
 > The belief that the categorical semantics of functionspace in call-by-name are easy is a consequence of a longstanding bias (going back to Church) towards functionspace, at the expense of other connectives. Try formulating a categorical semantics for sum type in call-by-name.
+> [..]
+> The perception of CBN's mathematical superiority (CBN satisfies the η-law for functions) is actually due to the fact that function types have been considered more important, and hence received more attention, than sum types (CBN does not satisfy the η-law for booleans) or even ground types.
 
 ## Bibliography
 
