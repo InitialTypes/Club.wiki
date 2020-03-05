@@ -68,4 +68,4 @@ w is bound to 10
 
 1. Paul Blain Levy. 2001. **["Call-By-Push-Value"](http://www.cs.bham.ac.uk/~pbl/papers/thesisqmwphd.pdf)**. [FAQ](https://www.cs.bham.ac.uk/~pbl/cbpv.html), [course notes](https://www.cs.bham.ac.uk/~pbl/mgsfastlam.pdf), [tutorial slides](https://www.cs.bham.ac.uk/~pbl/papers/cbpvefftt.pdf), [book](http://www.springer.com/computer/swe/book/978-1-4020-1730-8).
 2. Paul Blain Levy. 2006. ["Call-By-Push-Value: Decomposing Call-By-Value and Call-By-Name"](https://www.cs.bham.ac.uk/~pbl/papers/hosc05.pdf).
-3. Andreas Abel and Christian Sattler. 2019. ["Normalization by Evaluation for Call-by-Push-Value and Polarized Lambda-Calculus"](http://www.cse.chalmers.se/~abela/ppdp19.pdf).
+3. Andreas Abel and Christian Sattler. 2019. ["Normalization by Evaluation for Call-By-Push-Value and Polarized Lambda-Calculus"](http://www.cse.chalmers.se/~abela/ppdp19.pdf).
