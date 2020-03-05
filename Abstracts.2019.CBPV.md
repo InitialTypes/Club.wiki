@@ -50,6 +50,9 @@ w is bound to 10
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form ∑<sub>i ∈ I</sub> 𝟏 for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
 
+<dt>functor representation (Definition 61)</dt>
+<dd>an object V : 𝒞 (the "vertex") together with a family of bijections 𝒞(V,X) ≅ F(X) natural in X : 𝒞 for a set-valued functor F : 𝒞 → 𝐒𝐞𝐭</dd>
+
 <dt>oblique morphism (Definition 110)</dt>
 <dd>an element g ∈ O(X,<u>Y</u>) of a set-valued functor O : ℬ<sup>op</sup> × 𝒟 → 𝐒𝐞𝐭 such that all functors of the form O(-,<u>Y</u>) : ℬ<sup>op</sup> → 𝐒𝐞𝐭 for some <u>Y</u> : 𝒟 and O(X,-) : 𝒟 → 𝐒𝐞𝐭 for some X : ℬ are representable (corresponding to an adjunction from ℬ to 𝒟)</dd>
 </dl>
