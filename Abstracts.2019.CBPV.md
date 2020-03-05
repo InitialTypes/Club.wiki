@@ -10,6 +10,13 @@
 > [..]
 > The perception of CBN's mathematical superiority (CBN satisfies the η-law for functions) is actually due to the fact that function types have been considered more important, and hence received more attention, than sum types (CBN does not satisfy the η-law for booleans) or even ground types.
 
+## Definitions
+
+<dl>
+<dt>ground type (Definition 14)</dt>
+<dd>a type of the form ∑<sub>i ∈ I</sub> 𝟏 for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
+</dl>
+
 ## Bibliography
 
 1. Paul Blain Levy. 2001. ["Call-By-Push-Value"](http://www.cs.bham.ac.uk/~pbl/papers/thesisqmwphd.pdf). [FAQ](https://www.cs.bham.ac.uk/~pbl/cbpv.html), [course notes](https://www.cs.bham.ac.uk/~pbl/mgsfastlam.pdf), [book](http://www.springer.com/computer/swe/book/978-1-4020-1730-8).
