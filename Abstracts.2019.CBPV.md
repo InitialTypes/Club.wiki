@@ -57,6 +57,13 @@ w is bound to 10
 <dd>an element g ∈ O(X,<u>Y</u>) of a set-valued functor O : ℬ<sup>op</sup> × 𝒟 → 𝐒𝐞𝐭 such that all functors of the form O(-,<u>Y</u>) : ℬ<sup>op</sup> → 𝐒𝐞𝐭 for some <u>Y</u> : 𝒟 and O(X,-) : 𝒟 → 𝐒𝐞𝐭 for some X : ℬ are representable (corresponding to an adjunction from ℬ to 𝒟 given by the two representations)</dd>
 </dl>
 
+## Notes
+
+<dl>
+<dt>Parametrized Representability (Proposition 95)</dt>
+<dd>Let H : 𝒞 × 𝒟 → 𝐒𝐞𝐭 be a set-valued functor such that for each X : 𝒞 the set-valued functor H(X,-) : 𝒟 → 𝐒𝐞𝐭 has a representation F(X) : 𝒟, n(X) : 𝒟(F(X),-) ≅ H(X,-), then F extends uniquely to a functor from 𝒞 to 𝒟<sup>op</sup> so as to make n a natural isomorphism between 𝒟(F(-),-) and H.</dd>
+</dl>
+
 ## Bibliography
 
 1. Paul Blain Levy. 2001. ["Call-By-Push-Value"](http://www.cs.bham.ac.uk/~pbl/papers/thesisqmwphd.pdf). [FAQ](https://www.cs.bham.ac.uk/~pbl/cbpv.html), [course notes](https://www.cs.bham.ac.uk/~pbl/mgsfastlam.pdf), [book](http://www.springer.com/computer/swe/book/978-1-4020-1730-8).
