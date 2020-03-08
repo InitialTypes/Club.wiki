@@ -28,7 +28,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 2 Apr | Nachi | Categorical Combinators | |
 | 9 Apr |  |  | Easter? |
 | 16 Apr |  |  | EDIT 8103 |
-| 23 Apr |  |  | [MGS](http://www.cs.nott.ac.uk/MGS/) |
+| 23 Apr |  |  | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr |  |  |  |
 | 7 May |  |  |  |
 | 14 May | Mattias | Set Theory |  |
