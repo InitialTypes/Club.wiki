@@ -47,6 +47,43 @@ w is bound to 10
 ## Definitions
 
 <dl>
+<dt>reversible derivation (Section 2.3.4)</dt>
+<dd>a derivation
+<pre>
+Γ, Δ<sub>1</sub> ⊢ A<sub>1</sub> ⋯ Γ, Δ<sub>n</sub> ⊢ A<sub>n</sub>
+-----------------------
+        Γ, Δ ⊢ C
+</pre>
+
+such that there are operations
+
+* Θ : Tm(Γ, Δ<sub>1</sub>;A<sub>1</sub>) × ⋯ × Tm(Γ, Δ<sub>n</sub>;A<sub>n</sub>) → Tm(Γ, Δ;C)
+* Θ' : Tm(Γ, Δ;C) → Tm(Γ, Δ<sub>1</sub>;A<sub>1</sub>) × ⋯ × Tm(Γ, Δ<sub>n</sub>;A<sub>n</sub>)
+
+which are
+
+1. natural in Γ
+2. mutually inverse
+
+with respect to the equational theory (for instance,
+
+<pre>
+ Γ, A ⊢ B      Γ ⊢ A  Γ ⊢ B       Γ, A, B ⊢ C      Γ, A ⊢ C  Γ, B ⊢ C
+--------- →I   ------------ ×I   ------------ ×E   ------------------ +E
+Γ ⊢ A → B        Γ ⊢ A × B       Γ, A × B ⊢ C         Γ, A + B ⊢ C
+</pre>
+
+are reversible derivations while the derivations
+
+<pre>
+Γ ⊢ A  Γ ⊢ A → B        Γ ⊢ A           Γ ⊢ B
+---------------- →E   --------- +I<sub>l</sub>   --------- +I<sub>r</sub>
+      Γ ⊢ B           Γ ⊢ A + B       Γ ⊢ A + B
+</pre>
+
+are not reversible)
+</dd>
+
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form ∑<sub>i ∈ I</sub> 𝟏 for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
 
