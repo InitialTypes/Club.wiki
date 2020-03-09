@@ -87,6 +87,9 @@ are not reversible)
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form ∑<sub>i ∈ I</sub> 𝟏 for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
 
+<dt>complex value (Section 4.2)</dt>
+<dd>a term of the form <code>let x be V. W</code>, <code>pm V as { …, (i,x). W<sub>i</sub>, … }</code>, or <code>pm V as (x,y). W</code> where the <code>W</code> are values, that is a term pattern-matching into values (as opposed to computations; not allowed by basic CBPV)</dd>
+
 <dt>functor representation (Definition 61)</dt>
 <dd>an object V : 𝒞 (the "vertex") together with a family of bijections 𝒞(V,X) ≅ F(X) natural in X : 𝒞 for a set-valued functor F : 𝒞 → 𝐒𝐞𝐭</dd>
 
