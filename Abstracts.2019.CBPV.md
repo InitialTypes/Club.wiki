@@ -108,6 +108,13 @@ are not reversible)
 
 </dd>
 
+<dt>observational equivalence (Definition 4, Definition 6, Definition 20)</dt>
+<dd>the relation M ≃ M' on terms M, M' in terms of a notion of observations m, terminal terms T, and evaluation M⇓(m,T)
+
+* ∀ ground contexts C[], observations m, terminal terms T. C[M]⇓(m,T) ⇔ C[M']⇓(m,T) (at ground types)
+* ∀ contexts C[], observations m. (∃ terminal term T. C[M]⇓(m,T)) ⇔ (∃ terminal term T'. C[M']⇓(m,T')) (at all types)
+</dd>
+
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form <code>∑<sub>i ∈ I</sub> 𝟏</code> for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
 
