@@ -44,6 +44,8 @@ w is bound to 10
 > [..]
 > The perception of CBN's mathematical superiority (CBN satisfies the η-law for functions) is actually due to the fact that function types have been considered more important, and hence received more attention, than sum types (CBN does not satisfy the η-law for booleans) or even ground types.
 
+> Inside a _ground_ _CBN_ term, the only way to cause a subterm of type A → B to be evaluated is to apply it.
+
 ## Definitions
 
 <dl>
