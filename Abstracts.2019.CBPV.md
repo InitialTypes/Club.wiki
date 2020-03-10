@@ -49,6 +49,12 @@ w is bound to 10
 ## Definitions
 
 <dl>
+<dt>value type (Section 1.5.4)</dt>
+<dd>a type of the form <code>U B</code>, <code>∑<sub>i ∈ I</sub> A<sub>i</sub></code>, <code>𝟏</code>, or <code>A × A</code> for some computation type <code>B</code>, set of tags I, value types <code>A</code></dd>
+
+<dt>computation type (Section 1.5.4)</dt>
+<dd>a type of the form <code>F A</code>, <code>∏<sub>i ∈ I</sub> B<sub>i</sub></code>, or <code>A → B</code> for some value type <code>A</code>, set of tags I, computation types <code>B</code></dd>
+
 <dt>reversible derivation (Section 2.3.4)</dt>
 <dd>a derivation
 <pre>
@@ -96,6 +102,9 @@ are not reversible)
 
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form <code>∑<sub>i ∈ I</sub> 𝟏</code> for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
+
+<dt>producer type (Definition 14)</dt>
+<dd>a type of the form <code>F A</code> for some value type <code>A</code></dd>
 
 <dt>complex value (Section 4.2)</dt>
 <dd>a term of the form <code>let x be V. W</code>, <code>pm V as { …, (i,x). W<sub>i</sub>, … }</code>, or <code>pm V as (x,y). W</code> where the <code>W</code> are values, that is a term pattern-matching into values (as opposed to computations; not allowed by basic CBPV)</dd>
