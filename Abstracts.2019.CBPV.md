@@ -86,6 +86,14 @@ are reversible derivations while the derivations
 are not reversible)
 </dd>
 
+<dt>context (Definition 3, Definition 5)</dt>
+<dd>a closed term C[] with zero or more occurrences of a hole [] and we say it is a ground context if
+
+* C[] is of ground type (for CBV)
+* C[] is of ground type (for CBN)
+* C[] is of ground producer type (for CBPV)
+</dd>
+
 <dt>ground type (Definition 14)</dt>
 <dd>a type of the form <code>∑<sub>i ∈ I</sub> 𝟏</code> for some set of tags I (such as <code>bool = 𝟏 + 𝟏</code>)</dd>
 
