@@ -93,11 +93,15 @@ are not reversible)
 </dd>
 
 <dt>context (Definition 3, Definition 5)</dt>
-<dd>a closed term C[] with zero or more occurrences of a hole [] and we say it is a ground context if
+<dd>a closed term C[] with zero or more occurrences of a hole []</dd>
 
-* C[] is of ground type (for CBV)
-* C[] is of ground type (for CBN)
-* C[] is of ground producer type (for CBPV)
+<dt>ground context (Definition 3, Definition 5, Definition 20)</dt>
+<dd>
+
+* a context C[] of ground type (for CBV)
+* a context C[] of ground type (for CBN)
+* a context C[] of ground producer type (for CBPV)
+
 </dd>
 
 <dt>ground type (Definition 14)</dt>
