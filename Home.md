@@ -112,7 +112,7 @@ New topics added on 31/05/2018:
   * (split, full) comprehension categories (Christian presented
     locally cartesian closed categories)
   * categories with attributes
-  * ~~categories with families (CwF's)~~/natural models (Peter's
+  * ~~categories with families (CwF's)~~/natural models/functorial semantics of type theories à la Uemura (Peter's
     [abstract](Abstracts.2019.CwFs), Konstantinos'
     [code](https://github.com/InitialTypes/Club/tree/master/lectures/cwfs-ex))
   * contextual categories
