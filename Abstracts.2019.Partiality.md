@@ -11,3 +11,10 @@ However, CTT is a theory of total functions. This clearly rules out genuine part
 The search for methodologies to simplify the formalisation of general recursive and partial function in CTT has been the topic of many research projects. Many ideas of different nature have been developed in order to facilitate the definition of this class of functions and their subsequent proof of correctness. However, the issue of how to best formalise recursive and partial functions is far from being resolved.
 
 In this talk we will have a look at the problem and some possible solutions, going from smarter termination checkers and well-founded recursion via an accessibility predicate, to general recusion with the help of domain predicates.
+
+## Talk
+
+* [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/partiality-recursion/slides.pdf
+)
+* [Code](https://github.com/InitialTypes/Club/blob/master/lectures/partiality-recursion/Code.agda)
+
