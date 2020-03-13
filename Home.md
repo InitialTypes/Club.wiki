@@ -69,7 +69,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 ## Topics and suggestions
 
 Topic collection from first brain storming session 2017-11-22:
-- ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda~~ (Andreas' [abstract](Abstracts.2017.STLCCC), [notes](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf), and [code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src))
 - ~~Normalization~~
 - ~~Logical Relations~~
 - Parametricity (invite Jean-Philippe)
@@ -149,6 +148,13 @@ New topics on 16/01/2020:
 * Domain-theoretic foundations of functional programming: The Scott model of PCF (Programming Computable Functionals)
 * Games…emantics
 * "Reynolds programme for category theory and programming languages" (logical relations and parametricity)
+* correspondences between theories (internal language) and models (syntactic model):
+  - ~~Curry-Howard-Lambek-Correspondence, STLC and CCCs in Agda~~ (Andreas' [abstract](Abstracts.2017.STLCCC), [notes](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf), and [code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src))
+  - extensional MLTT and LCCCs
+  - first-order theories and hyperdoctrines
+  - higher-order theories and elementary toposes
+  - intensional MLTT with dependent sums and finitely complete (∞,1)-categories
+  - homotopy type theory and "elementary (∞,1)-toposes"
 
 ## Previous schedules
 
