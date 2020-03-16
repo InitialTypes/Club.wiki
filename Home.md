@@ -14,33 +14,34 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date | Leader | Topic | Remark |
 |---|---|---|---|
-| 16 Jan | _ | Planning | Absent: Andreas |
-| 23 Jan | Peter Dybjer | [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs) |  |
-| 30 Jan | Riccardo | [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing) | EDIT 8103 |
-| 6 Feb | Matthí | [Abstract Interpretation](Abstracts.2019.AI) |  |
-| 13 Feb | Joel | [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan) |  |
-| 20 Feb | Carlos | [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC) |  |
-| 27 Feb | ~~Mattias~~ | ~~Set Theory~~ | Stockholm-Göteborg type theory seminar in EDIT 8103 |
-| 5 Mar | _ | _ | No meeting.<br> [EWSCS](http://cs.ioc.ee/ewscs/2020/) |
-| 12 Mar | Ana Bove | [Partiality and general recursion in type theory](Abstracts.2019.Partiality) | |
-| 19 Mar | _ | Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV) | Exams |
-| 26 Mar | Andreas | [Normalization by Evaluation for Call-By-Push-Value](Abstracts.2019.NbE.CBPV) | |
-| 2 Apr | Nachi | Categorical Combinators | |
-| 9 Apr |  |  | Easter? |
-| 16 Apr |  |  | EDIT 8103 |
-| 23 Apr |  |  | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
-| 30 Apr |  |  |  |
-| 7 May |  |  |  |
-| 14 May | Mattias | Set Theory |  |
-| 21 May |  |  |  |
-| 28 May |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
-| 4 Jun |  |  | Exams |
-| 11 Jun |  |  | BBQ? |
-| 18 Jun |  |  |  |
+| 16 Jan    | _ | Planning | Absent: Andreas |
+| 23 Jan    | Peter Dybjer | [Categories with Families: Unityped, Simply Typed, and Dependently Typed](Abstracts.2019.CwFs) |  |
+| 30 Jan    | Riccardo | [On the impact of semantics in functional optimizing compilers](Abstracts.2019.Optimizing) | EDIT 8103 |
+| 6 Feb     | Matthí | [Abstract Interpretation](Abstracts.2019.AI) |  |
+| 13 Feb    | Joel | [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan) |  |
+| 20 Feb    | Carlos | [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC) |  |
+| 27 Feb    | ~~Mattias~~ | ~~Set Theory~~ | Stockholm-Göteborg type theory seminar in EDIT 8103 |
+| 5 Mar     | _ | _ | No meeting.<br> [EWSCS](http://cs.ioc.ee/ewscs/2020/) |
+| 12 Mar    | Ana Bove | [Partiality and general recursion in type theory](Abstracts.2019.Partiality) | |
+| 19 Mar    | _ | Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV) | Exams |
+| 26 Mar    | Andreas | [Normalization by Evaluation for Call-By-Push-Value](Abstracts.2019.NbE.CBPV) | |
+| 2 Apr     | Nachi | Categorical Combinators | |
+| 9 Apr     |  |  | Easter? |
+| 16 Apr    |  |  | EDIT 8103 |
+| 23 Apr    |  |  | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
+| 30 Apr    |  |  |  |
+| 7 May     |  |  |  |
+| 14 May    | Mattias | Set Theory |  |
+| 21 May    |  |  |  |
+| 28 May    |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
+| 4 Jun     |  |  | Exams |
+| 11 Jun    |  |  | BBQ? |
+| 18 Jun    |  |  |  |
 | 25 Jun    |  |  | [NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/) |
 | 2–9 Jul   |  |  | [OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/) |
 | 16–23 Jul |  |  | [DeepSpec](https://deepspec.org/event/dsss20/) |
 | 30 Jul    |  |  | [UniMath](https://unimath.github.io/cortona2020/) |
+| 6–13 Aug  |  |  | [ESSLLI](https://www.esslli.eu/) |
 | 24 Sep    |  |  | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php) |
 
 ### LP1/2 (Sep-Dec 2019):
