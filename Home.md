@@ -37,7 +37,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ? |
 | 18 Jun    |  |  |  |
-| 25 Jun    |  |  | [NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/) |
+| 25 Jun    |  |  | <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled) |
 | 2–9 Jul   |  |  | <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
 | 16–23 Jul |  |  | [DeepSpec](https://deepspec.org/event/dsss20/) |
 | 30 Jul    |  |  | [UniMath](https://unimath.github.io/cortona2020/) |
