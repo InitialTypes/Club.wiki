@@ -26,13 +26,13 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 19 Mar    | _ | ~~Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV)~~ | Exams |
 | 26 Mar    | ~~Andreas~~ | ~~[Normalization by Evaluation for Call-By-Push-Value](Abstracts.2019.NbE.CBPV)~~ | postponed due to COVID-19 |
 | 2 Apr     | ~~Nachi~~ | ~~Categorical Combinators~~ | postponed due to COVID-19 |
-| 9 Apr     |  |  | Easter? |
-| 16 Apr    |  |  | EDIT 8103 |
-| 23 Apr    |  |  | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
+| 9 Apr     |  | Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV) | |
+| 16 Apr    | Andreas? |  | |
+| 23 Apr    | Nachi | Categorical Combinators | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr    |  |  |  |
-| 7 May     |  |  |  |
+| 7 May     |  |  | Ayberk? |
 | 14 May    | Mattias | Set Theory |  |
-| 21 May    |  |  |  |
+| 21 May    |  |  | Ayberk? |
 | 28 May    |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ? |
