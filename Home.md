@@ -24,10 +24,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 5 Mar     | _ | _ | No meeting.<br> [EWSCS](http://cs.ioc.ee/ewscs/2020/) |
 | 12 Mar    | Ana Bove | [Partiality and general recursion in type theory](Abstracts.2019.Partiality) | |
 | 19 Mar    | ~~_~~ | ~~Preparatory Reading: Call-By-Push-Value~~ | Postponed due to COVID-19.<br> Exams |
-| 26 Mar    | ~~Andreas~~ | ~~Normalization by Evaluation for Call-By-Push-Value~~ | postponed due to COVID-19 |
-| 2 Apr     | ~~Nachi~~ | ~~Categorical Combinators~~ | postponed due to COVID-19 |
+| 26 Mar    | ~~Andreas~~ | ~~Normalization by Evaluation for Call-By-Push-Value~~ | Postponed due to COVID-19 |
+| 2 Apr     | ~~Nachi~~ | ~~Categorical Combinators~~ | Postponed due to COVID-19 |
 | 9 Apr     | _ | Preparatory Reading: [Call-By-Push-Value](Abstracts.2019.CBPV) | |
-| 16 Apr    | Andreas | Normalization by Evaluation for Call-By-Push-Value | |
+| 16 Apr    | Andreas | [Normalization by Evaluation for Call-By-Push-Value](Abstracts.2019.NbE.CBPV) | |
 | 23 Apr    | Nachi | Categorical Combinators | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr    |  |  |  |
 | 7 May     |  |  | Ayberk? |
