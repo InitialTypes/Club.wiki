@@ -10,14 +10,14 @@ The aim of the session is to understand CBPV, its motivation and why it "subsume
 
 To that matter, we will try to cover the following sections of Paul Levy's thesis [1]:
 
-* Chapter 1.
-  + Section 1.5 except 1.5.4
-* Chapter 2.
-  + Everything except 2.3.4, 2.6.3, 2.6.4, 2.6.5 and 2.7.5
-* Chapter 3.
+* Chapter 1: Introduction
+  + Only Section 1.5 but not 1.5.4
+* Chapter 2: Call-By-Value and Call-By-Name
+  + Everything except Subsections 2.3.4, 2.6.3, 2.6.4, 2.6.5 and 2.7.5
+* Chapter 3: Call-By-Push-Value: A Subsuming Paradigm
   + Sections 3.1, 3.2, 3.3.1, 3.5, 3.6 and 3.7
 
-Ideally, everybody should read and try to understand the material which then will be discussed during the session.
+Ideally, everybody will have read and tried to understand the selected material in order to improve the discussion during the session.
 
 ## Example
 
