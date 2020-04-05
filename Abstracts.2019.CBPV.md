@@ -2,7 +2,22 @@
 
 ## Plan
 
-*TBD*
+In this session we will jointly read about the Call-By-Push-Value (CBPV) language. What is CBPV? 
+
+"Call-by-push-value is a programming language paradigm that, surprisingly, breaks down the call-by-value and call-by-name paradigms into simple primitives." [1, book]
+
+The aim of the session is to understand CBPV, its motivation and why it "subsumes" operationally and denotationally call-by-value and call-by-name lambda calculus with effects.  
+
+To that matter, we will try to cover the following sections of Paul Levy's thesis [1]:
+
+* Chapter 1.
+  + Section 1.5 except 1.5.4
+* Chapter 2.
+  + Everything except 2.3.4, 2.6.3, 2.6.4, 2.6.5 and 2.7.5
+* Chapter 3.
+  + Sections 3.1, 3.2, 3.3.1, 3.5, 3.6 and 3.7
+
+Ideally, everybody should read and try to understand the material which then will be discussed during the session.
 
 ## Example
 
