@@ -16,6 +16,12 @@ category of elements (of a functor), category with families,
 contextual category, multicategory, cartesian operad, Lawvere theory,
 hyperdoctrine.
 
+## Notes
+
+***Definition*** (Democratic cwf, [2, Definition 6]). A cwf (𝒞 : 𝐂𝐚𝐭,(T,T̃) : 𝒞ᵒᵖ → 𝐅𝐚𝐦) is _democratic_ iff each context is _represented_ by a type, that is for each object Γ of 𝒞 there is an element Γ̅ ∈ T(∅) and an isomorphism Γ ≅ ∅.Γ̅.
+
+***Remark*** (Democracy, [2, below Definition 6]). Democracy does not correspond to a rule of Martin-Löf type theory. However, a cwf generated inductively by the standard rules of Martin-Löf type theory with a one element type N₁ and Σ-types is democratic, since we can associate N₁ to the empty context and the closed type Σ<sub>x₁ : A₁</sub> Σ<sub>x₂ : A₂</sub>… Aₙ to a context x₁ : A₁, x₂ : A₂,…, xₙ : Aₙ by induction on n.
+
 ## References
 
 1. Simon Castellan, Pierre Clairambault, Peter Dybjer. Categories
@@ -23,3 +29,7 @@ hyperdoctrine.
    2019. Foundations and Applications of Univalent Mathematics
    [slides](https://cj-xu.github.io/faum/dybjer.pdf), arXiv
    [preprint](https://arxiv.org/pdf/1904.00827).
+2. Pierre Clairambault, Peter Dybjer. The Biequivalence of Locally
+   Cartesian Closed Categories and Martin-Löf Type Theories. 2011.
+   Typed Lambda Calculus and Applications
+   [paper with appendix](https://arxiv.org/pdf/1112.3456.pdf).
