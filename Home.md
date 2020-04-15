@@ -29,7 +29,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 9 Apr     | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) | On Zoom |
 | 16 Apr    | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (II) | On Zoom |
 | 23 Apr    | Nachi | Categorical Combinators | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
-| 30 Apr    |  |  |  |
+| 30 Apr    | Frederik Hanghøj Iversen | TBD |  |
 | 7 May     |  |  | Ayberk? |
 | 14 May    | Mattias | Set Theory |  |
 | 21 May    |  |  | [Public holiday](https://da.wikipedia.org/wiki/Kristi_himmelfartsdag) |
