@@ -32,7 +32,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Apr    |  |  |  |
 | 7 May     |  |  | Ayberk? |
 | 14 May    | Mattias | Set Theory |  |
-| 21 May    |  |  | Ayberk? |
+| 21 May    |  |  | [Public holiday](https://da.wikipedia.org/wiki/Kristi_himmelfartsdag) |
 | 28 May    |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ? |
