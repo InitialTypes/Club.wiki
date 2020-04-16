@@ -32,7 +32,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Apr    | Frederik Hanghøj Iversen | TBD |  |
 | 7 May     |  |  | Ayberk? |
 | 14 May    | Mattias | Set Theory |  |
-| 21 May    |  |  | [Public holiday](https://da.wikipedia.org/wiki/Kristi_himmelfartsdag) |
+| 21 May    |  |  | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
 | 28 May    |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ? |
