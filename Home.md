@@ -26,7 +26,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 19 Mar    | ~~_~~ | ~~Preparatory Reading: Call-By-Push-Value~~ | Postponed due to COVID-19.<br> Exams |
 | 26 Mar    | ~~Andreas~~ | ~~Normalization by Evaluation for Call-By-Push-Value~~ | Postponed due to COVID-19 |
 | 2 Apr     | ~~Nachi~~ | ~~Categorical Combinators~~ | Postponed due to COVID-19 |
-| 9 Apr     | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) | On Zoom |
+| 9 Apr     | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (I)  | On Zoom |
 | 16 Apr    | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (II) | On Zoom |
 | 23 Apr    | Nachi | Categorical Combinators | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr    | Frederik Hanghøj Iversen | TBD |  |
