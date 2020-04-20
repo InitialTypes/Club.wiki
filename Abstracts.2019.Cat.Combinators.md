@@ -10,11 +10,14 @@ TBD
 * [Typed Categorical Combinatory Logic](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_10.pdf)
 * [Categorical Combinators](https://core.ac.uk/download/pdf/82017242.pdf)
 
-## Why study Categorical Combinators?
+## Who cares about Categorical Combinators?
 
-### Convenient target language for implementation
+Historically, there seem to be have been three main reasons to study categorical combinators: 1) as a means of implementating the λ-calculus, 2) as a formal system that connects λ-calculus and CCCs, and 3) as a calculus that internalizes substitution.
 
-"...roughly λ-calculus is well-suited for programming, and combinators (of Curry, or those introduced here) allow for implementations getting rid of some difficulties in the scope of variables. Indeed we intend to develop implementations of functional programming languages based on categorical combinators, which we introduce now, letting them arise from the known principle that a formal semantic description yields a compilation."
+### Target language for implementation
+
+"...roughly λ-calculus is well-suited for programming, and combinators (of Curry, or those introduced here) allow for implementations getting rid of some difficulties in the scope of variables. Indeed we intend to develop implementations of functional programming languages based on categorical combinators, which we introduce now, letting them arise from the known principle that a formal semantic description yields a compilation. Our syntactic equivalences induce equivalences at the model level. The paper is intended as a mathematical foundation
+for developing implementations of functional programming languages based on a "categorical abstract machine," as developed in a companion paper..."
 
 *—P.L.Curien (1985, Typed Categorical Combinatory Logic)*
 
@@ -39,7 +42,7 @@ coupling (arguments to build datas in products)."
 
 *—P.L.Curien (1986, Categorical Combinators)*
 
-### Formal system that internalizes substitution
+### λ-like-calculus that internalizes substitution
 
 "The theories of classical combinators and λ-calculus both have the
 same purpose: to describe some of the most primitive and general properties of
