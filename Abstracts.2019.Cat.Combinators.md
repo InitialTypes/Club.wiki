@@ -4,11 +4,13 @@
 
 ## Abstract
 
-TBD
+Categorical Combinators are combinators obtained by extracting syntactic information from morphisms in categories. They were originally designed for two reasons: 1) to faithfully simulate reduction in the lambda calculus without the annoyance of variable bindings, and 2) to establish a syntactic equivalence theorem between the lambda calculus and (free) cartesian closed categories. In this talk, I will present the Typed Categorical Combinatory Logic (CCL) [1]. I hope to convince you that CCL, at the least, is a lambda-like-calculus that internalizes substitution. I will also discuss the syntactic equivalence theorem between lambda calculus and CCL (i.e., half way to CCCs).
+ 
+You don’t need to know any category theory to attend this talk, because, lucky for us, the ideas are based on _'the magic of "pushing symbols" than by a thorough semantic motivation'_ [2]. For some more of the backstory, see [below](#who-cares-about-categorical-combinators).
 
-## Reading
-* [Typed Categorical Combinatory Logic](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_10.pdf)
-* [Categorical Combinators](https://core.ac.uk/download/pdf/82017242.pdf)
+## References
+1. [Typed Categorical Combinatory Logic](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_10.pdf)
+2. [Categorical Combinators](https://core.ac.uk/download/pdf/82017242.pdf)
 
 ## Who cares about Categorical Combinators?
 
