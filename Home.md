@@ -28,7 +28,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 2 Apr     | ~~Nachi~~ | ~~Categorical Combinators~~ | Postponed due to COVID-19 |
 | 9 Apr     | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (I)  | On Zoom |
 | 16 Apr    | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (II) | On Zoom |
-| 23 Apr    | Nachi | Categorical Combinators | <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
+| 23 Apr    | Nachi | [Categorical Combinators](Abstracts.2019.Cat.Combinators) | On Zoom. <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr    | Frederik Hanghøj Iversen | [Univalent Categories - A formalization of category theory in Cubical Agda](https://odr.chalmers.se/handle/20.500.12380/256404) |  |
 | 7 May     |  |  | Ayberk? |
 | 14 May    | Mattias | Set Theory |  |
