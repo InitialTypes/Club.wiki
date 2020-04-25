@@ -9,8 +9,9 @@ Categorical Combinators are combinators obtained by extracting syntactic informa
 You don’t need to know any category theory to attend this talk, because, lucky for us, the ideas are based on _'the magic of "pushing symbols" than by a thorough semantic motivation'_ [2]. For some more of the backstory, see [below](#who-cares-about-categorical-combinators).
 
 ## References
-1. [Typed Categorical Combinatory Logic](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_10.pdf)
-2. [Categorical Combinators](https://core.ac.uk/download/pdf/82017242.pdf)
+
+1. P.-L. Curien. 1985. [Typed Categorical Combinatory Logic](https://link.springer.com/content/pdf/10.1007/3-540-15198-2_10.pdf)
+2. P.-L. Curien. 1993. [Categorical Combinators](https://core.ac.uk/download/pdf/82017242.pdf)
 
 ## Who cares about Categorical Combinators?
 
@@ -21,7 +22,7 @@ Historically, there seem to be have been three main reasons to study categorical
 "...roughly λ-calculus is well-suited for programming, and combinators (of Curry, or those introduced here) allow for implementations getting rid of some difficulties in the scope of variables. Indeed we intend to develop implementations of functional programming languages based on categorical combinators, which we introduce now, letting them arise from the known principle that a formal semantic description yields a compilation. Our syntactic equivalences induce equivalences at the model level. The paper is intended as a mathematical foundation
 for developing implementations of functional programming languages based on a "categorical abstract machine," as developed in a companion paper..."
 
-*—P.L.Curien (1985, Typed Categorical Combinatory Logic)*
+*—P.-L. Curien (1985, Typed Categorical Combinatory Logic)*
 
 ### Intermediary calculus between λ-calculus and CCCs
 
@@ -42,7 +43,7 @@ logic is a free Cartesian closed category where the notion of terminal object is
 replaced by the explicit manipulation of applying (a function to its argument) and
 coupling (arguments to build datas in products)."
 
-*—P.L.Curien (1986, Categorical Combinators)*
+*—P.-L. Curien (1986, Categorical Combinators)*
 
 ### λ-like-calculus that internalizes substitution
 
