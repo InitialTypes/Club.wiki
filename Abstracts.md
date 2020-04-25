@@ -41,5 +41,6 @@
 * Joel Sjögren, [Kan extensions: the big picture of limits and colimits](Abstracts.2019.Kan)
 * Carlos Tomé Cortiñas, [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC)
 * Ana Bove, [Partiality and general recursion in type theory](Abstracts.2019.Partiality)
+* Nachiappan Valliappan, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
 
 ## [2020-2021](Schedule.2020)
