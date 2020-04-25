@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Categorical Combinators are combinators obtained by extracting syntactic information from morphisms in categories. They were originally designed for two reasons: 1) to faithfully simulate reduction in the lambda calculus without the annoyance of variable bindings, and 2) to establish a syntactic equivalence theorem between the lambda calculus and (free) cartesian closed categories. In this talk, I will present the Typed Categorical Combinatory Logic (CCL) [1]. I hope to convince you that CCL, at the least, is a lambda-like-calculus that internalizes substitution. I will also discuss the syntactic equivalence theorem between lambda calculus and CCL (i.e., half way to CCCs).
+Categorical Combinators are combinators obtained by extracting syntactic information from morphisms in categories. They were originally designed for two reasons: 1) to faithfully simulate reduction in the lambda calculus without the annoyance of variable bindings, and 2) to establish a syntactic equivalence theorem between the lambda calculus and [(free) cartesian closed categories](#free-cartesian-closed-category). In this talk, I will present the Typed Categorical Combinatory Logic (CCL) [1]. I hope to convince you that CCL, at the least, is a lambda-like-calculus that internalizes substitution. I will also discuss the syntactic equivalence theorem between lambda calculus and CCL (i.e., half way to CCCs).
 
 You don’t need to know any category theory to attend this talk, because, lucky for us, the ideas are based on _'the magic of "pushing symbols" than by a thorough semantic motivation'_ [2]. For some more of the backstory, see [below](#who-cares-about-categorical-combinators).
 
@@ -87,3 +87,34 @@ Historically, there seem to be have been three main reasons to study categorical
    > Categories.
    >
    > *—Thérèse Hardin (1989, Confluence results for the pure strong categorical logic CCL. λ-calculi as subsystems of CCL)*
+
+### Free Cartesian Closed Category
+
+The *free cartesian closed category* _CCC<sub>K</sub>_ (for _K_ a set
+of *basic objects*) is defined as follows:[1, Definition 2.5; 2,
+Definition 4.5]
+
+- if _x_ is a variable and _σ,τ_ are objects, then _x : σ ⟶ τ_ is a term
+- if _f : σ₂ ⟶ σ₃_ and _g : σ₁ ⟶ σ₂_ are terms, then _f ∘ g : σ₁ ⟶ σ₃_ is a term
+- _Id : σ ⟶ σ_ is a term
+- if _f : σ ⟶ τ₁_ and _g : σ ⟶ τ₂_ are terms, then _⟨f,g⟩ : σ ⟶ τ₁ × τ₂_ is a term
+- _Fst : σ × τ ⟶ σ_ is a term
+- _Snd : σ × τ ⟶ τ_ is a term
+- _1 : σ ⟶ ε_ is a term
+- if _f : σ₁ × σ₂ ⟶ σ₃_ is a term, then _Λ(f) : σ₁ ⟶ (σ₂ ⇒ σ₃)_ is a term
+- _App : (σ ⇒ τ) × σ ⟶ τ_ is a term
+- _(x ∘ y) ∘ z = x ∘ (y ∘ z)_
+- _Id ∘ x = x_
+- _x ∘ Id = x_
+- _Fst ∘ ⟨x,y⟩ = x_
+- _Snd ∘ ⟨x,y⟩ = y_
+- _⟨x,y⟩ ∘ z = ⟨x ∘ z,y ∘ z⟩_
+- _App ∘ ⟨Λ(x),y⟩ = x ∘ ⟨Id,y⟩_
+- _Λ(x) ∘ y = Λ(x ∘ ⟨y ∘ Fst,Snd⟩)_
+- _Λ(App) = Id_
+- _⟨Fst,Snd⟩ = Id_
+- _1 = x : σ ⟶ ε_
+
+where _σ,τ_ are elements of _T<sub>×,⇒</sub>(K ∪ { ε })_ the set of
+terms/types/*objects*, and _ε_, called the terminal object, is
+different from all the elements of _K_.
