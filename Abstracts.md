@@ -42,5 +42,6 @@
 * Carlos Tomé Cortiñas, [Modalities, Cohesion and Information Flow](Abstracts.2019.IFC)
 * Ana Bove, [Partiality and general recursion in type theory](Abstracts.2019.Partiality)
 * Nachiappan Valliappan, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
+* Frederik Hanghøj Iversen, [Univalent Categories — A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical)
 
 ## [2020-2021](Schedule.2020)
