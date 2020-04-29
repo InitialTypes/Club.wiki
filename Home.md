@@ -29,20 +29,20 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 9 Apr     | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (I)  | On Zoom |
 | 16 Apr    | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (II) | On Zoom |
 | 23 Apr    | Nachi | [Categorical Combinators](Abstracts.2019.Cat.Combinators) | On Zoom.<br> <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
-| 30 Apr    | Frederik Hanghøj Iversen | [Univalent Categories &mdash; A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical) |  |
-| 7 May     |  |  | Ayberk? |
-| 14 May    | Mattias | Set Theory |  |
+| 30 Apr    | Frederik Hanghøj Iversen | [Univalent Categories &mdash; A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical) | On Zoom |
+| 7 May     |         |            | Ayberk? |
+| 14 May    | Mattias | Set Theory |         |
 | 21 May    |  |  | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
-| 28 May    |  |  | [EPIT](https://epit2020cnrs.inria.fr/) |
+| 28 May    |  |  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
 | 4 Jun     |  |  | Exams |
-| 11 Jun    |  |  | BBQ? |
-| 18 Jun    |  |  |  |
+| 11 Jun    |  |  | BBQ?  |
+| 18 Jun    |  |  |       |
 | 25 Jun    |  |  | <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled) |
 | 2–9 Jul   |  |  | <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
-| 16–23 Jul |  |  | [DeepSpec](https://deepspec.org/event/dsss20/) |
-| 30 Jul    |  |  | [UniMath](https://unimath.github.io/cortona2020/) |
-| 6–13 Aug  |  |  | <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled) |
-| 24 Sep    |  |  | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php) |
+| 16–23 Jul |  |  | [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
+| 30 Jul    |  |  | [UniMath](https://unimath.github.io/cortona2020/)                                      |
+| 6–13 Aug  |  |  | <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
+| 24 Sep    |  |  | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)      |
 
 ### LP1/2 (Sep-Dec 2019):
 
