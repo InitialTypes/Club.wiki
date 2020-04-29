@@ -49,6 +49,6 @@ some of these challenges.
    Univalent Foundations.
    [Lecture Notes](https://staff.math.su.se/anders.mortberg/papers/cubicalmethods.pdf).
 6. Agda Github Community. 2019. A New Categories Library for Agda.
-   [Repository](https://github.com/agda/agda-categories).
+   [Repository](https://github.com/agda/agda-categories). This is a rewrite of [Daniel Peebles](https://github.com/copumpkin)' [library](https://github.com/copumpkin/categories), which is based on [Stevan Andjelkovic](https://github.com/stevana)'s [library](http://web.student.chalmers.se/~stevan/ctfp/html/README.html) (dead link).
 7. Steve Awodey. 2006, 2010. Category Theory.
    [Book](http://citeseerx.ist.psu.edu/viewdoc/download?doi=10.1.1.211.4754&rep=rep1&type=pdf).
