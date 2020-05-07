@@ -30,7 +30,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 16 Apr    | _ | Reading Session: [Call-By-Push-Value](Abstracts.2019.CBPV) (II) | On Zoom |
 | 23 Apr    | Nachi | [Categorical Combinators](Abstracts.2019.Cat.Combinators) | On Zoom.<br> <s>[MGS](http://www.cs.nott.ac.uk/MGS/)</s> (cancelled) |
 | 30 Apr    | Frederik Hanghøj Iversen | [Univalent Categories &mdash; A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical) | On Zoom.<br> [Halvdag](https://bar.wikipedia.org/wiki/Feiadog_in_Schwedn) |
-| 7 May     |         |            |         |
+| 7 May     | _ | _ |  No meeting |
 | 14 May    |  |  |  |
 | 21 May    |  |  | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
 | 28 May    |  |  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
