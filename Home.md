@@ -33,7 +33,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 7 May     | _ | _ |  No meeting |
 | 14 May    |  |  |  |
 | 21 May    |  |  | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
-| 28 May    |  |  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
+| 28 May    |  |  | Joomy? <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    | Robin Adams | String Diagrams | BBQ?  |
 | 18 Jun    |  |  |       |
