@@ -32,8 +32,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Apr    | Frederik Hanghøj Iversen | [Univalent Categories &mdash; A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical) | On Zoom.<br> [Halvdag](https://bar.wikipedia.org/wiki/Feiadog_in_Schwedn) |
 | 7 May     | _ | _ |  No meeting |
 | 14 May    | _ | _ | No meeting |
-| 21 May    |  |  | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
-| 28 May    |  |  | Joomy? <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
+| 21 May    | _ | _ | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
+| 28 May    | Alexander Fuhs |  TBD | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ?  |
 | 18 Jun    | Robin Adams | String Diagrams |   |
