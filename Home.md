@@ -33,7 +33,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 7 May     | _ | _ |  No meeting |
 | 14 May    | _ | _ | No meeting |
 | 21 May    | _ | _ | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
-| 28 May    | Alexander Fuhs | [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.ControlFlowGraphs)  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
+| 28 May    | Alexander Fuhs | [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
 | 4 Jun     |  |  | Exams |
 | 11 Jun    |  |  | BBQ?  |
 | 18 Jun    | Robin Adams | [String Diagrams](Abstracts.2019.StringDiagrams) |   |
