@@ -8,7 +8,7 @@ In this talk I will present my master thesis about a verified compilation pass f
 Both the while language and the control-flow graph representation are defined by an intrinsically typed syntax 
 which incorporates the type system into the abstract syntax.
 
-Slides [here](https://github.com/InitialTypes/Club/blob/master/lectures/verified-compilation-cfg/MasterThesisPresentationHandout.pdf).
+Slides [here](https://github.com/InitialTypes/Club/blob/master/lectures/verified-compilation-cfg/MasterThesisPresentationHandoutITC.pdf).
 
 ## References
 
