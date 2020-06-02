@@ -34,8 +34,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 14 May    | _ | _ | No meeting |
 | 21 May    | _ | _ | [Public holiday](https://gl.wikipedia.org/wiki/D%C3%ADa_da_Ascensi%C3%B3n) |
 | 28 May    | Alexander Fuhs | [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)  | <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
-| 4 Jun     |  |  | Exams |
-| 11 Jun    |  |  | BBQ?  |
+| 4 Jun     | _ | _ | Exams. [AIM XXXII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXII) |
+| 11 Jun    |  |  |  |
 | 18 Jun    | Robin Adams | [String Diagrams](Abstracts.2019.StringDiagrams) |   |
 | 25 Jun    |  |  | <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled) |
 | 2–9 Jul   |  |  | <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
