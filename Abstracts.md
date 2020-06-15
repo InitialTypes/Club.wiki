@@ -43,5 +43,7 @@
 * Ana Bove, [Partiality and general recursion in type theory](Abstracts.2019.Partiality)
 * Nachiappan Valliappan, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
 * Frederik Hanghøj Iversen, [Univalent Categories — A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical)
+* Alexander Fuhs, [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)
+* Robin Adams, [String Diagrams](Abstracts.2019.StringDiagrams)
 
 ## [2020-2021](Schedule.2020)
