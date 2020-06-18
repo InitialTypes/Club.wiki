@@ -36,13 +36,13 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 28 May    | Alexander Fuhs | [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)  | On Zoom. <s>[EPIT](https://epit2020cnrs.inria.fr/)</s> (cancelled)                  |
 | 4 Jun     | _ | _ | Exams. No Meeting. [AIM XXXII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXII) |
 | 11 Jun    | _ | _ | No meeting. [Epigram 2 - Autopsy, Obituary, Apology](http://math.andrej.com/2020/06/09/epigram-2-autopsy-obituary-apology/) |
-| 18 Jun    | Robin Adams | [String Diagrams](Abstracts.2019.StringDiagrams) | On Zoom  |
-| 25 Jun    |  |  | <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled) |
-| 2–9 Jul   |  |  | <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
-| 16–23 Jul |  |  | [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
-| 30 Jul    |  |  | [UniMath](https://unimath.github.io/cortona2020/)                                      |
-| 6–13 Aug  |  |  | <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
-| 24 Sep    |  |  | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)      |
+| 18 Jun    | ~~Robin Adams~~ | ~~[String Diagrams](Abstracts.2019.StringDiagrams)~~ | ~~On Zoom~~ (postponed)  |
+| 25 Jun    | _ | Casual meeting | On Zoom. Last meeting before summer. <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled)  |
+| 2–9 Jul   | _ | _ | Summer break. <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
+| 16–23 Jul | _ | _ | Summer break. [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
+| 30 Jul    | _ | _ | Summer break. [UniMath](https://unimath.github.io/cortona2020/)                                      |
+| 6–13 Aug  | _ | _ | Summer break. <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
+| 24 Sep    | _ | _ | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)      |
 
 ### LP1/2 (Sep-Dec 2019):
 
