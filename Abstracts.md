@@ -2,12 +2,12 @@
 
 *(in chronological order)*
 
-## [2017-2018](Schedule.2017)
+## [Academic year 2017/18](Schedule.2017)
 
 * Andreas Abel, [Simply-typed lambda calculus and cartesian closed categories](Abstracts.2017.STLCCC)
 * Sandro Stucki, [Pure Type Systems (PTS)](Abstracts.2017.PTS)
 
-## [2018-2019](Schedule.2018)
+## [Academic year 2018/19](Schedule.2018)
 
 * Jannis Limperg, [The Yoneda Embedding](Abstracts.2018.Yoneda)
 * Joel Sjögren, [A graphical calculus interpreting lambda-calculus](Abstracts.2018.GraphLam)
@@ -27,7 +27,7 @@
 * Joel Sjögren, [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq)
 * Nachiappan Valliappan, [Fine structure of linear logic](Abstracts.2018.LinLog)
 
-## [2019-2020](Schedule.2019)
+## [Academic year 2019/20](Schedule.2019)
 
 * Jesper Cockx, [How to formalize stuff in Agda](Abstracts.2019.AgdaIntro)
 * Sandro Stucki, [Moggi's Computational Lambda Calculus and Monads](Abstracts.2019.Monads)
@@ -44,6 +44,7 @@
 * Nachiappan Valliappan, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
 * Frederik Hanghøj Iversen, [Univalent Categories — A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical)
 * Alexander Fuhs, [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)
-* Robin Adams, [String Diagrams](Abstracts.2019.StringDiagrams)
 
-## [2020-2021](Schedule.2020)
+## Academic year 2020/21
+
+* Robin Adams, [String Diagrams](Abstracts.2020.StringDiagrams)
