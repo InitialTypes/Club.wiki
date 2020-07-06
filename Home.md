@@ -42,7 +42,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 16–23 Jul | _ | _ | Summer break. [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
 | 30 Jul    | _ | _ | Summer break. [UniMath](https://unimath.github.io/cortona2020/)                                      |
 | 6–13 Aug  | _ | _ | Summer break. <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
-| 24 Sep    | _ | _ | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)      |
+| 24 Sep    | _ | _ | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
 
 ### LP1/2 (Sep-Dec 2019):
 
