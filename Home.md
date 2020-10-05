@@ -17,7 +17,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 30 Jul    | _      | _        | Summer break. [UniMath](https://unimath.github.io/cortona2020/)                                      |
 | 6–13 Aug  | _      | _        | Summer break. <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
 | 24 Sep    | _      | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
-| 8 Oct     | Sandro | Planning |  |
+| 8 Oct     | Sandro | Planning |                                                                                                      |
+| 15–22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 
 ## Topics and suggestions
 
