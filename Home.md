@@ -12,10 +12,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date      | Leader | Topic    | Remark |
 | ---       | ---    | ---      | ---    |
-| 2–9 Jul   | _      | _        | Summer break. <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
-| 16–23 Jul | _      | _        | Summer break. [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
-| 30 Jul    | _      | _        | Summer break. [UniMath](https://unimath.github.io/cortona2020/)                                      |
-| 6–13 Aug  | _      | _        | Summer break. <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
 | 24 Sep    | _      | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
 | 8 Oct     | Sandro | Planning |                                                                                                      |
 | 15–22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |

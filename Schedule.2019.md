@@ -54,3 +54,12 @@
 | 11 Jun    | _ | _ | No meeting. [Epigram 2 &mdash; Autopsy, Obituary, Apology](http://math.andrej.com/2020/06/09/epigram-2-autopsy-obituary-apology/) |
 | 18 Jun    | ~~Robin Adams~~ | ~~[String Diagrams](Abstracts.2020.StringDiagrams)~~ | ~~On Zoom~~ (postponed)  |
 | 25 Jun    | _ | Casual meeting | On Zoom. Last meeting before summer. <s>[NLS](https://scandinavianlogic2020.w.uib.no/fourth-nordic-logic-summer-school-nls-2020/)</s> (cancelled)  |
+
+## Summer break (Jul&ndash;Aug 2020):
+
+| Date      | Leader | Topic    | Remark |
+| ---       | ---    | ---      | ---    |
+| 2–9 Jul   | _      | _        | Summer break. <s>[OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer20/)</s> (cancelled) |
+| 16–23 Jul | _      | _        | Summer break. [DeepSpec](https://deepspec.org/event/dsss20/)                                         |
+| 30 Jul    | _      | _        | Summer break. [UniMath](https://unimath.github.io/cortona2020/)                                      |
+| 6–13 Aug  | _      | _        | Summer break. <s>[ESSLLI](https://www.esslli.eu/)</s> (cancelled)                                    |
