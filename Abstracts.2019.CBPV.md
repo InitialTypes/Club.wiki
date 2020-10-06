@@ -74,6 +74,9 @@ w is bound to 10
 <dt>computation type (Section 1.5.4)</dt>
 <dd>a type of the form <code>F A</code>, <code>∏<sub>i ∈ I</sub> B<sub>i</sub></code>, or <code>A → B</code> for some value type <code>A</code>, set of tags I, computation types <code>B</code></dd>
 
+<dt>η-law for booleans in the simply typed λ-calculus (Section 2.3.3)</dt>
+<dd>the equation <code>Γ ⊢ M[N/z] = if N then M[true/z] else M[false/z]</code> for <code>Γ, z : bool ⊢ M : A</code> and <code>Γ ⊢ N : bool</code></dd>
+
 <dt>reversible derivation (Section 2.3.4)</dt>
 <dd>a derivation
 <pre>
