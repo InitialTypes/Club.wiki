@@ -1,45 +1,41 @@
 # Initial Types Club
 
-Den blomstertid &auml;r h&auml;r&hellip; vi ses igen i h&ouml;st!
+<s>Den blomstertid &auml;r h&auml;r&hellip; vi ses igen i h&ouml;st!</s> V&auml;lkommen tillbaka.
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
-## Academic year 2020/21
+## Academic year 2020/21 (<b>OBS:</b> provisional)
 
 ### Autumn term (Sep&ndash;Dec 2020)
 
-| Date   | Leader | Topic    | Remark |
-| ---    | ---    | ---      | ---    |
-| 24 Sep | _      | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
-| 8 Oct  | Sandro | Planning |                                                                                                      |
-| 15 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
-| 22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
-| 29 Oct | _      | _        | Exams |
-| 5  Nov | Sandro  | STLC-CCC - Part I  |  |
-| 12 Nov | Andreas | STLC-CCC - Part II |  |
-| 19 Nov | Sandro  | Comp. Lambda Calculus + Monads | No-effect Nov |
-| 26 Nov | Andreas | Call-by-push-value CBPV | No-effect Nov |
-| 3  Dec |  |  | Da Subtyping Dec (Warrick) |
-| 10 Dec |  |  | Da Subtyping Dec (Warrick) |
-| 17 Dec |  |  | Da Subtyping Dec (Warrick) |
-| 24 Dec |  |  | Christmas eve |
+| Date   | Leader  | Topic    | Remark |
+| ---    | ---     | ---      | ---    |
+| 24 Sep | _       | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
+| 8 Oct  | Sandro  | Planning |                                                                                                      |
+| 15 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 22 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 29 Oct | _       | _        | Exams |
+| 5  Nov | Sandro  | STLC-CCC - Part I              |                            |
+| 12 Nov | Andreas | STLC-CCC - Part II             |                            |
+| 19 Nov | Sandro  | Comp. Lambda Calculus + Monads | No-effect Nov              |
+| 26 Nov | Andreas | Call-by-push-value CBPV        | No-effect Nov              |
+| 3  Dec |         |                                | Da Subtyping Dec (Warrick) |
+| 10 Dec |         |                                | Da Subtyping Dec (Warrick) |
+| 17 Dec |         |                                | Da Subtyping Dec (Warrick) |
+| 24 Dec |         |                                | Christmas eve              |
 
 ### Spring term (Jan&ndash;Jun 2021)
 
-Rough schedule
-
-- SP3: 18 Jan&ndash;21 Mar 2021
-  * Jan: planning or single talks slot
-  * Fibred Feb (Carlos): (graded) modal/linear types 
-  * Monoidal Mar (Sandro/Fabian): monoidal cats/strings
-
-- SP4: 22 Mar&ndash;06 Jun 2021
-  * Monoidal Mar: (cont.)
-  * Admissible April (Nachi): Proof theory
-  * Model May (Andreas): Logical relations, parametricity, etc.
-  * Joyous June: BBQ/Pub evening
+| Date             | Leader        | Topic | Remark |
+| ---              | ---           | ---   | ---    |
+| Jan              | _             | _     | Planning or single talk, SP3 starts on 18 Jan |
+| Fibred Feb       | Carlos        | (Graded) modal and linear types  |                             |
+| Monoidal Mar     | Sandro/Fabian | Monoidal cats, strings           | SP4 on 22 Mar               |
+| Admissible April | Nachi         | Proof theory                     |                             |
+| Model May        | Andreas       | Logical relations, parametricity |                             |
+| Joyous June      | _             | BBQ, pub evening                 | Academic year ends on 6 Jun |
 
 ## Topics and suggestions
 
