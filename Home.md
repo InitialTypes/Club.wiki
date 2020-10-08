@@ -10,11 +10,36 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 ### Autumn term (Sep&ndash;Dec 2020)
 
-| Date      | Leader | Topic    | Remark |
-| ---       | ---    | ---      | ---    |
-| 24 Sep    | _      | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
-| 8 Oct     | Sandro | Planning |                                                                                                      |
-| 15–22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| Date   | Leader | Topic    | Remark |
+| ---    | ---    | ---      | ---    |
+| 24 Sep | _      | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
+| 8 Oct  | Sandro | Planning |                                                                                                      |
+| 15 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 29 Oct | _      | _        | Exams |
+| 5  Nov | Andreas/Sandro | STLC-CCC |  |
+| 12 Nov | Andreas/Sandro | STLC-CCC |  |
+| 19 Nov | Sandro | Comp. Lambda Calculus + Monads |  |
+| 26 Nov |  |  | Normalization Nov (Fabian) |
+| 3  Dec |  |  | Da Subtyping Dec (Warrick) |
+| 10 Dec |  |  | Da Subtyping Dec (Warrick) |
+| 17 Dec |  |  | Da Subtyping Dec (Warrick) |
+| 24 Dec |  |  | Christmas eve |
+
+### Sprin term (Jan&ndash;Jun 2021)
+
+Rough schedule
+
+- SP3: 18 Jan&ndash;21 Mar 2021
+  * Jan: planning or single talks slot
+  * Fibred Feb (Carlos): (graded) modal/linear types 
+  * Monoidal Mar (Sandro/Fabian): monoidal cats/strings
+
+- SP4: 22 Mar&ndash;06 Jun 2021
+  * Monoidal Mar: (cont.)
+  * Admissible April (Nachi): Proof theory
+  * Model May (Carlos?): Logical relations, parametricity, etc.
+  * Joyous June: BBQ/Pub evening
 
 ## Topics and suggestions
 
