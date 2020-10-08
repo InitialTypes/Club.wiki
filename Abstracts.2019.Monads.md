@@ -1,13 +1,13 @@
-# Moggi's Computational Lambda Calculus and Monads
+# Moggi's Computational Lambda-Calculus and Monads
 *by Sandro Stucki*
 
-If you've ever used a functional programming language such as Haskell, chances are you have encountered Monads. In Haskell, Monads are used to model and reason about computational effects. In this talk I will explore the category-theoretical origins of Monads and present Moggi's computational lambda calculus, which inspired their use in functional programming. If there's time I might also say a word about graded monads and connections to modal logic.
+If you've ever used a functional programming language such as Haskell, chances are you have encountered Monads. In Haskell, Monads are used to model and reason about computational effects. In this talk I will explore the category-theoretical origins of Monads and present Moggi's computational lambda-calculus, which inspired their use in functional programming. If there's time I might also say a word about graded monads and connections to modal logic.
 
 Here are links to the papers by Moggi:
 
   - 1988: https://www.irif.fr/~mellies/mpri/mpri-ens/articles/moggi-computational-lambda-calculus-and-monads.pdf
-  - 1989: https://www.cs.cmu.edu/~crary/819-f09/Moggi89.pdf
+  - 1989: [Computational Lambda-Calculus and Monads](https://www.cs.cmu.edu/~crary/819-f09/Moggi89.pdf)
 
 and to Filinski's paper on monadic reflection (there are others):
 
-   - 1994: https://dl.acm.org/citation.cfm?id=178047
+  - 1994: [Representing Monads](https://dl.acm.org/citation.cfm?id=178047)
