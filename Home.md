@@ -17,10 +17,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 15 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 22 Oct | _      | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 29 Oct | _      | _        | Exams |
-| 5  Nov | Andreas/Sandro | STLC-CCC |  |
-| 12 Nov | Andreas/Sandro | STLC-CCC |  |
-| 19 Nov | Sandro | Comp. Lambda Calculus + Monads |  |
-| 26 Nov |  |  | Normalization Nov (Fabian) |
+| 5  Nov | Sandro  | STLC-CCC - Part I  |  |
+| 12 Nov | Andreas | STLC-CCC - Part II |  |
+| 19 Nov | Sandro  | Comp. Lambda Calculus + Monads | No-effect Nov |
+| 26 Nov | Andreas | Call-by-push-value CBPV | No-effect Nov |
 | 3  Dec |  |  | Da Subtyping Dec (Warrick) |
 | 10 Dec |  |  | Da Subtyping Dec (Warrick) |
 | 17 Dec |  |  | Da Subtyping Dec (Warrick) |
@@ -38,7 +38,7 @@ Rough schedule
 - SP4: 22 Mar&ndash;06 Jun 2021
   * Monoidal Mar: (cont.)
   * Admissible April (Nachi): Proof theory
-  * Model May (Carlos?): Logical relations, parametricity, etc.
+  * Model May (Andreas): Logical relations, parametricity, etc.
   * Joyous June: BBQ/Pub evening
 
 ## Topics and suggestions
