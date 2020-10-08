@@ -26,7 +26,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 17 Dec |  |  | Da Subtyping Dec (Warrick) |
 | 24 Dec |  |  | Christmas eve |
 
-### Sprin term (Jan&ndash;Jun 2021)
+### Spring term (Jan&ndash;Jun 2021)
 
 Rough schedule
 
