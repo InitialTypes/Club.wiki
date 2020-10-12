@@ -35,7 +35,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Jan              | _             | _     | Planning or single talk, SP3 starts on 18 Jan |
 | Fibred Feb       | Carlos        | (Graded) modal and linear types  |                             |
 | Monoidal Mar     | Sandro/Fabian | Monoidal cats, strings           | SP4 on 22 Mar               |
-| Admissible April | Nachi         | Proof theory                     |                             |
+| Axiomatic April | Nachi         | Proof theory                     |                             |
 | Model May        | Andreas       | Logical relations, parametricity |                             |
 | Joyous June      | _             | BBQ, pub evening                 | Academic year ends on 6 Jun |
 
