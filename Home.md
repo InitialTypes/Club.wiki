@@ -24,8 +24,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 19 Nov | Sandro  | Comp. Lambda Calculus + Monads | No-effect Nov              |
 | 26 Nov | Andreas | Call-by-push-value CBPV        | No-effect Nov              |
 | 3  Dec |         |                                | Da Subtyping Dec (Warrick) |
-| 10 Dec |         |                                | Da Subtyping Dec (Warrick) |
-| 17 Dec |         |                                | Da Subtyping Dec (Warrick) |
+| 10 Dec | Robin   | Coercive Subtyping             | Da Subtyping Dec (Warrick) |
+| 17 Dec | Warrick | Types & Natural Lang. Semantics| Da Subtyping Dec (Warrick) |
 | 24 Dec |         |                                | Christmas eve              |
 
 ### Spring term (Jan&ndash;Jun 2021)
