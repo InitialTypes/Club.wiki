@@ -6,6 +6,8 @@ We (usually) meet on Thursdays between 16:00 and 17:30 on [Zoom](https://chalmer
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
 
+About ITC: https://initialtypes.github.io/Club/
+
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
 ## Academic year 2020/21 (<b>OBS:</b> provisional)
