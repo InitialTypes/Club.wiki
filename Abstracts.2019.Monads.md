@@ -17,3 +17,10 @@ and to Filinski's paper on monadic reflection (there are others):
 1. Martin Hyland and John Power. 2007. ["The Category Theoretic
    Understanding of Universal Algebra: Lawvere Theories and
    Monads"](https://doi.org/10.1016/j.entcs.2007.02.019).
+2. Emily Riehl. 2017, 2019. "A Categorical View of Computational Effects".
+   [Compose Conference](https://www.composeconference.org/2017/program/)
+   [slides](http://www.math.jhu.edu/~eriehl/compose.pdf) and
+   [video](https://www.youtube.com/watch?v=6t6bsWVOIzs),
+   [Lambda World](https://cadiz.lambda.world/schedule/)
+   [slides](http://www.math.jhu.edu/~eriehl/lambda.pdf) and
+   [video](https://www.youtube.com/watch?v=Ssx2_JKpB3U).
