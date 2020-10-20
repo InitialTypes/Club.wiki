@@ -11,3 +11,9 @@ Here are links to the papers by Moggi:
 and to Filinski's paper on monadic reflection (there are others):
 
   - 1994: [Representing Monads](https://dl.acm.org/citation.cfm?id=178047)
+
+## Bibliography
+
+1. Martin Hyland and John Power. 2007. ["The Category Theoretic
+   Understanding of Universal Algebra: Lawvere Theories and
+   Monads"](https://doi.org/10.1016/j.entcs.2007.02.019).
