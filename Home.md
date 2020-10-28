@@ -21,14 +21,14 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 15 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 22 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 29 Oct | _       | _        | Exams |
-| 5  Nov | Sandro  | STLC-CCC - Part I              |                            |
-| 12 Nov | Andreas | STLC-CCC - Part II             |                            |
-| 19 Nov | Sandro  | Comp. Lambda Calculus + Monads | No-effect Nov              |
-| 26 Nov | Andreas | Call-by-push-value CBPV        | No-effect Nov              |
-| 3  Dec |         |                                | Da Subtyping Dec (Warrick) |
-| 10 Dec | Robin   | Coercive Subtyping             | Da Subtyping Dec (Warrick) |
-| 17 Dec | Warrick | Types & Natural Lang. Semantics| Da Subtyping Dec (Warrick) |
-| 24 Dec |         |                                | Christmas eve              |
+| 5  Nov | Sandro  | STLC-CCC (Part I)                | NOFX Nov                   |
+| 12 Nov | Andreas | STLC-CCC (Part II)               | NOFX Nov                   |
+| 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov                   |
+| 26 Nov | Andreas | Call-By-Push-Value (CBPV)        | NOFX Nov                   |
+| 3  Dec | TBD     | TBD                              | Da Subtyping Dec (Warrick) |
+| 10 Dec | Robin   | Coercive Subtyping               | Da Subtyping Dec (Warrick) |
+| 17 Dec | Warrick | Types & Natural Lang. Semantics  | Da Subtyping Dec (Warrick) |
+| 24 Dec | _       | _                                | Christmas Eve              |
 
 ### Spring term (Jan&ndash;Jun 2021)
 
