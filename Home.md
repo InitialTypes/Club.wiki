@@ -23,7 +23,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 29 Oct | _       | _        | Exams |
 | 5  Nov | Sandro  | STLC-CCC (Part I)                | NOFX Nov                   |
 | 12 Nov | Andreas | STLC-CCC (Part II)               | NOFX Nov                   |
-| 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov                   |
+| 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
 | 26 Nov | Andreas | Call-By-Push-Value (CBPV)        | NOFX Nov                   |
 | 3  Dec | TBD     | TBD                              | Da Subtyping Dec (Warrick) |
 | 10 Dec | Robin   | Coercive Subtyping               | Da Subtyping Dec (Warrick) |
