@@ -18,9 +18,11 @@ hyperdoctrine.
 
 ## Notes
 
+***Definition*** (Contextual cwf, [2, Definition 2]). A cwf (𝒞 : 𝐂𝐚𝐭,(T,T̃) : 𝒞ᵒᵖ → 𝐅𝐚𝐦) is _contextual_ iff each context is _generated_ by ∅ and -.-, that is there is an assignment of natural numbers l(Δ) ∈ ℕ to each object Δ of 𝒞 such that 1. l(Δ) = 0 iff Δ = ∅, and 2. l(Δ) = n + 1 iff there is a unique object Γ of 𝒞 and a unique element A ∈ T(Γ) such that Δ = Γ.A and l(Γ) = n.
+
 ***Definition*** (Democratic cwf, [2, Definition 6]). A cwf (𝒞 : 𝐂𝐚𝐭,(T,T̃) : 𝒞ᵒᵖ → 𝐅𝐚𝐦) is _democratic_ iff each context is _represented_ by a type, that is for each object Γ of 𝒞 there is an element Γ̅ ∈ T(∅) and an isomorphism Γ ≅ ∅.Γ̅.
 
-***Remark*** (Democracy, [2, below Definition 6]). Democracy does not correspond to a rule of Martin-Löf type theory. However, a cwf generated inductively by the standard rules of Martin-Löf type theory with a one element type N₁ and Σ-types is democratic, since we can associate N₁ to the empty context and the closed type Σ<sub>x₁ : A₁</sub> Σ<sub>x₂ : A₂</sub>… Aₙ to a context x₁ : A₁, x₂ : A₂,…, xₙ : Aₙ by induction on n.
+***Remark*** (Democracy, [2, below Definition 6]). Democracy does not correspond to a rule of Martin-Löf type theory. However, a cwf generated inductively by the standard rules of Martin-Löf type theory with a one element type N₁ and Σ-types is [both contextual and] democratic, since we can associate N₁ to the empty context and the closed type Σ<sub>x₁ : A₁</sub> Σ<sub>x₂ : A₂</sub>… Aₙ to a context x₁ : A₁, x₂ : A₂,…, xₙ : Aₙ by induction on n.
 
 ## References
 
