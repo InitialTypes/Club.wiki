@@ -17,7 +17,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | Date   | Leader  | Topic    | Remark |
 | ---    | ---     | ---      | ---    |
 | 24 Sep | _       | _        | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
-| 8 Oct  | Sandro  | Planning |                                                                                                      |
+|  8 Oct | Sandro  | Planning |                                                                                                      |
 | 15 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 22 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 29 Oct | _       | _        | Exams |
@@ -25,16 +25,20 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 12 Nov | Andreas | STLC-CCC (Part II)               | NOFX Nov                   |
 | 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
 | 26 Nov | Thierry | Calculus of Constructions        | NOFX Nov                   |
-| 3  Dec | Sandro  | Subtyping Intro                  | Da Subtyping Dec (Warrick) |
+|  3 Dec | Sandro  | Introduction to Subtyping        | Da Subtyping Dec (Warrick) |
 | 10 Dec | Robin   | Coercive Subtyping               | Da Subtyping Dec (Warrick) |
 | 17 Dec | Warrick | Types & Natural Lang. Semantics  | Da Subtyping Dec (Warrick) |
 | 24 Dec | _       | _                                | Christmas Eve              |
+| 31 Dec | _       | _                                | New Year's Eve             |
 
 ### Spring term (Jan&ndash;Jun 2021)
 
 | Date            | Leader        | Topic | Remark |
 | ---             | ---           | ---   | ---    |
-| Jan             | _             | _     | Planning or single talk, SP3 starts on 18 Jan |
+|  7 Jan          | _             | _     | Exams  |
+| 14 Jan          | _             | _     | Exams  |
+| 21 Jan          |               |       | Planning or single talk, SP3 starts on 18 Jan |
+| 28 Jan          |               |       |                                               |
 | Fibred Feb      | Carlos        | (Graded) modal and linear types  |                             |
 | Monoidal Mar    | Sandro/Fabian | Monoidal cats, strings           | SP4 starts on 22 Mar        |
 | Axiomatic April | Nachi         | Proof theory                     |                             |
