@@ -8,18 +8,12 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 ## Part I: Simply-Typed &lambda;-Calculus
 
 - Recapitulation of simply-typed &lambda;-calculus (STLC) with
-  products and unit
-- Explicit substitutions
-- Equational theory for STLC with products, unit, and explicit
-  substitutions
-- Nameless presentation (de Bruijn style)
-- Reduce de Bruijn indices to weakenings of the first de Bruijn index
-- Show that the set of terms `Γ ⊢ t : A` is in bijection with
-  substitutions `Γ ⊢ σ : ε.A`, but also with functions `ε ⊢ f : ΠΓ →
-  A` where `ΠΓ` is the left-associated iterated product of `Γ`. The
-  point is that the judgement of `t` is asymmetric while the
-  judgements of `σ` and `f` are symmetric, a pair of `σ₁` and `σ₂` or
-  a pair of `f₁` and `f₂` may be composed.
+  product `A × B` and unit `1` types
+- Explicit substitutions `Δ ⊢ t ∘ σ : A` for `Γ ⊢ t : A` and `Δ ⊢ σ : Γ`
+- Equational theory `Γ ⊢ t = u : A` for STLC with product and unit types, and explicit substitutions. The point is that substitution was defined by inspection of the syntax of terms but is now axiomatized.
+- Nameless presentation ([de Bruijn](https://en.wikipedia.org/wiki/De_Bruijn_index) style)
+- Reduce de Bruijn indices `n` to weakenings `0 ∘ pⁿ` of the first de Bruijn index `0`
+- Show that the set of terms `Γ ⊢ t : A` is in bijection with substitutions `Γ ⊢ σ : ε.A`, but also with functions `ε.ΠΓ ⊢ f : A` where `ΠΓ` is the left-associated iterated product type of `Γ ::= ε | Γ.A`. The point is that the judgement of `t` is asymmetric while the judgements of `σ` and `f` are symmetric, a pair of `σ₁` and `σ₂` or a pair of `f₁` and `f₂` may be composed.
 
 <!-- XXX: What this transformation ends up with should be a
      _contextual_ scwf with product and unit types (and hence a
@@ -43,13 +37,13 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 
 ## Part II: Cartesian Closed Categories
 
-- Categories: basic definition
+- Categories: Basic definition of the algebra of functions
 - Cartesian closed categories (CCCs) with a choice of
-  * Terminal objects
+  * Terminal object
   * Binary products
-  * Exponential objects
-- The internal language of CCCs
-- Implementing the internal language of CCCs in STLC with products
+  * Exponential/internal hom objects
+- The internal language of a CCC
+- Implementing the internal language of a CCC in STLC with product and unit types
 
 ## Notes, Exercises and Code
 
