@@ -38,10 +38,12 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 ## Part II: Cartesian Closed Categories
 
 - Categories: Basic definition of the algebra of functions
-- Cartesian closed categories (CCCs) with a choice of
-  * Terminal object
-  * Binary products
-  * Exponential/internal hom objects
+- Cartesian closed categories (CCCs) `𝒞` with a choice of
+  * Terminal object `1 : 1 → 𝒞`
+  * Binary products `-×- : 𝒞 × 𝒞 → 𝒞`
+  * Exponential/internal hom objects `A→- : 𝒞 → 𝒞` for each `A : 𝒞`
+
+  Note that each of these three categorical structures can be defined as "the" right adjoint to a previously defined functor, and thus both by a universal property but also purely equationally.
 - The internal language of a CCC
 - Implementing the internal language of a CCC in STLC with product and unit types
 
