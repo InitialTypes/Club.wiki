@@ -41,8 +41,8 @@ Reading on this lecture:
 - Steve Awodey, [Category theory](https://www.andrew.cmu.edu/course/80-413-713/notes/), [Section 6.6](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=18)
 - Joachim Lambek and Philip J. Scott, [Introduction to higher order categorical logic](https://archive.org/details/introductiontohi0000lamb/mode/2up)
 
-Further reading on categorical logic of simply-typed lambda-calculus:
-- Simon Castellan and Pierre Clairambault and Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](https://arxiv.org/abs/1904.00827), [Section 4](https://arxiv.org/pdf/1904.00827.pdf#page=17)
+Further reading on categorical logic of typed lambda-calculus:
+- Simon Castellan and Pierre Clairambault and Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](https://arxiv.org/abs/1904.00827), see [Section 4](https://arxiv.org/pdf/1904.00827.pdf#page=17) for the simply-typed case
 
 Further reading on lambda-calculus:
 - Peter Selinger, [Lecture Notes on the Lambda Calculus](http://www.mathstat.dal.ca/~selinger/papers/lambdanotes.pdf)
