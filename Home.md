@@ -21,8 +21,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 15 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 22 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 29 Oct | _       | _        | Exams |
-| 5  Nov | Sandro  | STLC-CCC (Part I)                | NOFX Nov                   |
-| 12 Nov | Andreas | STLC-CCC (Part II)               | NOFX Nov                   |
+| 5  Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part I)  | NOFX Nov |
+| 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II) | NOFX Nov |
 | 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
 | 26 Nov | Thierry | Calculus of Constructions        | NOFX Nov                   |
 |  3 Dec | Sandro  | Introduction to Subtyping        | Da Subtyping Dec (Warrick) |

@@ -47,4 +47,5 @@
 
 ## Academic year 2020/21
 
+* Andreas Abel and Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2020.STLCCC)
 * Robin Adams, [String Diagrams](Abstracts.2020.StringDiagrams)
