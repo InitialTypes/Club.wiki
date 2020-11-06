@@ -62,7 +62,7 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 
 ## Slides, Notes, Exercises and Code
 
-- Slides (TBA)
+- [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
 - [Lecture notes and exercises](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
 - [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
