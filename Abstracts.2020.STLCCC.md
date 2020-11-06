@@ -60,8 +60,9 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 - The internal language of a CCC
 - Implementing the internal language of a CCC in STLC with product and unit types
 
-## Notes, Exercises and Code
+## Slides, Notes, Exercises and Code
 
+- Slides (TBA)
 - [Lecture notes and exercises](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
 - [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
