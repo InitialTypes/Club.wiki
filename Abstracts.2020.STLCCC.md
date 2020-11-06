@@ -7,13 +7,26 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 
 ## Part I: Simply-Typed &lambda;-Calculus
 
-- Recapitulation of simply-typed &lambda;-calculus (STLC) with
-  product `A × B` and unit `1` types
-- Explicit substitutions `Δ ⊢ t ∘ σ : A` for `Γ ⊢ t : A` and `Δ ⊢ σ : Γ`
-- Equational theory `Γ ⊢ t = u : A` for STLC with product and unit types, and explicit substitutions. The point is that substitution was defined by inspection of the syntax of terms but is now axiomatized.
-- Nameless presentation ([de Bruijn](https://en.wikipedia.org/wiki/De_Bruijn_index) style)
-- Reduce de Bruijn indices `n` to weakenings `0 ∘ pⁿ` of the first de Bruijn index `0`
-- Show that the set of terms `Γ ⊢ t : A` is in bijection with substitutions `Γ ⊢ σ : ε.A`, but also with functions `ε.ΠΓ ⊢ f : A` where `ΠΓ` is the left-associated iterated product type of `Γ ::= ε | Γ.A`. The point is that the judgement of `t` is asymmetric while the judgements of `σ` and `f` are symmetric, a pair of `σ₁` and `σ₂` or a pair of `f₁` and `f₂` may be composed.
+- Recapitulation of simply-typed &lambda;-calculus (STLC) with named
+  bound variables, judgements `Γ ⊢`, `⊢ A`, `Γ ⊢ t : A`,
+  `Γ ⊢ t = u : A`, and function types `A → B`
+- Internalization of substitutions as terms by adding judgements
+  `Δ ⊢ σ : Γ`, `Δ ⊢ σ = τ : Γ` and explicit substitutions
+  `Δ ⊢ t ∘ σ : A`
+- Nameless representation of bound variables
+  ([de Bruijn](https://en.wikipedia.org/wiki/De_Bruijn_index) style)
+- Reduction of de Bruijn indices `n` to weakenings `0 ∘ pⁿ` of the
+  first de Bruijn index `0` by adding substitutions `Γ, A ⊢ p : Γ`
+- Internalization of contexts as types by adding unit and product
+  types `1` and `A × B`
+
+<!-- Show that the set of terms `Γ ⊢ t : A` is in bijection with
+     substitutions `Γ ⊢ σ : ε.A`, but also with functions `ε.ΠΓ ⊢ f :
+     A` where `ΠΓ` is the left-associated iterated product type of `Γ
+     ::= ε | Γ.A`. The point is that the judgement of `t` is
+     asymmetric while the judgements of `σ` and `f` are symmetric, a
+     pair of `σ₁` and `σ₂` or a pair of `f₁` and `f₂` may be
+     composed. -->
 
 <!-- XXX: What this transformation ends up with should be a
      _contextual_ scwf with product and unit types (and hence a
