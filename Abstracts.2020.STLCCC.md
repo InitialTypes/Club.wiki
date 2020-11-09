@@ -77,6 +77,7 @@ Reading on this lecture:
 
 Further reading on categorical logic of typed &lambda;-calculus:
 - Simon Castellan and Pierre Clairambault and Peter Dybjer, [Categories with Families: Unityped, Simply Typed, and Dependently Typed](https://arxiv.org/abs/1904.00827), see [Section 4](https://arxiv.org/pdf/1904.00827.pdf#page=17) for the simply-typed case
+- [Closed](https://ncatlab.org/nlab/show/closed+category#examples) [Cartesian](https://ncatlab.org/nlab/show/cartesian+multicategory) [multicategories](https://ncatlab.org/nlab/show/multicategory)
 
 Further reading on &lambda;-calculus:
 - Peter Selinger, [Lecture Notes on the Lambda Calculus](http://www.mathstat.dal.ca/~selinger/papers/lambdanotes.pdf)
