@@ -63,7 +63,9 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 ## Slides, Notes, Exercises and Code
 
 - [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
-- [Lecture notes and exercises](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
+- Lecture notes and exercises: 
+  [Part 1: STLC to CCC](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
+  [Part 2: CCCs](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf)
 - [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
 ## Literature
