@@ -66,11 +66,11 @@ _TBD_
 
 ## Slides, Notes, Exercises and Code
 
-- [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
+- [Slides](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
 - Lecture notes and exercises:
-  - [Part I](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
-  - [Part II](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf)
-- [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
+  - [Part I](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/stlccc.pdf)
+  - [Part II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
+- [Agda code](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/src)
 
 ## Literature
 
