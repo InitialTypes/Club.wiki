@@ -2,8 +2,8 @@
 
 *by Andreas Abel and Sandro Stucki*
 
-Two-part lecture series scheduled for Nov 5 and 12, 2020.
-[Previously](Abstracts.2017.STLCCC) held in three parts.
+<s>Two</s>Three-part lecture series scheduled for Nov 5 and 12 and 19, 2020.
+[Previously](Abstracts.2017.STLCCC) held.
 
 ## Part I: Simply-Typed &lambda;-Calculus
 
@@ -60,12 +60,16 @@ Two-part lecture series scheduled for Nov 5 and 12, 2020.
 - The internal language of a CCC
 - Implementing the internal language of a CCC in STLC with product and unit types
 
+## Part III: Formalization of the two theories and the statement of their correspondence
+
+_TBD_
+
 ## Slides, Notes, Exercises and Code
 
 - [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
-- Lecture notes and exercises: 
-  [Part 1: STLC to CCC](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
-  [Part 2: CCCs](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf)
+- Lecture notes and exercises:
+  - [Part I](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/stlccc.pdf)
+  - [Part II](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf)
 - [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
 ## Literature
