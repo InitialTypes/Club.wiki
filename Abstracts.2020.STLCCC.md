@@ -70,7 +70,7 @@ _TBD_
 - Lecture notes and exercises:
   - [Part I](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/stlccc.pdf)
   - [Part II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
-- [Agda code](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/src)
+- [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
 ## Literature
 
