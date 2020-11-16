@@ -21,16 +21,16 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 15 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 22 Oct | _       | _        | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
 | 29 Oct | _       | _        | Exams |
-| 5  Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part I)              | NOFX Nov |
-| 10 Nov | Dave    | [Improvement Theory](Abstracts.2020.Improvement.Theory) | Bonus lecture on Tue (!) 4pm, usual Zoom link |
-| 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II)             | NOFX Nov |
-| 19 Nov | Sandro  | Comp. &lambda;-Calculus & Monads | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
-| 26 Nov | Thierry | Calculus of Constructions        | NOFX Nov                   |
-|  3 Dec | Sandro  | Introduction to Subtyping        | Da Subtyping Dec (Warrick) |
-| 10 Dec | Robin   | Coercive Subtyping               | Da Subtyping Dec (Warrick) |
-| 17 Dec | Warrick | Types & Natural Lang. Semantics  | Da Subtyping Dec (Warrick) |
-| 24 Dec | _       | _                                | Christmas Eve              |
-| 31 Dec | _       | _                                | New Year's Eve             |
+| 5  Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part I)              | NOFX Nov                            |
+| 10 Nov | Dave    | [Improvement Theory](Abstracts.2020.Improvement.Theory) | NOFX Nov bonus lecture on a Tuesday |
+| 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II)             | NOFX Nov                            |
+| 19 Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part III)            | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
+| 26 Nov | Thierry | Calculus of Constructions        | NOFX Nov         |
+|  3 Dec | Sandro  | Introduction to Subtyping        | Da Subtyping Dec |
+| 10 Dec | Robin   | Coercive Subtyping               | Da Subtyping Dec |
+| 17 Dec | Warrick | Types & Natural Lang. Semantics  | Da Subtyping Dec |
+| 24 Dec | _       | _                                | Christmas Eve    |
+| 31 Dec | _       | _                                | New Year's Eve   |
 
 ### Spring term (Jan&ndash;Jun 2021)
 
