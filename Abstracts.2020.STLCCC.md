@@ -54,7 +54,7 @@
 - Cartesian closed categories (CCCs) `𝒞` with a choice of
   * Terminal object `1 : 1 → 𝒞`
   * Binary products `-×- : 𝒞 × 𝒞 → 𝒞`
-  * Exponential/internal hom objects `A→- : 𝒞 → 𝒞` for each `A : 𝒞`
+  * Exponential/internal hom objects <code>-<sup>A</sup> : 𝒞 → 𝒞</code> for each `A : 𝒞`
 
   Note that each of these three categorical structures can be defined as "the" right adjoint to a previously defined functor, and thus both by a universal property but also purely equationally.
 
@@ -62,15 +62,15 @@
 
 In this part we plan to work out (some) of the following topics:
 
-- Prove the equivalence of the two definitions of Cartesian Closed Categories, CCC_1 with eval : B^A × A → B and CCC_2 with app(t : C → B^A,u : C → A) : C → B. (In Agda)
+- Prove the equivalence of the two definitions of Cartesian Closed Categories, CCC<sub>1</sub> with <code>eval : B<sup>A</sup> × A → B</code> and CCC<sub>2</sub> with <code>app(t : C → B<sup>A</sup>,u : C → A) : C → B</code> (in Agda)
 
-- Prove the equivalence of the two definitions of a CCC with a strong monad, ML_1 with bind : M(A) × M(B)^A → M(B) and ML_2 with join : M(M(A)) → M(A), M(t : A → B) : M(A) → M(B), strength : A × M(B) → M(A × B). (In Agda)
+- Prove the equivalence of the two definitions of a CCC with a strong monad, ML<sub>1</sub> with <code>bind : M(A) × M(B)<sup>A</sup> → M(B)</code> and ML<sub>2</sub> with <code>join : M(M(A)) → M(A)</code>, <code>M(t : A → B) : M(A) → M(B)</code>, <code>strength : A × M(B) → M(A × B)</code> (in Agda)
 
-- Prove that the collection of substitutions for any name-free substitution calculus (with or without explicit weakening) form a category, this category has finite products, and this category is equivalent to the category of types if the calculus has finite products. (In Agda)
+- Prove that the collection of substitutions for any name-free substitution calculus (with or without explicit weakening) form a category, this category has finite products, and this category is equivalent to the category of types if the calculus has finite products (in Agda)
 
-- Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) (Pen-and-paper)
+- Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) (with pen on paper)
 
-- Read section 6.6 in Awodey's [chap06.pdf](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf)
+- Read section 6.6 in Awodey's [chap06.pdf](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=18)
 
 ## Slides, Notes, Exercises and Code
 
