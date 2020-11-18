@@ -62,7 +62,17 @@
 
 ## Part III: Formalization of the two theories and the statement of their correspondence
 
-_TBD_
+In this part we plan to work out (some) of the following topics:
+
+- Prove the equivalence of the two definitions of Cartesian Closed Categories, CCC_1 with eval : B^A × A → B and CCC_2 with app(t : C → B^A,u : C → A) : C → B. (In Agda)
+
+- Prove the equivalence of the two definitions of a CCC with a strong monad, ML_1 with bind : M(A) × M(B)^A → M(B) and ML_2 with join : M(M(A)) → M(A), M(t : A → B) : M(A) → M(B), strength : A × M(B) → M(A × B). (In Agda)
+
+- Prove that the collection of substitutions for any name-free substitution calculus (with or without explicit weakening) form a category, this category has finite products, and this category is equivalent to the category of types if the calculus has finite products. (In Agda)
+
+- Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) (Pen-and-paper)
+
+- Read section 6.6 in Awodey's [chap06.pdf](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf)
 
 ## Slides, Notes, Exercises and Code
 
