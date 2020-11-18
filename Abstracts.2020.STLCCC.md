@@ -62,7 +62,7 @@
 
 In this part we plan to work out (some) of the following topics:
 
-- Prove the equivalence of the two definitions of Cartesian Closed Categories, CCC<sub>1</sub> with <code>eval : B<sup>A</sup> × A → B</code> and CCC<sub>2</sub> with <code>app(t : C → B<sup>A</sup>,u : C → A) : C → B</code> (in Agda)
+- Prove the equivalence of the two definitions of Cartesian Closed Categories, [CCC<sub>1</sub>](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/src/CCC.agda) with <code>eval : B<sup>A</sup> × A → B</code> and [CCC<sub>2</sub>](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/src/CCC2.agda) with <code>app(t : C → B<sup>A</sup>,u : C → A) : C → B</code> (in Agda)
 
 - Prove the equivalence of the two definitions of a CCC with a strong monad, ML<sub>1</sub> with <code>bind : M(A) × M(B)<sup>A</sup> → M(B)</code> and ML<sub>2</sub> with <code>join : M(M(A)) → M(A)</code>, <code>M(t : A → B) : M(A) → M(B)</code>, <code>strength : A × M(B) → M(A × B)</code> (in Agda)
 
