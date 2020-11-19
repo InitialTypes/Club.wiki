@@ -70,7 +70,7 @@ In this part we plan to work out (some) of the following topics:
 
 - Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) (with pen on paper)
 
-- Read section 6.6 in Awodey's [chap06.pdf](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=18)
+- Read [section 6.6](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=18) in Awodey's book (see literature below) and do [exercise 14](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=28) (set-theoretic models of the theory of a reflexive domain) (with pen on paper)
 
 ## Slides, Notes, Exercises and Code
 
