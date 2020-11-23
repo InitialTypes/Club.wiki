@@ -11,7 +11,7 @@ I will try to present the calculus that I designed in 1984–85, inspired by the
 1. Wikipedia: [Frege's Begriffsschrift](https://en.wikipedia.org/wiki/Begriffsschrift)
 2. Steven Fortune, Daniel Leivant, Michael O'Donnell: [The Expressiveness of Simple and Second-Order Type Structures](https://doi.org/10.1145/322358.322370) (1983)
 3. N.G. de Bruijn: [AUTOMATH, A Language for Mathematics](https://www.win.tue.nl/automath/archive/pdf/aut030.pdf) (1973)
-4. The Stanford Encyclopedia of Philosophy: [Type Theory](https://plato.stanford.edu/entries/type-theory)
+4. Thierry Coquand: [Type Theory](https://plato.stanford.edu/entries/type-theory) in The Stanford Encyclopedia of Philosophy (2006, 2018)
 5. Thierry Coquand: [An Analysis of Girard's Paradox](https://hal.inria.fr/inria-00076023) (1986)
 6. Thierry Coquand: [Metamathematical Analysis of a Calculus of Constructions](http://www.cse.chalmers.se/~coquand/meta.pdf)
 7. Alexandre Miquel: [Le Calcul des Constructions implicite — Syntaxe et Sémantique](https://www.fing.edu.uy/~amiquel/publis/these.pdf) (2001)
