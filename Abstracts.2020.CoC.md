@@ -8,7 +8,7 @@ I will try to present the calculus that I designed in 1984–85, inspired by the
 
 ## Lecture Notes
 
-- [Slides](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/)
+- [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/some-remarks-about-impredicativity.pdf)
 
 ## Bibliography
 
