@@ -1,4 +1,4 @@
-# Some remarks about impredicativity 
+# Introduction to Gramamtical Framework (GF) & Subtyping in GF 
 
 _by Inari Listenmaa_
 
