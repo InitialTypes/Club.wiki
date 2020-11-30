@@ -1,4 +1,4 @@
-# Some remarks about impredicativity 
+# Some Remarks about Impredicativity
 
 _by Thierry Coquand_
 

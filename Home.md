@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 10 Nov | Dave    | [Improvement Theory](Abstracts.2020.Improvement.Theory) | NOFX Nov bonus lecture on a Tuesday |
 | 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II)             | NOFX Nov                            |
 | 19 Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part III)            | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/) |
-| 26 Nov | Thierry | [Calculus of Constructions](Abstracts.2020.CoC)          | NOFX Nov         |
+| 26 Nov | Thierry | [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)   | NOFX Nov         |
 |  3 Dec | Inari   | [Grammatical Framework & Subtyping in GF](Abstracts.2020.GF&Subtyping) | Da Subtyping Dec |
 | 10 Dec | Robin   | Coercive Subtyping                   | Da Subtyping Dec |
 | 17 Dec | Warrick | Types & Natural Lang. Semantics      | Da Subtyping Dec |

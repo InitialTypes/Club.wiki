@@ -49,5 +49,5 @@
 
 * Andreas Abel and Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2020.STLCCC)
 * David Sands, [Improvement Theory](Abstracts.2020.Improvement.Theory)
-* Thierry Coquand, [Calculus of Constructions](Abstracts.2020.CoC)
+* Thierry Coquand, [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)
 * Robin Adams, [String Diagrams](Abstracts.2020.StringDiagrams)
