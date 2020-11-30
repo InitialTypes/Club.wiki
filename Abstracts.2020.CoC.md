@@ -1,4 +1,4 @@
-# Calculus of Constructions
+# Some remarks about impredicativity 
 
 _by Thierry Coquand_
 
