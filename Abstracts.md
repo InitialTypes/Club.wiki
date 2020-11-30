@@ -50,4 +50,5 @@
 * Andreas Abel and Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2020.STLCCC)
 * David Sands, [Improvement Theory](Abstracts.2020.Improvement.Theory)
 * Thierry Coquand, [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)
+* Inari Listenmaa, [Grammatical Framework & Subtyping in GF](Abstracts.2020.GF&Subtyping)
 * Robin Adams, [String Diagrams](Abstracts.2020.StringDiagrams)
