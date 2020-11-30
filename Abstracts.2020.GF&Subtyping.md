@@ -1,6 +1,6 @@
 # Some remarks about impredicativity 
 
-_by Inari Listenmaa _
+_by Inari Listenmaa_
 
 ## Abstract
 
