@@ -14,6 +14,10 @@ including dependent types and subtyping.
 The first part of the talk is a general introduction to GF. The
 second part is an introduction to subtyping using GF.
 
+## Material
+
+- [Code](https://github.com/inariksit/gf-talk-itc)
+
 ## Bibliography
 
 1. Inari Listenmaa: [Subtyping in GF: practical examples](https://inariksit.github.io/gf/2018/05/25/subtyping-gf.html)
