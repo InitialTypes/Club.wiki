@@ -59,7 +59,8 @@ Topic collection from first brain storming session 2017-11-22:
 - ~~Cubical type theory~~
 - Foundations of mathematics
   * ~~Set theory~~ (Mattias' [notes](https://github.com/InitialTypes/Club/blob/master/lectures/ZFC/Lecture%5BZFC-FOM%5D.pdf))
-  * Type theory (calculus of constructions - invite Thierry)
+  * ~~Type theory (calculus of constructions)~~ (Thierry's
+    [abstract](Abstracts.2020.Impredicativity))
   * Category theory
 - What is "computational content"?
   * Models using computable functions
