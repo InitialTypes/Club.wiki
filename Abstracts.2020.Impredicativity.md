@@ -6,8 +6,9 @@ _by Thierry Coquand_
 
 I will try to present the calculus that I designed in 1984–85, inspired by the works of de Bruijn, Girard and Martin-Löf, and what were the main problems at the time. I will compare it to the system of Frege, and explain how it provides a uniform notation for terms and proofs in higher-order logic (<code>∀<sub>t</sub> : (t ⟶ ο) ⟶ ο</code> with <code>t ::= ι</code> extended by not just <code>t ::= ... | ο | ι → t</code> but by <code>t ::= ... | ο | t<sub>1</sub> → t<sub>2</sub></code>) and proofs of parametricity. I will also explain how it was possible to represent inductive definitions. Next, I will connect it with the work about  paradoxes in type theory and how this suggested the extension with universes. If time allows, I will explain what were the problems with an encoding of inductive data types, and why this was extended with primitive inductive definitions.
 
-## Lecture Notes
+## Resources
 
+- [Video recording](https://www.youtube.com/watch?v=6Ao9zXwyteY)
 - [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/some-remarks-about-impredicativity.pdf)
 
 ## Bibliography
