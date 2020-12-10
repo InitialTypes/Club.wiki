@@ -14,8 +14,9 @@ including dependent types and subtyping.
 The first part of the talk is a general introduction to GF. The
 second part is an introduction to subtyping using GF.
 
-## Material
+## Resources
 
+- [Video recording](https://www.youtube.com/watch?v=uYRqslCdfqw)
 - [Code](https://github.com/inariksit/gf-talk-itc)
 
 ## Bibliography
