@@ -1,4 +1,4 @@
-# Grammatical Framework & Subtyping in GF
+# Grammatical Framework and Subtyping in GF
 
 _by Inari Listenmaa_
 
