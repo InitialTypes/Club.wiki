@@ -4,11 +4,15 @@
 
 ## Abstract
 
-*(TBA)*
+We roughly covered the following:
+ - syntax, typing and subtyping rules of STLC + Top & Bottom types + subtyping;
+ - how the presence of subtyping (in particular the subsumption rule) complicates the meta-theory of this calculus: illustrated via the example of *subject reduction* (which needs additional lemmas: generation for typing, subtyping inversion);
+ - a more algorithmic presentation: bidirectional type checking + subtyping;
+ - some sketches of how to interpret subtyping via coercions in a CCC.
 
 ## Resources
 
-*(TBA)*
+The [handwritten notes](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/subtyping/20201210-Subtyping.pdf) produced by Sandro during the lecture.
 
 ## References
 
