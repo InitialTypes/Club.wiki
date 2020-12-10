@@ -4,7 +4,11 @@
 
 ## Abstract
 
-*(TBD)*
+*(TBA)*
+
+## Resources
+
+*(TBA)*
 
 ## References
 
