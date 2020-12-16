@@ -28,7 +28,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 26 Nov | Thierry | [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)       | NOFX Nov         |
 |  3 Dec | Inari   | [Grammatical Framework & Subtyp. in GF](Abstracts.2020.GF&Subtyping)       | Da Subtyping Dec |
 | 10 Dec | Sandro  | [Subtyp. & Bidirect. Type Checking in STLC](Abstracts.2020.STLC&Subtyping) | Da Subtyping Dec |
-| 17 Dec | Warrick | Types & Natural Lang. Semantics      | Da Subtyping Dec |
+| 17 Dec | Warrick | [Type Theory & Natural Lang. Semantics](Abstracts.2020.NLSemantics)      | Da Subtyping Dec |
 | 24 Dec | _       | _                                    | Christmas Eve    |
 | 31 Dec | _       | _                                    | New Year's Eve   |
 
