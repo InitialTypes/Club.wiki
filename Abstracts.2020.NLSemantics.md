@@ -12,7 +12,7 @@ The talk is meant to be a segway to any of these more complete materials:
 
 1. D. R. Dowty, R. Wall, and S. Peters. 1981. [Introduction to Montague Semantics](https://doi.org/10.1007/978-94-009-9065-4). Springer. Note: This is a general, complete overview of Montague semantics while the original papers are incredibly dense.
 
-2. B. Partee. Montague's approach to semantics. Note: These are some nice slides with examples, link missing.
+2. Unknown. 2014. [Montague's approach to semantics](https://pdfs.semanticscholar.org/f94b/268c1c91dd1de22cf978a7ea03f8860cbe9d.pdf). NASSLLI 2014. Note: These are some nice slides with examples.
 
 3. A. Ranta. 1995. Type-Theoretical Grammar. ISBN: 9780198538578. Oxford University Press.
 
