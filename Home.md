@@ -10,36 +10,35 @@ About ITC: https://initialtypes.github.io/Club/
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types))
 
-## Academic year 2020/21 (<b>OBS:</b> provisional)
-
-### Autumn term (Sep&ndash;Dec 2020)
+## Academic year 2020/21 (<b>OBS:</b> subject to change)
 
 | Date   | Leader  | Topic                                                                      | Remark                                                                                               |
 | ---    | ---     | ---                                                                        | ---                                                                                                  |
-| 24 Sep | _       | _                                                                          | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
-| 8 Oct  | Sandro  | Planning                                                                   |                                                                                                      |
-| 15 Oct | _       | _                                                                          | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
-| 22 Oct | _       | _                                                                          | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
-| 29 Oct | _       | _                                                                          | Exams                                                                                                |
-| 5 Nov  | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part I)                                 | NOFX Nov                                                                                             |
-| 10 Nov | Dave    | [Improvement Theory](Abstracts.2020.Improvement.Theory)                    | NOFX Nov bonus lecture on a Tuesday                                                                  |
-| 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II)                                | NOFX Nov                                                                                             |
-| 19 Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part III)                               | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/)        |
-| 26 Nov | Thierry | [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)       | NOFX Nov                                                                                             |
-| 3 Dec  | Inari   | [Grammatical Framework & Subtyp. in GF](Abstracts.2020.GF&Subtyping)       | Da Subtyping Dec                                                                                     |
-| 10 Dec | Sandro  | [Subtyp. & Bidirect. Type Checking in STLC](Abstracts.2020.STLC&Subtyping) | Da Subtyping Dec                                                                                     |
-| 17 Dec | Warrick | [Type Theory & Natural Lang. Semantics](Abstracts.2020.NLSemantics)        | Da Subtyping Dec                                                                                     |
-| 24 Dec | _       | _                                                                          | Christmas Eve                                                                                        |
+| 28 Jan | TBA     | More on Monads                                                             |                                                                                                      |
+| 21 Jan | TBA     | Comp. &lambda;-Calculus & Monads                                           | SP3 starts on 18 Jan                                                                                 |
+| 14 Jan | _       | _                                                                          | Exams                                                                                                |
+| 7 Jan  | _       | _                                                                          | Exams                                                                                                |
 | 31 Dec | _       | _                                                                          | New Year's Eve                                                                                       |
+| 24 Dec | _       | _                                                                          | Christmas Eve                                                                                        |
+|        |         |                                                                            |                                                                                                      |
+| 17 Dec | Warrick | [Type Theory & Natural Lang. Semantics](Abstracts.2020.NLSemantics)        | Da Subtyping Dec                                                                                     |
+| 10 Dec | Sandro  | [Subtyp. & Bidirect. Type Checking in STLC](Abstracts.2020.STLC&Subtyping) | Da Subtyping Dec                                                                                     |
+| 3 Dec  | Inari   | [Grammatical Framework & Subtyp. in GF](Abstracts.2020.GF&Subtyping)       | Da Subtyping Dec                                                                                     |
+| 26 Nov | Thierry | [Some Remarks about Impredicativity](Abstracts.2020.Impredicativity)       | NOFX Nov                                                                                             |
+| 19 Nov | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part III)                               | NOFX Nov, [Memorial Conference for Erik Palmgren](http://logic.math.su.se/palmgren-memorial/)        |
+| 12 Nov | Andreas | [STLC-CCC](Abstracts.2020.STLCCC) (Part II)                                | NOFX Nov                                                                                             |
+| 10 Nov | Dave    | [Improvement Theory](Abstracts.2020.Improvement.Theory)                    | NOFX Nov bonus lecture on a Tuesday                                                                  |
+| 5 Nov  | Sandro  | [STLC-CCC](Abstracts.2020.STLCCC) (Part I)                                 | NOFX Nov                                                                                             |
+| 29 Oct | _       | _                                                                          | Exams                                                                                                |
+| 22 Oct | _       | _                                                                          | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 15 Oct | _       | _                                                                          | [AIM XXXIII](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIII)                                    |
+| 8 Oct  | Sandro  | Planning                                                                   |                                                                                                      |
+| 24 Sep | _       | _                                                                          | <s>[Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc20.php)</s> (cancelled) |
 
 ### Spring term (Jan&ndash;Jun 2021)
 
 | Date            | Leader        | Topic                            | Remark                      |
 | ---             | ---           | ---                              | ---                         |
-| 7 Jan           | _             | _                                | Exams                       |
-| 14 Jan          | _             | _                                | Exams                       |
-| 21 Jan          |               | Comp. &lambda;-Calculus & Monads | SP3 starts on 18 Jan        |
-| 28 Jan          |               | More on Monads                   |                             |
 | Fibred Feb      | Carlos        | (Graded) modal and linear types  |                             |
 | Monoidal Mar    | Sandro/Fabian | Monoidal cats, strings           | SP4 starts on 22 Mar        |
 | Axiomatic April | Nachi         | Proof theory                     |                             |
