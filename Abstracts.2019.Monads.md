@@ -1,7 +1,7 @@
 # Moggi's Computational Lambda-Calculus and Monads
 *by Sandro Stucki*
 
-If you've ever used a functional programming language such as Haskell, chances are you have encountered Monads. In Haskell, Monads are used to model and reason about computational effects (like exceptions, side effects/global state, input–output, nondeterminism, partiality and continuations). In this talk I will explore the category-theoretical origins of Monads and present Moggi's computational lambda-calculus, which inspired their use in functional programming. If there's time I might also say a word about graded monads and connections to modal logic.
+If you've ever used a functional programming language such as Haskell, chances are you have encountered Monads. In Haskell, Monads are used to model and reason about computational effects (like exceptions, side effects/global state, input–output, nondeterminism, probabilistic nondeterminism, local state, partiality, and continuations). In this talk I will explore the category-theoretical origins of Monads and present Moggi's computational lambda-calculus, which inspired their use in functional programming. If there's time I might also say a word about graded monads and connections to modal logic.
 
 Here are links to the papers by Eugenio Moggi:
 
