@@ -14,8 +14,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date   | Leader  | Topic                                                                      | Remark                                                                                               |
 | ---    | ---     | ---                                                                        | ---                                                                                                  |
-| 28 Jan | TBA     | More on Monads                                                             |                                                                                                      |
-| 21 Jan | TBA     | Comp. &lambda;-Calculus & Monads                                           | SP3 starts on 18 Jan                                                                                 |
+| 28 Jan | Carlos  | Notions of Computations and Monads                                         |                                                                                                      |
+| 21 Jan | _       | Scheduling (no talk)                                                       | SP3 starts on 18 Jan                                                                                 |
 | 14 Jan | _       | _                                                                          | Exams                                                                                                |
 | 7 Jan  | _       | _                                                                          | Exams                                                                                                |
 | 31 Dec | _       | _                                                                          | New Year's Eve                                                                                       |
