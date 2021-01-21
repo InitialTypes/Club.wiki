@@ -14,14 +14,14 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date   | Leader  | Topic                                                                      | Remark                                                                                               |
 | ---    | ---     | ---                                                                        | --- |
-| 25 Mar | | | |
-| 18 Mar | | | |
-| 11 Mar | | | |
-| 4 Mar  | | | |
-| 25 Feb | | | |
-| 18 Feb | | | |
-| 11 Feb | | | |
-| 4 Feb  | | | |
+| 25 Mar | Sandro        | Coeffects           | |
+| 18 Mar | _             | _                                                | Exam week |
+| 11 Mar | Jean-Philippe | Modalilites in types systems                     | TBC, or 4 Mar? (Constraint: after ICFP dead) |
+| 4 Mar  | Carlos&Nachi  | Modal Calculi: Fitch vs. The Dual Context        | Just after ICFP deadline |
+| 25 Feb | Robin?        | String diagrams                                  | TBC |
+| 18 Feb | Vikraman      | Recovering purity with comonads and capabilities | TBC (To be confirmed) |
+| 11 Feb | Wolfgang?     | Dynamic logic                                    | TBC |
+| 4 Feb  | Andreas       | Call-by-Push-Value  | |
 | 28 Jan | Carlos  | Notions of Computations and Monads                                         |                                                                                                      |
 | 21 Jan | _       | Scheduling (no talk)                                                       | SP3 starts on 18 Jan                                                                                 |
 | 14 Jan | _       | _                                                                          | Exams                                                                                                |
