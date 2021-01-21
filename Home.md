@@ -13,24 +13,15 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 ## Academic year 2020/21 (<b>OBS:</b> subject to change)
 
 | Date   | Leader  | Topic                                                                      | Remark                                                                                               |
-| ---    | ---     | ---                                                                        | ---                                                                                                  |
-|
-| 25 Mar |
-|
-| 18 Mar |
-|
-| 11 Mar |
-|
-| 4 Mar  |
-|
-| 25 Feb |
-|
-| 18 Feb |
-|
-| 11 Feb |
-|
-| 4 Feb  |
-|
+| ---    | ---     | ---                                                                        | --- |
+| 25 Mar | | | |
+| 18 Mar | | | |
+| 11 Mar | | | |
+| 4 Mar  | | | |
+| 25 Feb | | | |
+| 18 Feb | | | |
+| 11 Feb | | | |
+| 4 Feb  | | | |
 | 28 Jan | Carlos  | Notions of Computations and Monads                                         |                                                                                                      |
 | 21 Jan | _       | Scheduling (no talk)                                                       | SP3 starts on 18 Jan                                                                                 |
 | 14 Jan | _       | _                                                                          | Exams                                                                                                |
