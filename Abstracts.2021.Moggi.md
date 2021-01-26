@@ -1,4 +1,4 @@
-# Notions of Computations and Monads
+# Notions of Computation and Monads
 *by Carlos Tomé*
 
 Monads are pervasive nowadays in programming languages. Pure functional
