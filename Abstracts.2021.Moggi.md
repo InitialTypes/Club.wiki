@@ -14,7 +14,7 @@ two simple languages, the computational lambda-calculus and the metalanguage.
 
 References to Moggi's papers:
 
-  - 1991: [Notions of Computations and Monads](https://www.sciencedirect.com/science/article/pii/0890540191900524) (main reference)
+  - 1991: [Notions of Computation and Monads](https://www.sciencedirect.com/science/article/pii/0890540191900524) (main reference)
   - 1989: [Computational Lambda-Calculus and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/lics89.pdf) (paper, does not include the sections 2.2 Embedding of a computational model in a topos, 5 Untyped &lambda;<sub>c</sub>-models, and 6 Reduction)
 - 1988: [Computational Lambda-Calculus and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/lc88.pdf) (technical report)
   
