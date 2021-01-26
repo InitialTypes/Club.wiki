@@ -10,7 +10,8 @@ found its way into Computer Science thanks to Eugenio Moggi. Indeed his very
 celebrated insight was that monads serve as a unifying concept to give
 semantics to effectful computations. In this talk, I will try to explain and
 motivate Moggi's idea. To that matter, and following his lead, I will look at
-two simple languages, the computational lambda-calculus and the metalanguage.
+(a fragment of) the computational lambda-calculus, an impure programming
+language, and discuss how monads can be used to construct models.
 
 References to Moggi's papers:
 
