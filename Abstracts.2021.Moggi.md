@@ -1,5 +1,5 @@
 # Notions of Computations and Monads
-* by Carlos Tomé
+* by Carlos Tomé *
 
 Monads are pervasive nowadays in programming languages. Pure functional
 languages, such as Haskell, go even further and use monads like IO as the
