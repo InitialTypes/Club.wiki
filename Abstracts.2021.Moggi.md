@@ -3,7 +3,7 @@
 
 Monads are pervasive nowadays in programming languages. Pure functional
 languages, such as Haskell, go even further and use monads like IO as the
-centerpiece to structure programs that producte side-effects (e.g. printing to
+centerpiece to structure programs that produce side-effects (e.g. printing to
 the screen).  The concept of monad was developed in the framework of Category
 Theory during the 50s and 60s but it wasn't until much later, in the 90's, that
 found its way into Computer Science thanks to Eugenio Moggi. Indeed his very
@@ -21,4 +21,4 @@ References to Moggi's papers:
 References to work by others:
 
   - 1994: [Representing Monads](https://dl.acm.org/citation.cfm?id=178047) Andrzej Filinski
-  - 1990: [Direct models for the computational lambda calculus](https://www.lfcs.inf.ed.ac.uk%2Freports%2F98%2FECS-LFCS-98-400%2FECS-LFCS-98-400.ps) Carsten Führmann
+  - 1990: [Direct models for the computational lambda calculus](https://www.lfcs.inf.ed.ac.uk/reports/98/ECS-LFCS-98-400/ECS-LFCS-98-400.pdf ) Carsten Führmann
