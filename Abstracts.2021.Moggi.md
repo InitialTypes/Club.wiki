@@ -2,7 +2,7 @@
 
 *by Carlos Tomé*
 
-Monads (as given by a type constructor `M` and two functions of the polymorphic types `forall a. a -> M a` and `forall a b. M a -> (a -> M b) -> M b`) are pervasive nowadays in programming languages. Pure functional
+Monads are pervasive nowadays in programming languages. Pure functional
 languages, such as Haskell, go even further and use monads like IO as the
 centerpiece to structure programs that produce side-effects (e.g. printing to
 the screen). The concept of monad was developed in the framework of Category
@@ -37,3 +37,19 @@ Monads and Kleisli triples:
 Related talks:
 
   - 2019: [Moggi's Computational Lambda-Calculus and Monads](Abstracts.2019.Monads) Sandro Stucki
+
+<!--
+
+Footnotes:
+
+  1. <a name="footnote-1">[^](#footnote-1-up)</a> a monad is usually
+     given by a module/record/type class instance containing a type
+     constructor `M` and two functions of the polymorphic types
+     `forall a. a -> M a` and `forall a b. M a -> (a -> M b) -> M b`
+     that should satisfy some specification; from these one can derive
+     functions of the (also polymorphic) types `forall a b. (a -> b)
+     -> M a -> M b`, `forall a. a -> M a`, `forall a. M (M a) -> M a`,
+     and `forall a b. a -> M b -> M (a x b)` that satisfy a
+     corresponding specification (and vice versa)
+
+-->
