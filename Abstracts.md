@@ -25,6 +25,7 @@
 * Ayberk Tosun, [Seemingly impossible functional programs](Abstracts.2018.SeeminglyImpossible)
 * Ayberk Tosun, [Introduction to Domain Theory with Agda](Abstracts.2018.DomainTheoryIntro)
 * Joel Sjögren, [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq)
+* Jesper Cockx, [How to Tame Your Rewrite Rules](Abstracts.2018.Rewrite)
 * Nachiappan Valliappan, [Fine structure of linear logic](Abstracts.2018.LinLog)
 * Carlos Tomé Cortiñas, [Normalization by evaluation for a monadic language with subtyping](Abstracts.2018.NbE.Mon&Sub)
 

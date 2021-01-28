@@ -45,7 +45,7 @@
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
 | 25 Apr | Jannis | Introduction to Homotopy Type Theory | Re-exam week |
-| 02 May | Jesper | How to Tame Your Rewrite Rules | |
+| 02 May | Jesper | [How to Tame Your Rewrite Rules](Abstracts.2018.Rewrite) | |
 | 09 May | No Talk |  |  |
 | 16 May | Nachi | [Fine structure of Linear logic](Abstracts.2018.LinLog) | |
 | 23 May | Carlos | [Normalization by evaluation for a monadic language with subtyping](Abstracts.2018.NbE.Mon&Sub) | |
