@@ -48,7 +48,7 @@
 | 02 May | Jesper | How to Tame Your Rewrite Rules | |
 | 09 May | No Talk |  |  |
 | 16 May | Nachi | [Fine structure of Linear logic](Abstracts.2018.LinLog) | |
-| 23 May | Carlos | Normalization by evaluation for a monadic language with subtyping | |
+| 23 May | Carlos | [Normalization by evaluation for a monadic language with subtyping](Abstracts.2018.NbE.Mon&Sub) | |
 | 30 May | | | public holiday (Ascension day) |
 | 06 Jun | | BBQ! | public holiday (national day) |
 | 12 Jul | David Reboullet | Models of dependent type theory and the univalence axiom |
