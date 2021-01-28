@@ -44,7 +44,7 @@
 | 04 Apr | Joel | [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq) | |
 | 11 Apr | | | JC & SS gone |
 | 18 Apr | / | / | Easter break |
-| 25 Apr | Jannis | Introduction to Homotopy Type Theory | Re-exam week |
+| 25 Apr | Jannis | [Introduction to Homotopy Type Theory](Abstracts.2018.HoTT) | Re-exam week |
 | 02 May | Jesper | [How to Tame Your Rewrite Rules](Abstracts.2018.Rewrite) | |
 | 09 May | No Talk |  |  |
 | 16 May | Nachi | [Fine structure of Linear logic](Abstracts.2018.LinLog) | |
