@@ -17,7 +17,7 @@
 * Nachiappan Valliappan, [Normalization for typed lambda calculus with co-products](Abstracts.2018.NbE.STLC)
 * Andrea Vezzosi, [Parametricity for Dependent Types](Abstracts.2018.ParametricityDTT)
 * Sandro Stucki, [Coeffects and Comonads](Abstracts.2018.Coeffects)
-* Karin Wibergh, [RefactorAgda - refactoring Agda code](Abstracts.2018.RefactoringAgda)
+* Karin Wibergh, [RefactorAgda — refactoring Agda code](Abstracts.2018.RefactoringAgda)
 * Jannis Limperg, [Proof by Reflection](Abstracts.2018.ProofByReflection)
 * Frederik Folkmar Ramcke, [Kripke-style semantics for simply typed lambda calculus](Abstracts.2018.STLC.Kripke)
 * Mattias Granberg Olsson, [Fix-point theories in first order logic](Abstracts.2018.FixpointTheoriesFOL)
