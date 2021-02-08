@@ -58,4 +58,5 @@
 * Warrick Macmillan, [Type Theory and Natural Language Semantics](Abstracts.2020.NLSemantics)
 * Carlos Tomé Cortiñas, [Notions of Computation and Monads](Abstracts.2020.Monads)
 * Andreas Abel, [Call-By-Push-Value](Abstracts.2020.CBPV)
+* Sandro Stucki, [Coeffects by Example](Abstracts.2020.Coeffects)
 <!-- * Robin Adams, [String Diagrams](Abstracts.2020.StringDiagrams) -->
