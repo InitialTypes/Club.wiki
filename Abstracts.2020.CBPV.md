@@ -33,7 +33,12 @@ name="back-ref-1-b">[[1](#ref-1)]</a>.
    ```
 
 2. Introduction to monads and monad algebras (see
-   [Hutton.hs](https://github.com/InitialTypes/Club/blob/master/lectures/cbpv/Hutton.hs))
+   [Hutton.hs](https://github.com/InitialTypes/Club/blob/master/lectures/cbpv/Hutton.hs)
+   and [Chapter 5](https://math.jhu.edu/~eriehl/context.pdf#page=171),
+   in particular
+   [&sect;5.2](https://math.jhu.edu/~eriehl/context.pdf#page=176) and
+   [&sect;5.4](https://math.jhu.edu/~eriehl/context.pdf#page=186), in
+   Emily Riehl's book <a name="back-bib-6">[[6](#bib-6)]</a>)
 
 3. Frank Pfenning's lecture notes <a
    name="back-bib-3">[[3](#bib-3)]</a> give, starting at natural
@@ -78,3 +83,6 @@ name="back-ref-1-b">[[1](#ref-1)]</a>.
    [paper](http://www.cse.chalmers.se/~abela/ppdp19.pdf).
 5. Andreas Abel. 2020. Graded
    Call-By-Push-Value. [Preprint](http://www.cse.chalmers.se/~abela/popl21.pdf).
+6. <a name="bib-6">[^](#back-bib-6)</a> Emily
+   Riehl. 2015&ndash;2016. Category Theory in
+   Context. [Book](http://www.math.jhu.edu/~eriehl/context.pdf).
