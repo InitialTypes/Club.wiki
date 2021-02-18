@@ -14,7 +14,7 @@ Finally, we give a translation of the pure simply-typed lambda calculus into our
 
 1. Vikraman Choudhury and Neel Krishnaswami. [Recovering purity with
    comonads and
-   capabilities](https://doi.org/10.1145/3408993). ICFP 2020.
+   capabilities](https://doi.org/10.1145/3408993). ICFP 2020. [[Slides](https://vikraman.org/files/mwpls19.pdf)] [[Video](https://www.youtube.com/watch?v=qlqD4QDKIko)]
 
 ## Bibliography
 
