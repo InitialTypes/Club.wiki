@@ -1,7 +1,5 @@
 # Initial Types Club
 
-<s>Den blomstertid &auml;r h&auml;r&hellip; vi ses igen i h&ouml;st!</s> V&auml;lkommen tillbaka.
-
 We (usually) meet on Thursdays between 16:00 and 17:30 on [Zoom](https://chalmers.zoom.us/j/67445084773).
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
