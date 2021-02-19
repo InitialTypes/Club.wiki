@@ -27,7 +27,7 @@
 * Joel Sjögren, [The logic of linear equations, electrical resistance, and statistical noise](Abstracts.2018.LinEq)
 * Jannis Limperg, [Introduction to Homotopy Type Theory](Abstracts.2018.HoTT)
 * Jesper Cockx, [How to Tame Your Rewrite Rules](Abstracts.2018.Rewrite)
-* Nachiappan Valliappan, [Fine structure of linear logic](Abstracts.2018.LinLog)
+* Nachiappan Valliappan, [Fine Structure of Linear Logic](Abstracts.2018.LinLog)
 * Carlos Tomé Cortiñas, [Normalization by evaluation for a monadic language with subtyping](Abstracts.2018.NbE.Mon&Sub)
 
 ## [Academic year 2019/20](Schedule.2019)
