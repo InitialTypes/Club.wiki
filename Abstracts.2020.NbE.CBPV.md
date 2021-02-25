@@ -1,6 +1,6 @@
 # From Normalization by Evaluation to Call-By-Push-Value
 
-*2021-02-25 by Andreas Abel*
+*by Andreas Abel*
 
 ## Abstract
 

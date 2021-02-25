@@ -60,3 +60,4 @@
 * Andreas Abel, [Call-By-Push-Value](Abstracts.2020.CBPV)
 * Sandro Stucki, [Coeffects by Example](Abstracts.2020.Coeffects)
 * Vikraman Choudhury, [Recovering Purity with Comonads and Capabilities](Abstracts.2020.Purity)
+* Andreas Abel, [From Normalization by Evaluation to Call-By-Push-Value](Abstracts.2020.NbE.CBPV)
