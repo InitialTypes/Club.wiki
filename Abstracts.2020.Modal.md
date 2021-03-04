@@ -1,4 +1,4 @@
-# Modal λ-Calculi: Fitch vs. Dual-Context Style (AKA “The Battle”)
+# Modal λ-Calculi: <span style="color:red">Fitch</span> vs. <span style="color:blue">Dual-Context</span> Style (AKA “The Fight”)
 
 *by Carlos Tomé (🔵) and Nachiappan Valliappan (🟥)*
 
@@ -6,11 +6,10 @@
 
 Modal logic is an extension of propositional logic with one or more
 modal operators `□`, `◇`,… sending a proposition `A` to a new
-proposition `□ A`, `◇ A`,…. Similar to how the simply-typed
-λ-calculus (STLC) corresponds to propositional logic via the
-[Curry–Howard
+proposition `□ A`, `◇ A`,…. Similar to how the simply-typed λ-calculus
+(STLC) corresponds to propositional logic via the [Curry–Howard
 correspondence](https://en.wikipedia.org/wiki/Curry–Howard_correspondence)
-[<a name="wadler15-1">[1](#wadler15)</a>], there are extensions of 
+[<a name="wadler15-1">[1](#wadler15)</a>], there are extensions of
 STLC that correspond to various modal logics, known as _modal type
 theories_. One such extension is _Moggi's metalanguage_ [<a
 name="moggi91-1">[11](#moggi91)</a>, [Table
@@ -18,28 +17,28 @@ name="moggi91-1">[11](#moggi91)</a>, [Table
 which was mentioned in [Carlos' talk](Abstracts.2020.Monads) on the
 semantics of computations a few weeks ago.
 
-Modal type theories have gained traction in the last few years
-mainly in two different formulations. On the one hand, we have Fitch-style [<a
-name="clouston18-1">[2](#clouston18)</a>,<a
-name="fitch52-1">[3](#fitch52)</a>] modal calculi, which have been used for 
-reactive functional programming [<a
-name="bahrgem19-1">[4](#bahrgem19)</a>] and programming coinductive types 
-[<a name="birkedalbcgsv19-1">[5](#birkedalbcgsv19)</a>], among others. 
-On the other hand, dual-context calculi [<a
+Modal type theories have gained traction in the last few years mainly
+in two different formulations. On the one hand, we have Fitch-style
+[<a name="clouston18-1">[2](#clouston18)</a>, <a
+name="fitch52-1">[3](#fitch52)</a>] modal calculi, which have been
+used for reactive functional programming [<a
+name="bahrgem19-1">[4](#bahrgem19)</a>] and programming coinductive
+types [<a name="birkedalbcgsv19-1">[5](#birkedalbcgsv19)</a>], among
+others.  On the other hand, dual-context calculi [<a
 name="kavvos20-1">[10](#kavvos20)</a>] have found applications in
-staged computation [<a
-name="daviesp01-1">[6](#daviesp01)</a>], information flow control
-(IFC) [<a name="miyamoto04-1">[7](#miyamoto04)</a>], and region-based
-memory management [<a name="toftebeh01-1">[8](#toftebeh01)</a>], for
+staged computation [<a name="daviesp01-1">[6](#daviesp01)</a>],
+information flow control (IFC) [<a
+name="miyamoto04-1">[7](#miyamoto04)</a>], and region-based memory
+management [<a name="toftebeh01-1">[8](#toftebeh01)</a>], for
 instance.
 
 In this session, we will present the basic parts of these two very
 different modal calculi highlighting their differences and
-commonalities. We won't assume familiarity with modal logic, and 
-will begin the session by briefly introducing its [_possible worlds
+commonalities. We won't assume familiarity with modal logic, and will
+begin the session by briefly introducing its [_possible worlds
 semantics_](https://plato.stanford.edu/entries/logic-modal/#PosWorSem). This
 may look familiar to those of you who attended [Andreas'
-talk](Abstracts.2020.NbE.CBPV) on normalization by evaluation last 
+talk](Abstracts.2020.NbE.CBPV) on normalization by evaluation last
 week (more specifically, see [slides
 12–14](http://www.cse.chalmers.se/~abela/talkTYPES2019.pdf#page=12) in
 [<a name="abel19-1">[9](#abel19)</a>]).
