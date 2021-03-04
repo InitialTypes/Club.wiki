@@ -43,6 +43,11 @@ week (more specifically, see [slides
 12–14](http://www.cse.chalmers.se/~abela/talkTYPES2019.pdf#page=12) in
 [<a name="abel19-1">[9](#abel19)</a>]).
 
+## Resources
+
+1. Nachiappan Valliappan. 2021. [An Implementation of Fitch-Style
+   Intuitionistic K in Agda](https://github.com/nachivpn/k).
+
 ## References
 
 1. <a name="wadler15">[^](#wadler15-1)</a> Philip
