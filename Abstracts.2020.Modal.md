@@ -19,11 +19,11 @@ which was mentioned in [Carlos' talk](Abstracts.2020.Monads) on the
 semantics of computations a few weeks ago.
 
 Modal type theories have gained traction in the last few years
-mainly in two different formulations. On the one hand, Fitch-style [<a
+mainly in two different formulations. On the one hand, we have Fitch-style [<a
 name="clouston18-1">[2](#clouston18)</a>,<a
-name="fitch52-1">[3](#fitch52)</a>] calculi have found applications in 
+name="fitch52-1">[3](#fitch52)</a>] modal calculi, which have been used for 
 reactive functional programming [<a
-name="bahrgem19-1">[4](#bahrgem19)</a>] and guarded recursion 
+name="bahrgem19-1">[4](#bahrgem19)</a>] and programming coinductive types 
 [<a name="birkedalbcgsv19-1">[5](#birkedalbcgsv19)</a>], among others. 
 On the other hand, dual-context calculi [<a
 name="kavvos20-1">[10](#kavvos20)</a>] have found applications in
