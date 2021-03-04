@@ -35,10 +35,10 @@ instance.
 
 In this session, we will present the basic parts of these two very
 different modal calculi highlighting their differences and
-commonalities. We don't assume any knowledge of modal logic. Instead,
-we will begin by briefly introducing its [_possible worlds
-semantics_](https://plato.stanford.edu/entries/logic-modal/#PosWorSem),
-which will look familiar to those of you who attended [Andreas'
+commonalities. We won't assume familiarity with modal logic, and 
+will begin the session by briefly introducing its [_possible worlds
+semantics_](https://plato.stanford.edu/entries/logic-modal/#PosWorSem). This
+may look familiar to those of you who attended [Andreas'
 talk](Abstracts.2020.NbE.CBPV) on normalization by evaluation last 
 week (more specifically, see [slides
 12–14](http://www.cse.chalmers.se/~abela/talkTYPES2019.pdf#page=12) in
