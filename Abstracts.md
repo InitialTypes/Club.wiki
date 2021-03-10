@@ -62,3 +62,4 @@
 * Vikraman Choudhury, [Recovering Purity with Comonads and Capabilities](Abstracts.2020.Purity)
 * Andreas Abel, [From Normalization by Evaluation to Call-By-Push-Value](Abstracts.2020.NbE.CBPV)
 * Carlos Tomé and Nachiappan Valliappan, [Modal λ-Calculi: Fitch vs. Dual-Context Style](Abstracts.2020.Modal)
+* Jean-Philippe Bernardy, [A unified view of modalities in type systems](Abstracts.2020.ModTySys)
