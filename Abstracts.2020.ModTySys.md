@@ -1,4 +1,4 @@
-# A unified view of modalities in type systems
+# A Unified View of Modalities in Type Systems
 
 *by Jean-Philippe Bernardy*
 
