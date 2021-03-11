@@ -11,7 +11,11 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 ## Academic year 2020/21 (<b>OBS:</b> subject to change)
 
 | Date   | Leader         | Topic                                                                                                                                                                                            | Remark                                                                                                                     |
-| ---    | ---            | ---                                                                                                                                                                                              | ---                                                                                                                        |
+| ---    | ---            | ---                                                                                                                                                                                              | ---        |
+| 27 May | | | Model May (Andreas) |
+| 20 May | | | Model May (Andreas) |
+| 13 May | _ | _  | Ascension Day |                                                                                                                
+| 6 May  | | | Model May (Andreas) |
 | 29 Apr |                | [Linear logic](Abstracts.2020.LinLog)                                                                                                                                                            | Axiomatic April, TBC (Nachi)                                                                                               |
 | 22 Apr |                | [Adjoint logic](Abstracts.2020.ADJ)                                                                                                                                                              | Axiomatic April, TBC (Sandro)                                                                                              |
 | 15 Apr | _              | _                                                                                                                                                                                                | Axiomatic April, [EPIT](https://epit2020cnrs.inria.fr/), [MGS](https://staffwww.dcs.shef.ac.uk/people/G.Struth/mgs21.html) |
