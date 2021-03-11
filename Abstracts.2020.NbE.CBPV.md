@@ -53,4 +53,4 @@ call-by-value NbE, and "optimal" NbE.
 2. <a name="ppdp19agda"></a> Andreas Abel. 2019. Normalization by
    Evaluation for Call-By-Push-Value. Agda
    [code](https://github.com/andreasabel/ipl/blob/master/src-cbpv/NfCBPV.agda).
-3. Andreas Abel. 2021. From Normalization by Evaluation to Call-By-Push-Value. [Video recording](https://www.youtube.com/watch?v=OfYZebWO48o).
+3. Andreas Abel. 2021. From Normalization by Evaluation to Call-By-Push-Value. Video [recording](https://www.youtube.com/watch?v=OfYZebWO48o).
