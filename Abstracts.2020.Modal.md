@@ -47,6 +47,7 @@ week (more specifically, see [slides
 
 1. Nachiappan Valliappan. 2021. [An Implementation of Fitch-Style
    Intuitionistic K in Agda](https://github.com/nachivpn/k).
+2. Carlos Tomé and Nachiappan Valliappan. 2021. [Talk recording](https://www.youtube.com/watch?v=4kve-1VJEDE).
 
 ## References
 
