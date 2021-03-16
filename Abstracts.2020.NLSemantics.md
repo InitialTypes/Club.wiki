@@ -6,6 +6,10 @@ _by Warrick Macmillan_
 
 I will give an overview of natural language (NL) semantics, from the vantage of Modern Type Theories (MTT). This will be a survey of semantics developed in the tradition of Montague, and then further refined by Sundholm & Ranta by applying Martin-Löf's Type Theory to treat NL quantifiers as dependent types. I will trace some of the historical development with explicit constructions from the classic and modern view, focusing on more recent work by Chatzikyriakidis, Luo, and more. One particular emphasis will target common nouns: whereas classically they are treated as propositions, the contemporary account treats them as types. The type common noun is really a universe, and therefore allows for a use of subtyping for making simpler ontological distinctions. Additionally, I will conclude with some live coding which may include GF, Agda, and Coq, time permitting. Although much of this work is more expository and a recapitulation of others' work, I will include a more personal view on how I view it in the context of the NL–PL distinction. 
 
+## Resources
+
+* [Video recording](https://www.youtube.com/watch?v=nVVhA84yBsk) of the talk
+
 ## Reading & References
 
 The talk is meant to be a segway to any of these more complete materials:
