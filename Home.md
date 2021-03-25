@@ -1,6 +1,6 @@
 # Initial Types Club
 
-We (usually) meet on Thursdays between 16:00 and 17:30 on [Gather.town](https://gather.town/i/jfjEiNU3).
+We (usually) meet on Thursdays between 16:00 and 17:30 on [Gather](https://gather.town/i/jfjEiNU3).
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
 
@@ -24,7 +24,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 15 Apr | _              | _                                                                                                                                                                                                | [EPIT](https://epit2020cnrs.inria.fr/), [MGS](https://staffwww.dcs.shef.ac.uk/people/G.Struth/mgs21.html) |
 | 8 Apr  | Tjeerd         | [Dag Prawitz](https://www.philosophy.su.se/forskning/2.24092/dag-prawitz-1.163595)'s [proof](https://doi.org/10.2307/2270331) of [Takeuti's conjecture](https://doi.org/10.4099/jjm1924.23.0_39) | Axiomatic April, TBC (Nachi)                                                                              |
 | 1 Apr  | Graham         | Introduction to proof theory                                                                                                                                                                     | Axiomatic April, TBC (Nachi)                                                                              |
-| 25 Mar | Warrick        | [Monoidal preorders](https://arxiv.org/pdf/1803.05316.pdf#page=51) in [code](https://github.com/InitialTypes/Club/blob/master/lectures/monoidal-preorders.agda)                                  | Modal Mar, venue is [Gather.town](https://gather.town/i/jfjEiNU3)                                                                                                  |
+| 25 Mar | Warrick        | [Monoidal preorders](https://arxiv.org/pdf/1803.05316.pdf#page=51) in [code](https://github.com/InitialTypes/Club/blob/master/lectures/monoidal-preorders.agda)                                  | Modal Mar, venue is [Gather](https://gather.town/i/jfjEiNU3)                                                                                                  |
 | Λ      | Λ              | Λ                                                                                                                                                                                                | Λ                                                                                                         |
 | 18 Mar | _              | _                                                                                                                                                                                                | Exams                                                                                                     |
 | 11 Mar | Jean-Philippe  | [A unif. view of modalities in type systems](Abstracts.2020.ModTySys)                                                                                                                            | Modal Mar, talk starts at 15:30                                                                           |
