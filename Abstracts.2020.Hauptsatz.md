@@ -9,4 +9,8 @@ In 1953 Gaisi Takeuti stated, in analogy with Gentzen’s Hauptsatz for first or
 
 ## References
 
-TBD
+1. Dag Prawitz. 1968. [Hauptsatz for higher order logic](https://doi.org/10.2307/2270331). 
+
+## Bibliography
+
+1. Gaisi Takeuti. 1953. [On a generalized logic calculus](https://doi.org/10.4099/jjm1924.23.0_39).
