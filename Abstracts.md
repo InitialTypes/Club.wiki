@@ -63,3 +63,4 @@
 * Andreas Abel, [From Normalization by Evaluation to Call-By-Push-Value](Abstracts.2020.NbE.CBPV)
 * Carlos Tomé and Nachiappan Valliappan, [Modal λ-Calculi: Fitch vs. Dual-Context Style](Abstracts.2020.Modal)
 * Jean-Philippe Bernardy, [A Unified View of Modalities in Type Systems](Abstracts.2020.ModTySys)
+* Tjeerd Fokkens, [Dag Prawitz's proof of Takeuti's conjecture](Abstracts.2020.Hauptsatz)
