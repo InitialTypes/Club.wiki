@@ -1,6 +1,6 @@
 # Initial Types Club
 
-We (usually) meet on Thursdays between 16:00 and 17:30 on <!-- [Zoom](https://chalmers.zoom.us/j/67445084773) --> [Gather](https://gather.town/i/jfjEiNU3).
+We (usually) meet on Thursdays between 16:00 and 17:30 on <!-- [Zoom](https://chalmers.zoom.us/j/67445084773) --> [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC).
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
 
@@ -25,7 +25,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | 8 Apr  | Tjeerd         | [Dag Prawitz's proof of Takeuti's conjecture](Abstracts.2020.Hauptsatz)                                                                                         | Axiomatic April                                                                                           |
 | 1 Apr  | Graham         | Introduction to proof theory                                                                                                                                    | Axiomatic April, TBC (Nachi)                                                                              |
 | Λ      | Λ              | Λ                                                                                                                                                               | Λ                                                                                                         |
-| 25 Mar | Warrick        | [Monoidal preorders](https://arxiv.org/pdf/1803.05316.pdf#page=51) in [code](https://github.com/InitialTypes/Club/blob/master/lectures/monoidal-preorders.agda) | Modal March, meeting takes place on [Gather](https://gather.town/i/jfjEiNU3)                              |
+| 25 Mar | Warrick        | [Monoidal preorders](https://arxiv.org/pdf/1803.05316.pdf#page=51) in [code](https://github.com/InitialTypes/Club/blob/master/lectures/monoidal-preorders.agda) | Modal March, meeting takes place on [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC)                |
 | 18 Mar | _              | _                                                                                                                                                               | Exams                                                                                                     |
 | 11 Mar | Jean-Philippe  | [A unif. view of modalities in type systems](Abstracts.2020.ModTySys)                                                                                           | Modal March, talk starts at 15:30                                                                         |
 | 4 Mar  | Carlos & Nachi | [Modal λ-calculi: Fitch vs. dual-context style](Abstracts.2020.Modal)                                                                                           | Modal March                                                                                               |
