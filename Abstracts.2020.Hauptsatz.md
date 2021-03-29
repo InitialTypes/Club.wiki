@@ -14,4 +14,6 @@ In 1953 Gaisi Takeuti stated, in analogy with Gentzen’s Hauptsatz for first or
 
 ## Bibliography
 
-TBD
+1. Alonzo Church. 1940. [A Formulation of the Simple Theory of Types](https://doi.org/10.2307/2266170).
+2. J. Roger Hindley. 1997. [Basic Simple Type Theory](https://doi.org/10.1017/CBO9780511608865).
+3. William M. Farmer. 2008. [The Seven Virtues of Simple Type Theory](https://doi.org/10.1016/j.jal.2007.11.001).
