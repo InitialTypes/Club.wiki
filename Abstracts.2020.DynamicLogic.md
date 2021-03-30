@@ -18,4 +18,6 @@ TBD
 
 ## Bibliography
 
-1. [Propositional Dynamic Logic](https://plato.stanford.edu/entries/logic-dynamic/) on Stanford Encyclopedia of Philosophy.
+1. Nicolas Troquard and Philippe Balbiani. 2007–2019. [Propositional
+   Dynamic Logic](https://plato.stanford.edu/entries/logic-dynamic/)
+   in _The Stanford Encyclopedia of Philosophy_.
