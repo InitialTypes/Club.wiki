@@ -22,4 +22,4 @@ In 1953 Gaisi Takeuti stated, in analogy with Gentzen’s Hauptsatz for first or
 4. William M. Farmer. 2008. [The Seven Virtues of Simple Type Theory](https://doi.org/10.1016/j.jal.2007.11.001). Note: Presents a Hilbert-style proof system for (classical) STT (with &lambda;-abstraction instead of comprehension).
 5. Thierry Coquand. 2006–2018. [Type Theory](https://plato.stanford.edu/entries/type-theory) in _The Stanford Encyclopedia of Philosophy_.
 6. Christoph Benzmüller and Peter Andrews. 2006–2019. [Church’s Type Theory](https://plato.stanford.edu/entries/type-theory-church) in _The Stanford Encyclopedia of Philosophy_.
-7. Anupam Das and Thomas Powell. [Introduction to proof theory. The sequent calculus and cut-elimination.](https://www.anupamdas.com/wp/wp-content/uploads/2018/08/el4.pdf) 
+7. Anupam Das and Thomas Powell. 2018. [The Sequent Calculus and Cut-Elimination](https://www.anupamdas.com/wp/wp-content/uploads/2018/08/el4.pdf). Note: Lecture 4 of [Introduction to Proof Theory](https://www.anupamdas.com/esslli18).
