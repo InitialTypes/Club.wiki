@@ -3,7 +3,6 @@
 *by Andreas Abel and Sandro Stucki*
 
 <s>Two</s>Three-part lecture series scheduled for Nov 5 and 12 and 19, 2020.
-[Previously](Abstracts.2017.STLCCC) held.
 
 ## Part I: Simply-Typed &lambda;-Calculus
 
@@ -99,4 +98,6 @@ Further reading on &lambda;-calculus:
 - Paul Blain Levy, [Typed &lambda;-calculus: course notes](https://www.cs.bham.ac.uk/~pbl/mgsall.pdf)
 
 Related talks:
+
+- Andreas, [Simply-typed lambda-calculus and cartesian closed categories](Abstracts.2017.STLCCC)
 - Nachi, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
