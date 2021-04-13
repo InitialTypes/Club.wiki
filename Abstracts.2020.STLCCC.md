@@ -96,6 +96,7 @@ Further reading on categorical logic of typed &lambda;-calculus:
 Further reading on &lambda;-calculus:
 - Peter Selinger, [Lecture Notes on the Lambda Calculus](http://www.mathstat.dal.ca/~selinger/papers/lambdanotes.pdf)
 - Ralph Loader, [Notes on Simply Typed Lambda Calculus](http://www.lfcs.inf.ed.ac.uk/reports/98/ECS-LFCS-98-381/ECS-LFCS-98-381.pdf)
+- Paul Blain Levy, [Typed &lambda;-calculus: course notes](https://www.cs.bham.ac.uk/~pbl/mgsall.pdf)
 
 Related talks:
 - Nachi, [Categorical Combinators](Abstracts.2019.Cat.Combinators)
