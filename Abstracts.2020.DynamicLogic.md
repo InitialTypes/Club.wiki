@@ -1,4 +1,4 @@
-# Dynamic Logic
+# Dynamic Logic: Principles and Applications
 
 *by Wolfgang Ahrendt*
 
