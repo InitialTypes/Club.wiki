@@ -63,6 +63,6 @@
 * Andreas Abel, [From Normalization by Evaluation to Call-By-Push-Value](Abstracts.2020.NbE.CBPV)
 * Carlos Tomé and Nachiappan Valliappan, [Modal λ-Calculi: Fitch vs. Dual-Context Style](Abstracts.2020.Modal)
 * Jean-Philippe Bernardy, [A Unified View of Modalities in Type Systems](Abstracts.2020.ModTySys)
-* Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2020.Proof)
 * Tjeerd Fokkens, [Dag Prawitz's proof of Takeuti's conjecture](Abstracts.2020.Hauptsatz)
-* Wolfgang Ahrendt, [Dynamic Logic](Abstracts.2020.DynamicLogic)
+* Wolfgang Ahrendt, [Dynamic Logic: Principles and Applications](Abstracts.2020.DynamicLogic)
+<!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2020.Proof) -->
