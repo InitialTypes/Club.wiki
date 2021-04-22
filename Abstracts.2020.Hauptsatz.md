@@ -7,6 +7,10 @@
 
 In 1953 Gaisi Takeuti stated, in analogy with Gentzen’s Hauptsatz for first order logic, his bold conjecture which is also known as the Hauptsatz for Simple Type Theory (STT). The statement says that the cut-rule in STT’s sequent calculus is admissible. Independently of each other, Moto-o Takahashi and Dag Prawitz proved the conjecture 14 years later. Using results from Schütte, we’re going through Prawitz’s proof in detail, trying to understand the main challenges and how they are overcome.
 
+## Resources
+
+* [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/hauptsatz/20210408-hauptsatz.pdf)
+
 ## References
 
 1. Gaisi Takeuti. 1953. [On a Generalized Logic Calculus](https://doi.org/10.4099/jjm1924.23.0_39).
