@@ -26,3 +26,29 @@
 
 - [Logitext](http://logitext.mit.edu/main) (web-based proof assistant
   for first-order classical logic using the sequent calculus)
+
+## Bibliography
+
+1. Gerhard Gentzen. 1969. The collected papers of Gerhard
+   Gentzen. *Edited by M. E. Szabo*.
+2. Stephen Cole Kleene. 1952. Introduction to metamathematics.
+3. Jean-Yves Girard, Paul Taylor, Yves Lafont. 1989. [Proofs and
+   types](http://www.paultaylor.eu/stable/prot.pdf).
+4. Anne Sjerp Troelstra, Helmut Schwichtenberg. 1996. Basic proof
+   theory.
+5. Jan von Plato. 2008–2018. [The Development of Proof
+   Theory](https://plato.stanford.edu/archives/win2018/entries/proof-theory-development/). *In
+   The Stanford Encyclopedia of Philosophy*.
+6. Frank Pfenning. 2017. [Lecture notes on sequent
+   calculus](https://www.cs.cmu.edu/~fp/courses/15317-f17/lectures/09-seqcalc.pdf). *For
+   [15-317 Fall 2017: Constructive
+   Logic](https://www.cs.cmu.edu/~fp/courses/15317-f17/)*.
+7. Michael Rathjen, Wilfried Sieg. 2018–2020. [Proof
+   Theory](https://plato.stanford.edu/archives/fall2020/entries/proof-theory/). *In
+   The Stanford Encyclopedia of Philosophy*.
+8. Anupam Das. 2021. [Gentzen’s sequent
+   calculus](https://www.anupamdas.com/wp/wp-content/uploads/2021/04/mgs-pt-lecture3-annotated.pdf)
+   and [Hauptsatz: the cut-elimination
+   theorem](https://www.anupamdas.com/wp/wp-content/uploads/2021/04/mgs-pt-lecture4-annotated.pdf). *For
+   [Midlands Graduate School 2021: Introduction to Proof
+   Theory](https://www.anupamdas.com/wp/mgs21/)*.
