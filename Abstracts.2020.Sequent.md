@@ -25,7 +25,8 @@
 ## Resources
 
 - [Logitext](http://logitext.mit.edu/main) (web-based proof assistant
-  for first-order classical logic using the sequent calculus)
+  for first-order classical logic using the sequent calculus without
+  the rule *Cut*)
 
 ## Bibliography
 
