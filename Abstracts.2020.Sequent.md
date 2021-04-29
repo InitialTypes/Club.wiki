@@ -5,20 +5,26 @@
 ## Exercises
 
 1. Prove
-   1. [`A → B →
-      A`](http://logitext.mit.edu/proving/A+.E2.86.92+.28B+.E2.86.92+A.29)
-   2. [`(A → B → C) → (A → B) → A →
-      C`](http://logitext.mit.edu/proving/+.28A+.E2.86.92+.28B+.E2.86.92+C.29.29+.E2.86.92+.28.28A+.E2.86.92+B.29+.E2.86.92+.28A+.E2.86.92+C.29.29)
+   1. 1. [`A → B →
+         A`](http://logitext.mit.edu/proving/A+.E2.86.92+B+.E2.86.92+A)
+      2. [`A → B → A ∧
+         B`](http://logitext.mit.edu/proving/A+.2D.3E+B+.2D.3E+A+.2F.5C+B)
+      3. [`A ∧ B →
+         A`](http://logitext.mit.edu/proving/A+.2F.5C+B+.2D.3E+A)
+   2. 1. [`A → (A → B) →
+         B`](http://logitext.mit.edu/proving/A+.2D.3E+.28A+.2D.3E+B.29+.2D.3E+B)
+      2. [`(A → B → C) → (A → B) → A →
+         C`](http://logitext.mit.edu/proving/+.28A+.E2.86.92+B+.E2.86.92+C.29+.E2.86.92+.28A+.E2.86.92+B.29+.E2.86.92+A+.E2.86.92+C)
    3. [`(A → B ∨ C) → (A → B) ∨ (A →
       C)`](http://logitext.mit.edu/proving/.28A+.E2.86.92+B+.5C.2F+C.29+.E2.86.92+.28A+.E2.86.92+B.29+.5C.2F+.28A+.E2.86.92+C.29)
    4. [`¬¬A →
       A`](http://logitext.mit.edu/proving/.7E.28.7EA.29+.E2.86.92+A)
    5. [`(B → A) → ((A → B) → B) →
-      A`](http://logitext.mit.edu/proving/.28B+.E2.86.92+A.29+.E2.86.92+.28.28.28A+.E2.86.92+B.29+.E2.86.92+B.29+.E2.86.92+A.29)
+      A`](http://logitext.mit.edu/proving/.28B+.E2.86.92+A.29+.E2.86.92+.28.28A+.E2.86.92+B.29+.E2.86.92+B.29+.E2.86.92+A)
    6. [`((A → B) → A) →
       A`](http://logitext.mit.edu/proving/.28.28A+.E2.86.92+B.29+.E2.86.92+A.29+.E2.86.92+A)
    7. [`(∀x. A → B(x)) → A →
-      ∀x. B(x)`](http://logitext.mit.edu/proving/.28forall+x.2C+A+.E2.86.92+B.28x.29.29+.E2.86.92+.28A+.E2.86.92+forall+x.2C+B.28x.29.29)
+      ∀x. B(x)`](http://logitext.mit.edu/proving/.28forall+x.2C+A+.E2.86.92+B.28x.29.29+.E2.86.92+A+.E2.86.92+forall+x.2C+B.28x.29)
    8. [`∃x. D(x) →
       ∀y. D(y)`](http://logitext.mit.edu/proving/exists+x.2C+D.28x.29+.E2.86.92+forall+y.2C+D.28y.29)
 
