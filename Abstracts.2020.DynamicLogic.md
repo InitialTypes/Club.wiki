@@ -12,6 +12,11 @@ first-order DL, discuss applications of DL to software verification, and
 visit some special topics, like first-order DL with domain-changing
 actions, and DL over hybrid (discrete/continuous) actions.
 
+## Resources
+
+* [Slides - Dynamic Logic](https://github.com/InitialTypes/Club/blob/master/lectures/dynamic-logic/TypesClubDL.pdf)
+* [Slides - Abstract Object Creation in Dynamic Logic](https://github.com/InitialTypes/Club/blob/master/lectures/dynamic-logic/AbstractObjectCreation.pdf)
+
 ## References
 
 TBD
