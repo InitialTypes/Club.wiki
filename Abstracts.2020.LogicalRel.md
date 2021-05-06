@@ -1,8 +1,20 @@
 # Logical Relations
 
+*by Andreas Abel*
+
 ## Abstract
 
-*TBD*
+We start Model May with a lecture on logical relations. I will present
+logical relations for
+
+- simply-typed combinatory logic (variable-free &lambda;-calculus)
+- simply-typed &lambda;-calculus (STLC)
+
+## Material
+
+- [Skriptum](https://github.com/InitialTypes/Club/blob/master/lectures/logical-relation/lr.md)
+- [Logical relation for combinatory logic](https://github.com/InitialTypes/Club/blob/master/lectures/logical-relation/src/GoedelsT-SKK.agda) in Agda
+- [Logical relation for STLC](https://github.com/InitialTypes/Club/blob/master/lectures/logical-relation/src/CBN-GoedelsT.agda) in Agda
 
 ## Notes
 
@@ -96,10 +108,23 @@ preserves finite products.
 
 ## References
 
-1. J.C. Mitchell and A. Scedrov. [Notes on sconing and relators](https://doi.org/10.1007/3-540-56992-8_21). In _CSL’92_, pages 352–378. Springer Verlag LNCS 702, 1993.
-2. M. Shulman. [Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html). On _The n-Category Café_, 2013.
+1. G.D. Plotkin. [Lambda-definability and logical
+   relations](https://homepages.inf.ed.ac.uk/gdp/publications/logical_relations_1973.pdf). Memorandum,
+   School of Artificial Intelligence, University of Edinburgh, 1973.
+2. G.D. Plotkin. [Lambda-definability in the full type
+   hierarchy](https://homepages.inf.ed.ac.uk/gdp/publications/Lambda_Definability.pdf). In
+   _To H.B. Curry: Essays on Combinatory Logic, Lambda Calculus and
+   Formalism_, pages 363–373. Academic Press, 1980.
+3. H. Friedman. [Equality between
+   Functionals](https://doi.org/10.1007/BFb0064870). In R. Parikh,
+   editor, _Logic Colloquium — Symposium on Logic held at Boston
+   1972–73_, Lecture Notes in Mathematics, volume 453, pages
+   22–37. Berlin, Heidelberg, 1975.
 
 ## Bibliography
+
+1. J.C. Mitchell and A. Scedrov. [Notes on sconing and relators](https://doi.org/10.1007/3-540-56992-8_21). In _CSL’92_, pages 352–378. Springer Verlag LNCS 702, 1993.
+2. M. Shulman. [Scones, Logical Relations, and Parametricity](https://golem.ph.utexas.edu/category/2013/04/scones_logical_relations_and_p.html). On _The n-Category Café_, 2013.
 
 1. R.O. Gandy. [On Axiomatic Systems in Mathematics and Theories in
    Physics](https://doi.org/10.17863/CAM.16125). University of
@@ -130,9 +155,8 @@ preserves finite products.
 
 1. Y. Lafont. _Logiques, Categories & Machines_. Thèse de Doctorat, Université Paris VII, 1988.
 
-1. G.D. Plotkin. Lambda definability in the full type hierarchy. In _To H.B. Curry: Essays on Combinatory Logic, Lambda Calculus and Formalism_, pages 363–373. Academic Press, 1980.
-2. R. Statman. [Logical relations and the typed lambda calculus](https://doi.org/10.1016/S0019-9958(85)80001-2). _Information and Control_, 65:85–97, 1985.
-3. J.C. Mitchell. [Type systems for programming languages](https://doi.org/10.1016/b978-0-444-88074-1.50013-5). In J. van Leeuwen, editor, _Handbook of Theoretical Computer Science_, pages 365–458. North-Holland, 1990.
+1. R. Statman. [Logical relations and the typed lambda calculus](https://doi.org/10.1016/S0019-9958(85)80001-2). _Information and Control_, 65:85–97, 1985.
+2. J.C. Mitchell. [Type systems for programming languages](https://doi.org/10.1016/b978-0-444-88074-1.50013-5). In J. van Leeuwen, editor, _Handbook of Theoretical Computer Science_, pages 365–458. North-Holland, 1990.
 
 ## Related Talks
 
