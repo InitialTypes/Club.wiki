@@ -101,16 +101,28 @@ preserves finite products.
 
 ## Bibliography
 
-1. J.C. Reynolds. Types, Abstraction and Parametric
-   Polymorphism. International Federation for Information Processing
-   Congress 1983, pages 513-523, 1983.
+1. R.O. Gandy. [On Axiomatic Systems in Mathematics and Theories in
+   Physics](https://doi.org/10.17863/CAM.16125). University of
+   Cambridge, UK, 1953.
+2. W.A. Howard. [Hereditarily Majorizable Functionals of Finite
+   Type](https://link.springer.com/content/pdf/bbm%3A978-3-540-37806-8%2F1.pdf). In
+   A.S. Troelstra, editor, _Metamathematical Investigation of
+   Intuitionistic Arithmetic and Analysis_, pages 454–485. Berlin,
+   Heidelberg, 1973.
+3. Robert Milne. [The Formal Semantics of Computer Languages and their
+   Implementations](http://ethos.bl.uk/OrderDetails.do?uin=uk.bl.ethos.465753). University
+   of Cambridge, UK, 1974.
+4. J.C. Reynolds. [Types, Abstraction and Parametric
+   Polymorphism](https://commie.club/papers/reynolds83:parametricity.pdf). International
+   Federation for Information Processing Congress 1983, pages
+   513–523, 1983.
 
 1. C. Hermida, U.S. Reddy, and E.P. Robinson. [Logical Relations and
-   Parametricity - A Reynolds Programme for Category Theory and
+   Parametricity — A Reynolds Programme for Category Theory and
    Programming
    Languages](https://doi.org/10.1016/j.entcs.2014.02.008). Electronic
    Notes in Theoretical Computer Science, Volume 303, pages
-   149-180, 2014.
+   149–180, 2014.
 
 1. P.J. Freyd and A. Scedrov. _Categories, Allegories_. Mathematical Library, North-Holland, 1990.
 2. J. Lambek and P.J. Scott. _Introduction to Higher-Order Categorical Logic_. Cambridge studies in advanced mathematics 7, Cambridge University Press, 1986.
