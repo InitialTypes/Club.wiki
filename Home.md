@@ -57,10 +57,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date            | Leader         | Topic                            | Remark                      |
 | ---             | ---            | ---                              | ---                         |
-| Fibred Feb      | Carlos         | (Graded) modal and linear types  |                             |
-| Modal March     | Carlos, Sandro | Modalities                       | SP4 starts on 22 Mar        |
-| Axiomatic April | Nachi          | Proof theory                     |                             |
-| Model May       | Andreas        | Logical relations, parametricity |                             |
 | Joyous June     | _              | BBQ, pub evening                 | Academic year ends on 6 Jun |
 
 ## Topics and suggestions
