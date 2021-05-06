@@ -19,7 +19,15 @@ actions, and DL over hybrid (discrete/continuous) actions.
 
 ## References
 
-TBD
+1. David Harel. 1984. [Dynamic
+   logic](https://doi.org/10.1007/978-94-009-6259-0_10) in _Handbook
+   of Philosophical Logic — Volume II: Extensions of Classical Logic_,
+   Dov M. Gabbay and Franz Guenthner (editors), Springer, Dordrecht,
+   pages 497–604.
+2. David Harel. 1979. [First-Order Dynamic
+   Logic](https://doi.org/10.1007/3-540-09237-4) in _Lecture Notes in
+   Computer Science Book Series_, Springer, Berlin, Heidelberg,
+   volume 68.
 
 ## Bibliography
 
