@@ -101,6 +101,17 @@ preserves finite products.
 
 ## Bibliography
 
+1. J.C. Reynolds. Types, Abstraction and Parametric
+   Polymorphism. International Federation for Information Processing
+   Congress 1983, pages 513-523, 1983.
+
+1. C. Hermida, U.S. Reddy, and E.P. Robinson. [Logical Relations and
+   Parametricity - A Reynolds Programme for Category Theory and
+   Programming
+   Languages](https://doi.org/10.1016/j.entcs.2014.02.008). Electronic
+   Notes in Theoretical Computer Science, Volume 303, pages
+   149-180, 2014.
+
 1. P.J. Freyd and A. Scedrov. _Categories, Allegories_. Mathematical Library, North-Holland, 1990.
 2. J. Lambek and P.J. Scott. _Introduction to Higher-Order Categorical Logic_. Cambridge studies in advanced mathematics 7, Cambridge University Press, 1986.
 3. A. Scedrov and P.J. Scott. A note on the Friedman slash and Freyd covers. In A.S. Troelstra and D. van Dalen, editors, _The L. E. J. Brouwer Symposium_, pages 443–452. North-Holland, 1982.
