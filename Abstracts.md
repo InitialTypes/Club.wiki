@@ -65,4 +65,5 @@
 * Jean-Philippe Bernardy, [A Unified View of Modalities in Type Systems](Abstracts.2020.ModTySys)
 * Tjeerd Fokkens, [Dag Prawitz's proof of Takeuti's conjecture](Abstracts.2020.Hauptsatz)
 * Wolfgang Ahrendt, [Dynamic Logic: Principles and Applications](Abstracts.2020.DynamicLogic)
+* Andreas Abel, [Logical Relations](Abstracts.2020.LogicalRel)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2020.Proof) -->
