@@ -66,6 +66,7 @@
 * Tjeerd Fokkens, [Dag Prawitz's proof of Takeuti's conjecture](Abstracts.2020.Hauptsatz)
 * Wolfgang Ahrendt, [Dynamic Logic: Principles and Applications](Abstracts.2020.DynamicLogic)
 * Andreas Abel, [Logical Relations](Abstracts.2020.LogicalRel)
+* Andreas Abel, [Parametricity](Abstracts.2020.Parametricity)
 
 ## Academic year 2021/22
 
