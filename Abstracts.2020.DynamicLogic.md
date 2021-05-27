@@ -4,7 +4,7 @@
 
 ## Abstract
 
-Dynamic logic (DL) is a mutli-modal logic, where modalities are
+Dynamic logic (DL) is a multi-modal logic, where modalities are
 parameterised over actions from some action language. For instance, the
 action language could be an (abstract or concrete) stateful programming
 language. In this talk, I will introduce principles of propositional and
