@@ -48,7 +48,7 @@
 * Frederik Hanghøj Iversen, [Univalent Categories — A formalization of category theory in Cubical Agda](Abstracts.2019.Cat.Cubical)
 * Alexander Fuhs, [Verified Compilation to Intrinsically Typed Control-Flow Graphs in Agda](Abstracts.2019.VerifiedCompilation)
 
-## [Academic year 2020/21](Home#academic-year-202021-obs-subject-to-change)
+## [Academic year 2020/21](Schedule.2020)
 
 * Andreas Abel and Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2020.STLCCC)
 * David Sands, [Improvement Theory](Abstracts.2020.Improvement.Theory)
