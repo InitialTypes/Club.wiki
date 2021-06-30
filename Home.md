@@ -16,7 +16,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 | ---                 | ---    | ---   | ---                                                                                                                      |
 | 7 Jun–12 Jun        | _      | _     | [AIM](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIV)                                                                |
 | 14 Jun–24,25,26 Jun | _      | _     | [OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer21/), [TOPOSES](https://aroundtoposes.com/toposesonline/) |
-| 26 Jul–13 Aug       | _      | _     | [ESSLLI](https://www.esslli.eu/)                                                                                         |
+| 26 Jul–13 Aug       | _      | _     | [ESSLLI](https://esslli2021.unibz.it/)                                                                                   |
 
 ## Topics and suggestions
 
