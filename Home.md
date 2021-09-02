@@ -10,6 +10,41 @@ About ITC: https://initialtypes.github.io/Club/
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types), [archive](https://lists.chalmers.se/mailman/private/initial-types/))
 
+##
+# Schedule of the academic year 2020/21
+
+## LP1/2 (Sep&ndash;Dec 2021):
+
+- We (usually) met on Thursdays between 16:00 and 17:30 on either
+  [Zoom](https://chalmers.zoom.us/j/67445084773) or
+  [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC).
+
+| Date          | Leader         | Topic                                | Remark       |
+| ---           | ---            | ---                                  | ---          |
+| 9 Sep         | Warrick        | On the Grammar of Proof (MSc thesis) |              |                                                                                                                                                               | 16 Sep        | Sandro         | STLC-CCC (Part I)                    |              |                                                                                                                                                               | 23 Sep        | Andreas        | STLC-CCC (Part II)                   | TBC (Nachi)  |                                                                                                                                                                                                                                                                                                     
+| 30 Sep        | Carlos & co.   | STLC-CCC (Part III)                  |              |                                                                                                                                                                                                                                                                                                     
+| 7 Oct         | Thierry        | Some Remarks about Impredicativity   | TBC (Fabian) |                                                                                                                                                                                                                                                                                                     
+
+<!--
+  Proposed talks/speakers:
+   - Nachi: Modal TYPES and or Haskell Symp. talk
+   - Carlos: Modalities cohesion and information flow (also invite Kavvos)
+   - Sandro: Subtyping and bidirectional type checking
+   - Andreas: something related to NbE or CBPV
+  Wish list:
+   - Wouter Swierstra: ?? (Carlos)
+   - Dominic Orchard: Granule / Graded Modal Types ?
+ -->
+
+### Planning
+
+| Month         | Leader         | Topic                   | Remark |
+| ---           | ---            | ---                     | ---    |
+| Oct           | Carlos         | Operational October     |        |
+| Nov           | Nachi          | Noninterferent November |        |
+| Dec           | Sandro         | Dependent December      |        |
+| Jan           | Sandro (?)     | Judgemental January     |        |
+
 ## Summer break (Jun&ndash;Aug 2021):
 
 | Date                        | Leader | Topic | Remark                                                                                                                   |
