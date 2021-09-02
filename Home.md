@@ -11,7 +11,7 @@ About ITC: https://initialtypes.github.io/Club/
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types), [archive](https://lists.chalmers.se/mailman/private/initial-types/))
 
 ##
-# Schedule of the academic year 2020/21
+# Schedule of the academic year 2021/22
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
@@ -21,9 +21,11 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
 
 | Date          | Leader         | Topic                                | Remark       |
 | ---           | ---            | ---                                  | ---          |
-| 9 Sep         | Warrick        | On the Grammar of Proof (MSc thesis) |              |                                                                                                                                                               | 16 Sep        | Sandro         | STLC-CCC (Part I)                    |              |                                                                                                                                                               | 23 Sep        | Andreas        | STLC-CCC (Part II)                   | TBC (Nachi)  |                                                                                                                                                                                                                                                                                                     
-| 30 Sep        | Carlos & co.   | STLC-CCC (Part III)                  |              |                                                                                                                                                                                                                                                                                                     
-| 7 Oct         | Thierry        | Some Remarks about Impredicativity   | TBC (Fabian) |                                                                                                                                                                                                                                                                                                     
+| 9 Sep         | Warrick        | On the Grammar of Proof (MSc thesis) |              |
+| 16 Sep        | Sandro         | STLC-CCC (Part I)                    |              |
+| 23 Sep        | Andreas        | STLC-CCC (Part II)                   | TBC (Nachi)  |
+| 30 Sep        | Carlos & co.   | STLC-CCC (Part III)                  |              |
+| 7 Oct         | Thierry        | Some Remarks about Impredicativity   | TBC (Fabian) |
 
 <!--
   Proposed talks/speakers:
