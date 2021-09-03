@@ -140,7 +140,7 @@ New topics on 16/01/2020:
   - homotopy type theory and "elementary (∞,1)-toposes"
 * Canonicity, normalization, parametricity, decidability of conversion _via_ sconing/Artin glueing/Freyd covers (logical relations)
 
-## Previous schedules
+# Previous schedules
 
 - [[Academic year 2017/18|Schedule.2017]]
 - [[Academic year 2018/19|Schedule.2018]]
