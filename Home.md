@@ -1,8 +1,8 @@
 # Initial Types Club
 
-The [previous academic year](Schedule.2020) ended on Sunday, June 6th &mdash; see you again in the autumn!
+The [previous academic year](Schedule.2020) ended on Sunday, June 6th &mdash; *v&auml;lkommen tillabaka*!
 
-<!-- We (usually) meet on Thursdays between 16:00 and 17:30 on [Zoom](https://chalmers.zoom.us/j/67445084773), or [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC). -->
+We (usually) meet on Thursdays between 16:00 and 17:30 on [Zoom](https://chalmers.zoom.us/j/67445084773), or [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC).
 
 <!-- We (usually) meet on Thursdays between 16:00 and 17:30 in [Analysen](http://maps.chalmers.se/#c84de3d1-c331-4415-b5f9-54bce623de70) on the third floor of the EDIT building. -->
 
@@ -10,22 +10,19 @@ About ITC: https://initialtypes.github.io/Club/
 
 Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types), [archive](https://lists.chalmers.se/mailman/private/initial-types/))
 
-##
 # Schedule of the academic year 2021/22
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-- We (usually) met on Thursdays between 16:00 and 17:30 on either
-  [Zoom](https://chalmers.zoom.us/j/67445084773) or
-  [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC).
+| Date   | Leader       | Topic                                | Remark       |
+| ---    | ---          | ---                                  | ---          |
+| 9 Sep  | Warrick      | On the Grammar of Proof (MSc thesis) |              |
+| 16 Sep | Sandro       | STLC-CCC (Part I)                    |              |
+| 23 Sep | Andreas      | STLC-CCC (Part II)                   | TBC (Nachi)  |
+| 30 Sep | Carlos & co. | STLC-CCC (Part III)                  |              |
+| 7 Oct  | Thierry      | Some Remarks about Impredicativity   | TBC (Fabian) |
 
-| Date          | Leader         | Topic                                | Remark       |
-| ---           | ---            | ---                                  | ---          |
-| 9 Sep         | Warrick        | On the Grammar of Proof (MSc thesis) |              |
-| 16 Sep        | Sandro         | STLC-CCC (Part I)                    |              |
-| 23 Sep        | Andreas        | STLC-CCC (Part II)                   | TBC (Nachi)  |
-| 30 Sep        | Carlos & co.   | STLC-CCC (Part III)                  |              |
-| 7 Oct         | Thierry        | Some Remarks about Impredicativity   | TBC (Fabian) |
+### Planning
 
 <!--
   Proposed talks/speakers:
@@ -38,22 +35,12 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.
    - Dominic Orchard: Granule / Graded Modal Types ?
  -->
 
-### Planning
-
-| Month         | Leader         | Topic                   | Remark |
-| ---           | ---            | ---                     | ---    |
-| Oct           | Carlos         | Operational October     |        |
-| Nov           | Nachi          | Noninterferent November |        |
-| Dec           | Sandro         | Dependent December      |        |
-| Jan           | Sandro (?)     | Judgemental January     |        |
-
-## Summer break (Jun&ndash;Aug 2021):
-
-| Date                        | Leader | Topic | Remark                                                                                                                   |
-| ---                         | ---    | ---   | ---                                                                                                                      |
-| 7 Jun–12 Jun                | _      | _     | [AIM](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIV)                                                                |
-| 14 Jun–24,25,26 Jun         | _      | _     | [OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer21/), [TOPOSES](https://aroundtoposes.com/toposesonline/) |
-| 26 Jul–9,10–13,16,17,18 Aug | _      | _     | [ESSLLI](https://esslli2021.unibz.it/), [SPLV](https://www.macs.hw.ac.uk/splv/splv-2021/)                                |
+| Month | Leader     | Topic                   | Remark |
+| ---   | ---        | ---                     | ---    |
+| Oct   | Carlos     | Operational October     |        |
+| Nov   | Nachi      | Noninterferent November |        |
+| Dec   | Sandro     | Dependent December      |        |
+| Jan   | Sandro (?) | Judgemental January     |        |
 
 ## Topics and suggestions
 

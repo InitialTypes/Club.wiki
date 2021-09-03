@@ -53,3 +53,11 @@
 | 13 May        | _              | _                                                                                                                                                               | Ascension Day                                                                                                                         |
 | 20 May        | Andreas        | [Parametricity](Abstracts.2020.Parametricity)                                                                                                                   | Model May                                                                                                                             |
 | 27 May        | Warrick        | [Modeling programming lang. in GF](Abstracts.2020.PLGrammars)                                                                                                   | Model May                                                                                                                             |
+
+## Summer break (Jun&ndash;Aug 2021):
+
+| Date                        | Leader | Topic | Remark                                                                                                                   |
+| ---                         | ---    | ---   | ---                                                                                                                      |
+| 7 Jun–12 Jun                | _      | _     | [AIM](https://wiki.portal.chalmers.se/agda/Main/AIMXXXIV)                                                                |
+| 14 Jun–24,25,26 Jun         | _      | _     | [OPLSS](https://www.cs.uoregon.edu/research/summerschool/summer21/), [TOPOSES](https://aroundtoposes.com/toposesonline/) |
+| 26 Jul–9,10–13,16,17,18 Aug | _      | _     | [ESSLLI](https://esslli2021.unibz.it/), [SPLV](https://www.macs.hw.ac.uk/splv/splv-2021/)                                |

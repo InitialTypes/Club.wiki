@@ -69,6 +69,6 @@
 * Andreas Abel, [Parametricity](Abstracts.2020.Parametricity)
 * Warrick Macmillan, [Modeling Programming Languages in Grammatical Framework](Abstracts.2020.PLGrammars)
 
-## Academic year 2021/22
+## [Academic year 2021/22](Home#schedule-of-the-academic-year-202122)
 
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
