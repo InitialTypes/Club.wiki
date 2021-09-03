@@ -8,7 +8,7 @@ We (usually) meet on Thursdays between 16:00 and 17:30 on [Zoom](https://chalmer
 
 About ITC: https://initialtypes.github.io/Club/
 
-Mailing list: <initial-types@lists.chalmers.se> ([subscribe here](https://lists.chalmers.se/mailman/listinfo/initial-types), [archive](https://lists.chalmers.se/mailman/private/initial-types/))
+Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalmers.se/mailman/listinfo/initial-types) to receive announcements, [archive](https://lists.chalmers.se/mailman/private/initial-types/))
 
 # Schedule of the academic year 2021/22
 
