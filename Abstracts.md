@@ -71,4 +71,5 @@
 
 ## [Academic year 2021/22](Home#schedule-of-the-academic-year-202122)
 
+* Warrick Macmillan, [On the Grammar of Proof](Abstracts.2021.ProofGrammar)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->

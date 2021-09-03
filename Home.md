@@ -14,13 +14,13 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-| Date   | Leader       | Topic                                | Remark       |
-| ---    | ---          | ---                                  | ---          |
-| 9 Sep  | Warrick      | On the Grammar of Proof (MSc thesis) |              |
-| 16 Sep | Sandro       | STLC-CCC (Part I)                    |              |
-| 23 Sep | Andreas      | STLC-CCC (Part II)                   | TBC (Nachi)  |
-| 30 Sep | Carlos & co. | STLC-CCC (Part III)                  |              |
-| 7 Oct  | Thierry      | Some Remarks about Impredicativity   | TBC (Fabian) |
+| Date   | Leader       | Topic                                                  | Remark       |
+| ---    | ---          | ---                                                    | ---          |
+| 9 Sep  | Warrick      | [On the Grammar of Proof](Abstracts.2021.ProofGrammar) | MSc thesis   |
+| 16 Sep | Sandro       | STLC-CCC (Part I)                                      |              |
+| 23 Sep | Andreas      | STLC-CCC (Part II)                                     | TBC (Nachi)  |
+| 30 Sep | Carlos & co. | STLC-CCC (Part III)                                    |              |
+| 7 Oct  | Thierry      | Some Remarks about Impredicativity                     | TBC (Fabian) |
 
 ### Planning
 
