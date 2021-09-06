@@ -14,34 +14,45 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-| Date   | Leader       | Topic                                                  | Remark       |
-| ---    | ---          | ---                                                    | ---          |
-| 9 Sep  | Warrick      | [On the Grammar of Proof](Abstracts.2021.ProofGrammar) | MSc thesis   |
-| 16 Sep | Sandro       | STLC-CCC (Part I)                                      |              |
-| 23 Sep | Andreas      | STLC-CCC (Part II)                                     | TBC (Nachi)  |
-| 30 Sep | Carlos & co. | STLC-CCC (Part III)                                    |              |
-| 7 Oct  | Thierry      | Some Remarks about Impredicativity                     | TBC (Fabian) |
+| Date   | Leader  | Topic                                                                 | Remark      |
+| ---    | ---     | ---                                                                   | ---         |
+| 9 Sep  | Warrick | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                | MSc thesis  |
+| 16 Sep | Sandro  | STLC-CCC (Part I)                                                     |             |
+| 23 Sep | Andreas | STLC-CCC (Part II)                                                    | TBC (Nachi) |
+| 30 Sep | Carlos  | STLC-CCC (Part III)                                                   |             |
+|        |         | <!-- above: upcoming (earliest first), below: past (latest first) --> |             |
 
 ### Planning
 
-<!--
-  Proposed talks/speakers:
-   - Nachi: Modal TYPES and or Haskell Symp. talk
-   - Carlos: Modalities cohesion and information flow (also invite Kavvos)
-   - Sandro: Subtyping and bidirectional type checking
-   - Andreas: something related to NbE or CBPV
-  Wish list:
-   - Wouter Swierstra: ?? (Carlos)
-   - Dominic Orchard: Granule / Graded Modal Types ?
- -->
+| Month | Organizer | Topic                   | Remark       |
+| ---   | ---       | ---                     | ---          |
+| Sep   | Nachi     | Simply-typed September  |              |
+| Oct   | Carlos    | Operational October     |              |
+| Nov   | Nachi     | Noninterferent November |              |
+| Dec   | Sandro    | Dependent December      |              |
+| Jan   | Sandro    | Judgemental January     | TBC (Sandro) |
 
-| Month | Organizer  | Topic                   | Remark |
-| ---   | ---        | ---                     | ---    |
-| Sep   | Nachi      | Simply-typed September  |        |
-| Oct   | Carlos     | Operational October     |        |
-| Nov   | Nachi      | Noninterferent November |        |
-| Dec   | Sandro     | Dependent December      |        |
-| Jan   | Sandro (?) | Judgemental January     |        |
+<!--
+
+#### To be confirmed
+
+| Date  | Leader  | Topic                              | Remark       |
+| ---   | ---     | ---                                | ---          |
+| 7 Oct | Thierry | Some Remarks about Impredicativity | TBC (Fabian) |
+
+#### Proposed talks
+
+- Nachi: Modal TYPES; Haskell Symposium talk
+- Carlos: Modalities, cohesion, and information flow (invite Alex Kavvos?)
+- Sandro: Subtyping and bidirectional typechecking
+
+#### Wishlist
+
+- Andreas: NbE; CBPV?
+- Wouter Swierstra (Carlos)
+- Dominic Orchard: Granule (graded modal types)?
+
+-->
 
 ## Topics and suggestions
 
