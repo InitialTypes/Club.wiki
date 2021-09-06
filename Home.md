@@ -35,8 +35,9 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
    - Dominic Orchard: Granule / Graded Modal Types ?
  -->
 
-| Month | Leader     | Topic                   | Remark |
+| Month | Organizer  | Topic                   | Remark |
 | ---   | ---        | ---                     | ---    |
+| Sep   | Nachi      | Simply-typed September  |        |
 | Oct   | Carlos     | Operational October     |        |
 | Nov   | Nachi      | Noninterferent November |        |
 | Dec   | Sandro     | Dependent December      |        |
