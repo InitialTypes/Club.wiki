@@ -1,7 +1,7 @@
 
 ## Schedule 2017 / 2018
 
-### LP 2 (Nov - Dec 2018)
+### LP 2 (Nov - Dec 2017)
 
 | Date | Leader | Topic |
 |---|---|---|
