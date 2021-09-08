@@ -19,7 +19,7 @@ intractable problems at scale.
 
 ## Resources
 
-*TBD*
+[Warrick's thesis](https://github.com/InitialTypes/Club/blob/master/lectures/grammar-proof/GrammarOfProof.pdf)
 
 ## Bibliography
 
