@@ -14,16 +14,17 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-| Date           | Leader  | Topic                                                                 | Remark      |
-| ---            | ---     | ---                                                                   | ---         |
-| 16 Sep         | Sandro  | STLC-CCC (Part I)                                                     |             |
-| 23 Sep         | Andreas | STLC-CCC (Part II)                                                    | TBC (Nachi) |
-| 30 Sep         | Carlos  | STLC-CCC (Part III)                                                   |             |
-| 7&ndash;28 Okt |         |                                                                       |             |
-| 4 Nov          |         |                                                                       | Läsperiod 2 |
-|                |         | <!-- above: upcoming (earliest first), below: past (latest first) --> |             |
-| 9 Sep          | Warrick | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                | MSc thesis  |
-| 2 Sep          |         |                                                                       | Läsperiod 1 |
+| Date            | Leader  | Topic                                                                 | Remark                                                                              |
+| ---             | ---     | ---                                                                   | ---                                                                                 |
+| 13&ndash;14 Sep |         |                                                                       | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
+| 16 Sep          | Sandro  | STLC-CCC (Part I)                                                     |                                                                                     |
+| 23 Sep          | Andreas | STLC-CCC (Part II)                                                    | TBC (Nachi)                                                                         |
+| 30 Sep          | Carlos  | STLC-CCC (Part III)                                                   |                                                                                     |
+| 7&ndash;28 Okt  |         |                                                                       |                                                                                     |
+| 4 Nov           |         |                                                                       | Läsperiod 2                                                                         |
+|                 |         | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
+| 9 Sep           | Warrick | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                | MSc thesis                                                                          |
+| 2 Sep           |         |                                                                       | Läsperiod 1                                                                         |
 
 ### Planning
 
