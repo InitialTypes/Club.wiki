@@ -73,3 +73,12 @@
 
 * Warrick Macmillan, [On the Grammar of Proof](Abstracts.2021.ProofGrammar)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
+
+<!--
+## Academic year 202X/2(X+1)
+
+* [Adjoint Logic](Abstracts.202X.ADJ)
+* [Completeness for Modal and Intuitionistic Propositional Logic](Abstracts.202X.Logic.Kripke)
+* [Linear Logic](Abstracts.202X.LinLog)
+* [Team semantics for dependence logic](Abstracts.202X.TS)
+-->
