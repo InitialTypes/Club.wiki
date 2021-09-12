@@ -20,8 +20,8 @@ References to Moggi's papers:
 
   - 1991: [Notions of Computation and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/ic91.pdf) (main reference)
   - 1989: [Computational Lambda-Calculus and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/lics89.pdf) (paper, does not include the sections 2.2 Embedding of a computational model in a topos, 5 Untyped &lambda;<sub>c</sub>-models, and 6 Reduction)
-- 1988: [Computational Lambda-Calculus and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/lc88.pdf) (technical report)
-  
+  - 1988: [Computational Lambda-Calculus and Monads](https://person.dibris.unige.it/moggi-eugenio/ftp/lc88.pdf) (technical report)
+
 References to work by others:
 
   - 1994: [Representing Monads](https://dl.acm.org/citation.cfm?id=178047) Andrzej Filinski
@@ -39,6 +39,15 @@ Monads and Kleisli triples:
 Related talks:
 
   - 2019: [Moggi's Computational Lambda-Calculus and Monads](Abstracts.2019.Monads) Sandro Stucki
+
+## Examples
+
+- the Kleisli category of the maybe monad
+  <math><mrow><mi>X</mi><mo>&mapsto;</mo><mrow><mi>X</mi><mo>+</mo><mn>1</mn></mrow></mrow></math>
+  is (isomorphic to) the category of sets and partial functions
+- the Kleisli category of the powerset monad
+  <math><mrow><mi>X</mi><mo>&mapsto;</mo><mrow><mi>&weierp;</mi><mrow><mo>(</mo><mi>X</mi><mo>)</mo></mrow></mrow></mrow></math>
+  is (isomorphic to) the category of sets and relations
 
 <!--
 
