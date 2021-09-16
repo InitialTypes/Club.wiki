@@ -130,7 +130,7 @@ New topics on 26/09/2019:
 New topics on 16/01/2020:
 * ~~Partiality and general recursion in type theory~~ (Ana's [abstract](Abstracts.2019.Partiality))
 * ~~Abstract interpretation~~ (Matthías' [abstract](Abstracts.2019.AI))
-* ~~Semantic completeness for modal and intuitionistic logic~~ (Carlos' [abstract](Abstracts.2019.Logic.Kripke))
+* Semantic completeness for modal and intuitionistic logic
 * Team semantics for dependence logic (invite Irene)
 * Fixpoints of functors, *F*-algebras/algebras for endofunctors, inductive types and folds (invite Patrik)
 * Linear types (invite Jean-Philippe)
