@@ -4,7 +4,7 @@
 
 Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
 
-## Part I: Simply-Typed λ-Calculus
+## <a name="part-i">Part I: Simply-Typed λ-Calculus</a>
 
 - Recapitulation of simply-typed λ-calculus (STLC) with named bound
   variables, judgements `Γ ⊢`, `⊢ A`, `Γ ⊢ t : A`, `Γ ⊢ t = u : A`,
@@ -18,7 +18,7 @@ Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
 - Internalization of contexts as types by adding unit and product
   types `1` and `A × B`
 
-## Part II: Cartesian Closed Categories <strong>(TBA)</strong>
+## <a name="part-ii">Part II: Cartesian Closed Categories</a> <strong>(TBA)</strong>
 
 <!--
 - Categories: Basic definition and structures of the algebra of
@@ -34,7 +34,7 @@ Note that each of these three categorical structures can be defined as
 a universal property but also purely equationally.
 -->
 
-## Part III: Formalization of the two theories and the statement of their correspondence <strong>(TBA)</strong>
+## <a name="part-iii">Part III: Formalization of the two theories and the statement of their correspondence</a> <strong>(TBA)</strong>
 
 <!--
 In this part we plan to work out (some) of the following topics:
