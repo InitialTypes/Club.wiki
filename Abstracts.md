@@ -72,6 +72,7 @@
 ## [Academic year 2021/22](Home#schedule-of-the-academic-year-202122)
 
 * Warrick Macmillan, [On the Grammar of Proof](Abstracts.2021.ProofGrammar)
+* Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2021.STLCCC)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
 
 <!--
