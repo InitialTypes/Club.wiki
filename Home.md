@@ -16,7 +16,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader  | Topic                                                                 | Remark                                                                              |
 | ---             | ---     | ---                                                                   | ---                                                                                 |
-| 23 Sep          | Andreas | [STLC-CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   | TBC (Nachi)                                                                         |
+| 23 Sep          | Andreas | [STLC-CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   |                                                                                     |
 | 30 Sep          | Carlos  | [STLC-CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                 |                                                                                     |
 | 7&ndash;28 Okt  |         |                                                                       |                                                                                     |
 | 4 Nov           |         |                                                                       | Läsperiod 2                                                                         |
