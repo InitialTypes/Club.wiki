@@ -1,10 +1,13 @@
 # Simply-Typed λ-Calculus and Cartesian Closed Categories
 
-*by Sandro Stucki*
+*by Sandro Stucki and Andreas Abel*
 
 Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
 
 ## <a name="part-i">Part I: Simply-Typed λ-Calculus</a>
+
+[Lecture](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
+given by Sandro Stucki.
 
 - Recapitulation of simply-typed λ-calculus (STLC) with named bound
   variables, judgements `Γ ⊢`, `⊢ A`, `Γ ⊢ t : A`, `Γ ⊢ t = u : A`,
@@ -18,10 +21,10 @@ Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
 - Internalization of contexts as types by adding unit and product
   types `1` and `A × B`
 
-## <a name="part-ii">Part II: Cartesian Closed Categories</a> 
+## <a name="part-ii">Part II: Cartesian Closed Categories</a>
 
-[Lecture](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf) 
-given by _Andreas Abel_.
+[Lecture](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
+given by Andreas Abel.
 
 - Categories: Basic definition and structures of the algebra of
   functions
@@ -74,14 +77,18 @@ In this part we plan to work out (some) of the following topics:
 
 ## Slides, Notes, Exercises and Code
 
-- [Slides](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
+- Slides:
+  - [Part
+    I](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/slides/lecture1/slides.pdf)
 
-<!--
 - Lecture notes and exercises:
+  <!--
   - [Part
     I](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/stlccc.pdf)
+  -->
   - [Part
     II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
+<!--
 - [Agda
   code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 -->
