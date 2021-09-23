@@ -76,7 +76,7 @@ In this part we plan to work out (some) of the following topics:
 - [Slides](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/slides/lecture1/slides.pdf) ([2020 edition](https://raw.githubusercontent.com/InitialTypes/Club/d0c428b512bd18ffa05e0e2cfe481b88ba45a6fd/lectures/stlc-ccc/slides/lecture1/slides.pdf))
 - Lecture notes and exercises:
   - [Part I](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/stlccc.pdf)
-  - [Part II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
+  - [Part II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) ([2020 edition](https://raw.githubusercontent.com/InitialTypes/Club/50b23c46be5bb50bda2f06b38dee20d89b8c3885/lectures/stlc-ccc/notes/ccc.pdf))
 - [Agda code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
 
 ## Literature
