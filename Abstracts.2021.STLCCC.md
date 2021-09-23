@@ -18,9 +18,11 @@ Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
 - Internalization of contexts as types by adding unit and product
   types `1` and `A × B`
 
-## <a name="part-ii">Part II: Cartesian Closed Categories</a> <strong>(TBA)</strong>
+## <a name="part-ii">Part II: Cartesian Closed Categories</a> 
 
-<!--
+[Lecture](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/notes/ccc.pdf) 
+given by _Andreas Abel_.
+
 - Categories: Basic definition and structures of the algebra of
   functions
 - Cartesian closed categories (CCCs) `𝒞` with a choice of
@@ -29,6 +31,7 @@ Three-part lecture series scheduled for Sep 16 and 23 and 30, 2021.
   * Exponential/internal hom objects <code>-<sup>A</sup> : 𝒞 →
     𝒞</code> for each `A : 𝒞`
 
+<!--
 Note that each of these three categorical structures can be defined as
 "the" right adjoint to a previously defined functor, and thus both by
 a universal property but also purely equationally.
