@@ -88,10 +88,11 @@ In this part we plan to work out (some) of the following topics:
   -->
   - [Part
     II](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf)
-<!--
-- [Agda
-  code](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src)
--->
+
+- Code:
+  - An [Agda mechanization](https://github.com/InitialTypes/Club/tree/master/lectures/stlc-ccc/src) of the lectures.
+  - The [agda-category library](https://github.com/agda/agda-categories) contains Agda versions of most of the definitions, examples and exercises covered in lecture II.
+
 
 ## Literature
 
