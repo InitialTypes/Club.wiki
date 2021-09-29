@@ -40,10 +40,9 @@ Note that each of these three categorical structures can be defined as
 a universal property but also purely equationally.
 -->
 
-## <a name="part-iii">Part III: Formalization of the two theories and the statement of their correspondence</a> <strong>(TBA)</strong>
+## <a name="part-iii">Part III: Exercises about the correspondence</a>
 
-<!--
-In this part we plan to work out (some) of the following topics:
+In this part we plan to work out in groups (some) of the following topics:
 
 - Prove the equivalence of the two definitions of Cartesian Closed
   Categories,
@@ -73,7 +72,6 @@ In this part we plan to work out (some) of the following topics:
   14](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=28)
   (set-theoretic models of the theory of a reflexive domain) (with pen
   on paper)
--->
 
 ## Slides, Notes, Exercises and Code
 
