@@ -67,7 +67,7 @@ In this part we plan to work out (some) of the following topics:
 
 - Prove that the collection of substitutions for any name-free substitution calculus (with or without explicit weakening) form a category, this category has finite products, and this category is equivalent to the category of types if the calculus has finite products (in Agda)
 
-- Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) (with pen on paper)
+- Do exercises from Andreas' [ccc.pdf](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/stlc-ccc/notes/ccc.pdf) ([2020 edition](https://raw.githubusercontent.com/InitialTypes/Club/50b23c46be5bb50bda2f06b38dee20d89b8c3885/lectures/stlc-ccc/notes/ccc.pdf)) (with pen on paper)
 
 - Read [section 6.6](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=18) in Awodey's book (see literature below) and do [exercise 14](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=28) (set-theoretic models of the theory of a reflexive domain) (with pen on paper)
 
