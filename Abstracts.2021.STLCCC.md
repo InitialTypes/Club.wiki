@@ -71,7 +71,8 @@ In this part we plan to work out in groups (some) of the following topics:
   in Awodey's book (see literature below) and do [exercise
   14](https://www.andrew.cmu.edu/course/80-413-713/notes/chap06.pdf#page=28)
   (set-theoretic models of the theory of a reflexive domain) (with pen
-  on paper)
+  on paper or [in
+  Agda](https://github.com/InitialTypes/Club/blob/master/lectures/stlc-ccc/src/Exercises/Awodey/Chap06/Ex14.agda)).
 
 ## Slides, Notes, Exercises and Code
 
