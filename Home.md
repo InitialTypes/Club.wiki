@@ -19,9 +19,9 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 7&ndash;28 Okt  |         |                                                                       |                                                                                     |
 | 4 Nov           |         |                                                                       | Läsperiod 2                                                                         |
 |                 |         | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
-| 30 Sep          | Carlos  | [STLC-CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                 |                                                                                     |
-| 23 Sep          | Andreas | [STLC-CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   |                                                                                     |
-| 16 Sep          | Sandro  | [STLC-CCC (Part I)](Abstracts.2021.STLCCC#part-i)                     |                                                                                     |
+| 30 Sep          | Carlos  | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                 |                                                                                     |
+| 23 Sep          | Andreas | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   |                                                                                     |
+| 16 Sep          | Sandro  | [STLC–CCC (Part I)](Abstracts.2021.STLCCC#part-i)                     |                                                                                     |
 | 13&ndash;14 Sep |         |                                                                       | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
 | 9 Sep           | Warrick | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                | MSc thesis                                                                          |
 | 2 Sep           |         |                                                                       | Läsperiod 1                                                                         |
