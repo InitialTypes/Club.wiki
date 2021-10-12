@@ -12,7 +12,7 @@ I will try to present the calculus that I designed in 1984–85, inspired by the
 - [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/some-remarks-about-impredicativity.pdf)
 
 ## Bibliography
-
+0. Thierry Coquand: [Some remarks on dependent type theory](https://www.cse.chalmers.se/~coquand/v1.pdf)
 1. Wikipedia: [Frege's Begriffsschrift](https://en.wikipedia.org/wiki/Begriffsschrift)
 2. Steven Fortune, Daniel Leivant, Michael O'Donnell: [The Expressiveness of Simple and Second-Order Type Structures](https://doi.org/10.1145/322358.322370) (1983)
 3. N.G. de Bruijn: [AUTOMATH, A Language for Mathematics](https://www.win.tue.nl/automath/archive/pdf/aut030.pdf) (1973)
