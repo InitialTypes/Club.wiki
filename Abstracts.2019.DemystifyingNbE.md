@@ -12,7 +12,7 @@ All the ideas in this talk are based on the paper "Intuitionistic model construc
 
 ## Code and Exercises
 
-* [Code from the talk (with exercises)](https://github.com/InitialTypes/Club/blob/master/lectures/demystifying-nbe.agda)
+* [Code from the talk (with exercises)](https://github.com/InitialTypes/Club/blob/master/lectures/demystifying-nbe/combinatory-system-t.agda)
 * [Full implementation of the paper and more](https://github.com/nachivpn/gluetn)
 * [Normalization using initial algebra semantics (by Fabien and Carlos)](https://github.com/nachivpn/nbe-course/blob/cl/src/CL.agda)
 
