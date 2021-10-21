@@ -16,7 +16,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader           | Topic                                                                 | Remark                                                                              |
 | ---             | ---              | ---                                                                   | ---                                                                                 |
-| 21 Okt          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)          |                                                                                     |
+| 21 Okt          | <s>Carlos</s>    | <s>[Normalization-by-Evaluation by Example](Abstracts.2021.NbE)</s>   | Uppskjuten                                                                          |
 | 28 Okt          |                  |                                                                       |                                                                                     |
 | 4 Nov           |                  |                                                                       | Läsperiod 2                                                                         |
 |                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
