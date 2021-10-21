@@ -5,21 +5,35 @@
 ## Abstract
 
 1. Examples of normal forms:
-     1. Multiplication on natural numbers with variables:
-        `x2 * (x3 * (x58 * (x102 * 57)))`
-     2. Disjunctive normal forms of classical propositional logic:
-        `(¬A ∧ ¬B) ∨ ((A ∧ B) ∨ (¬A ∧ B))`
-     3. Simply-typed lambda calculus/Natural deduction of intuitionistic propositional logic
+   1. Multiplication on natural numbers with variables:
+      `x2 * (x3 * (x58 * (x102 * 57)))`
+   2. Disjunctive normal forms of <em>classical</em> propositional
+      logic:
+      `(A ∧ B) ∨ ((¬A ∧ B) ∨ (¬A ∧ ¬B))` (full) or `¬A ∨ B` (prime)
+      <!-- clauses ordered lexicographically starting from the
+      ordering `A ⩽ ¬A ⩽ B ⩽ ¬B` of literals -->
+   3. Natural deduction for noncommutative multiplicative conjunction
+      `⊗` of linear propositional logic
+      <!-- normal forms not only unique for a given proof but a given
+      sequent, see MacLane's coherence theorem for monoidal categories
+      -->
+   4. Simply-typed lambda calculus/Natural deduction for
+      intuitionistic propositional logic
 
-2. Unityped theory of free monoids, i.e. theory of monoids with constants
+2. The unityped theory of free monoids, i.e. the unityped theory of
+   monoids with constants (but no equations)
 
-3. Normal forms: either unit or a right-associated nonempty list of constants.
-   (Alternatively: left-associative; nonempty lists of constants ending with unit)
+3. Normal forms: either unit or a right-associated nonempty list of
+   constants; alternatively: left-associative, or nonempty lists of
+   constants ending with unit
 
-5. Normalization by Evaluation (Haskell)
-   1. Observation: normal forms support the monoid operations.
-   2. Interpretation of the syntax of monoids
-   3. Putting things together: normalization function
+4. Normalization by evaluation (Haskell)
+   1. Observation: normal forms support/are closed under the monoid
+      operations
+   2. Interpretation of the syntax/language of monoids in an arbitrary
+      monoid
+   3. Putting things together: a normalization function for formal
+      monoid expressions
 
 ## Resources
 
@@ -27,4 +41,10 @@
 
 ## Bibliography
 
-*(TBA)*
+1. Michael Hedberg. [Normalising the Associative Law: An Experiment
+   with Martin-Löf's Type Theory.](https://doi.org/10.1007/BF01245632)
+   Formal Aspects Comput. 3(3), pp. 218-252, 1991.
+2. Ilya Beylin, Peter Dybjer. [Extracting a Proof of Coherence for
+   Monoidal Categories from a Proof of Normalization for
+   Monoids.](https://doi.org/10.1007/3-540-61780-9_61) TYPES 1995,
+   pp. 47-61, 1995.
