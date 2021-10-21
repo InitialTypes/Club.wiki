@@ -1,6 +1,6 @@
 # Initial Types Club
 
-The [previous academic year](Schedule.2020) ended on Sunday, June 6th &mdash; *v&auml;lkommen tillabaka*!
+The [previous academic year](Schedule.2020) ended on Sunday, June 6th &mdash; *v&auml;lkommen tillbaka*!
 
 We (usually) meet on Thursdays between 16:00 and 17:30 both in [room 8103](http://maps.chalmers.se/#edfe7e18-1688-487d-8b67-3d3073d7134a) (on the 8th floor of the EDIT building) and on [Zoom](https://chalmers.zoom.us/j/67445084773)<!--, or [Gather](https://gather.town/app/uXl0VtOMpKC4ZxCc/ITC)-->.
 
