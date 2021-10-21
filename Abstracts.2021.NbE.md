@@ -41,10 +41,14 @@
 
 ## Bibliography
 
-1. Michael Hedberg. [Normalising the Associative Law: An Experiment
+1. Joachim Lambek. [Deductive Systems and Categories I. Syntactic
+   Calculus and Residuated
+   Categories.](https://doi.org/10.1007/BF01703261) Math. Syst. Theory
+   2(4), pp. 287-318, 1968.
+2. Michael Hedberg. [Normalising the Associative Law: An Experiment
    with Martin-Löf's Type Theory.](https://doi.org/10.1007/BF01245632)
    Formal Aspects Comput. 3(3), pp. 218-252, 1991.
-2. Ilya Beylin, Peter Dybjer. [Extracting a Proof of Coherence for
+3. Ilya Beylin, Peter Dybjer. [Extracting a Proof of Coherence for
    Monoidal Categories from a Proof of Normalization for
    Monoids.](https://doi.org/10.1007/3-540-61780-9_61) TYPES 1995,
    pp. 47-61, 1995.
