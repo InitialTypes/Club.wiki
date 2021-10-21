@@ -16,10 +16,13 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader           | Topic                                                                 | Remark                                                                              |
 | ---             | ---              | ---                                                                   | ---                                                                                 |
-| 21 Okt          | <s>Carlos</s>    | <s>[Normalization-by-Evaluation by Example](Abstracts.2021.NbE)</s>   | Uppskjuten                                                                          |
-| 28 Okt          |                  |                                                                       |                                                                                     |
-| 4 Nov           |                  |                                                                       | Läsperiod 2                                                                         |
+| 28 Okt          |                  |                                                                       | Tentamensvecka                                                                      |
+| 4 Nov           | <!-- Nachi -->   | <!-- Normalization and Rewriting Systems by Example -->               | Läsperiod 2                                                                         |
+| 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)          |                                                                                     |
+| 18 Nov          | <!-- Carlos -->  | <!-- Correctness of Normalization-by-Evaluation -->                   |                                                                                     |
+| 25 Nov          |                  |                                                                       |                                                                                     |
 |                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
+| 21 Okt          | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                         | Uppskjuten                                                                          |
 | 7&ndash;14 Okt  |                  |                                                                       |                                                                                     |
 | 30 Sep          | Carlos and Nachi | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                 |                                                                                     |
 | 23 Sep          | Andreas          | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   |                                                                                     |
@@ -30,21 +33,21 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ### Planning
 
-| Month | Organizer | Topic                   | Remark       |
-| ---   | ---       | ---                     | ---          |
-| Sep   | Nachi     | Simply-typed September  |              |
-| Oct   | Carlos    | Operational October     |              |
-| Nov   | Nachi     | Noninterferent November |              |
-| Dec   | Sandro    | Dependent December      |              |
-| Jan   | Sandro    | Judgemental January     | TBC (Sandro) |
+| Month | Organizer       | Topic                                | Remark       |
+| ---   | ---             | ---                                  | ---          |
+| Sep   | Nachi           | Simply-typed September               |              |
+| Oct   | <!-- Carlos --> | <!-- Operational October -->         |              |
+| Nov   | Nachi           | Noninterferent November (aka N-cube) |              |
+| Dec   | Sandro          | Dependent December                   |              |
+| Jan   | Sandro          | Judgemental January                  | TBC (Sandro) |
 
 <!--
 
 #### To be confirmed
 
-| Date  | Leader  | Topic                              | Remark       |
-| ---   | ---     | ---                                | ---          |
-| 7 Oct | Thierry | Some Remarks about Impredicativity | TBC (Fabian) |
+| Date  | Leader  | Topic | Remark      |
+| ---   | ---     | ---   | ---         |
+| 7 Oct | Thierry | TBD   | TBC (Nachi) |
 
 #### Proposed talks
 
