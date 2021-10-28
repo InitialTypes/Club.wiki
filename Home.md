@@ -17,10 +17,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | Date            | Leader           | Topic                                                                 | Remark                                                                              |
 | ---             | ---              | ---                                                                   | ---                                                                                 |
 | 28 Okt          |                  |                                                                       | Tentamensvecka                                                                      |
-| 4 Nov           | <!-- Nachi -->   | <!-- Normalization and Rewriting Systems by Example -->               | Läsperiod 2                                                                         |
+| 4 Nov           | Nachi            | Normalization by Rewriting by Example                                 | Läsperiod 2                                                                         |
 | 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)          |                                                                                     |
-| 18 Nov          | <!-- Carlos -->  | <!-- Correctness of Normalization-by-Evaluation -->                   |                                                                                     |
-| 25 Nov          |                  |                                                                       |                                                                                     |
+| 18 Nov          | Carlos           | Correctness of Normalization-by-Evaluation                            | TBC (Nachi)                                                                                    | 
+| 25 Nov          |                  |                                                                       | TBD (Nachi)                                                                                    | 
 |                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
 | 21 Okt          | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                         | Uppskjuten                                                                          |
 | 7&ndash;14 Okt  |                  |                                                                       |                                                                                     |
