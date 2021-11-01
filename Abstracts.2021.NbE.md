@@ -21,11 +21,12 @@
       intuitionistic propositional logic
 
 2. The unityped theory of free monoids, i.e. the unityped theory of
-   monoids with constants (but no equations)
+   monoids with constants (but no additional equations)
 
 3. Normal forms: either unit or a right-associated nonempty list of
    constants; alternatively: left-associative, or nonempty lists of
    constants ending with unit
+   <!-- flattened binary trees (with empty or labelled leaves) -->
 
 4. Normalization by evaluation (Haskell)
    1. Observation: normal forms support/are closed under the monoid
