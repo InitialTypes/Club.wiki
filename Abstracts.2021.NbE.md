@@ -35,6 +35,13 @@
    3. Putting things together: a normalization function for formal
       monoid expressions
 
+## Exercises
+
+1. NbE for free monoids using difference lists
+2. Free commutative monoids
+3. Free monoids with variables
+4. *(TBD)*
+
 ## Resources
 
 *(TBA)*
