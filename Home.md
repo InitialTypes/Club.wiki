@@ -16,7 +16,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader           | Topic                                                                 | Remark                                                                              |
 | ---             | ---              | ---                                                                   | ---                                                                                 |
-| 4 Nov           | Nachi            | Normalization-by-Rewriting by Example                                 | Läsperiod 2                                                                         |
+| 4 Nov           | Nachi            | Reduction-based Normalization                                         | Läsperiod 2                                                                         |
 | 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)          |                                                                                     |
 | 18 Nov          | Carlos           | Hackathon: Implementing Normalization-by-Evaluation                   |                                                                          |
 | 25 Nov          | Andreas          | Normalization-by-Evaluation for the Simply-Typed Lambda Calculus      |                                                                          |
