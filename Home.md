@@ -16,7 +16,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader           | Topic                                                                               | Remark                                                                              |
 | ---             | ---              | ---                                                                                 | ---                                                                                 |
-| 4 Nov           | Nachi            | Reduction-based Normalization                                                       | Läsperiod 2                                                                         |
+| 4 Nov           | Nachi            | [Reduction-based Normalization](Abstracts.2021.Reduction)                           | Läsperiod 2                                                                         |
 | 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)                        |                                                                                     |
 | 18 Nov          | Carlos           | [Hackathon: Implementing Normalization-by-Evaluation](Abstracts.2021.NbE#Exercises) |                                                                                     |
 | 25 Nov          | Andreas          | [Normalization-by-Evaluation for STLC](Abstracts.2021.NbE.STLC)                     |                                                                                     |
