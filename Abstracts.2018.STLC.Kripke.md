@@ -23,6 +23,17 @@ following related points:
 - how we can frame both Henkin and Kripke semantics as special cases
   of categorical semantics in cartesian closed categories
 
+<!--
+
+# Notes
+
+The crucial difference between Henkin and Kripke semantics seems to be
+that, while both are essentially applicative/Cartesian closed
+structures, in Henkin models nonemptiness of (the interpretation of) a
+type implies the existence of an inhabitant of that type.
+
+-->
+
 # References
 
 1. <a name="MM91">[<a href="#MM91-up">^</a>]</a> John C. Mitchell,
