@@ -14,23 +14,23 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-| Date            | Leader           | Topic                                                                 | Remark                                                                              |
-| ---             | ---              | ---                                                                   | ---                                                                                 |
-| 4 Nov           | Nachi            | Reduction-based Normalization                                         | Läsperiod 2                                                                         |
-| 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)          |                                                                                     |
-| 18 Nov          | Carlos           | Hackathon: Implementing Normalization-by-Evaluation                   |                                                                          |
-| 25 Nov          | Andreas          | Normalization-by-Evaluation for the Simply-Typed Lambda Calculus      |                                                                          |
-| 2 Dec           | Thierry          |                                                                       | TBD (Nachi)                                                                         |
-|                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
-| 28 Okt          |                  |                                                                       | Tentamensvecka                                                                      |
-| 21 Okt          | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                         | Uppskjuten                                                                          |
-| 7&ndash;14 Okt  |                  |                                                                       |                                                                                     |
-| 30 Sep          | Carlos and Nachi | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                 |                                                                                     |
-| 23 Sep          | Andreas          | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                   |                                                                                     |
-| 16 Sep          | Sandro           | [STLC–CCC (Part I)](Abstracts.2021.STLCCC#part-i)                     |                                                                                     |
-| 13&ndash;14 Sep |                  |                                                                       | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
-| 9 Sep           | Warrick          | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                | MSc thesis                                                                          |
-| 2 Sep           |                  |                                                                       | Läsperiod 1                                                                         |
+| Date            | Leader           | Topic                                                                               | Remark                                                                              |
+| ---             | ---              | ---                                                                                 | ---                                                                                 |
+| 4 Nov           | Nachi            | Reduction-based Normalization                                                       | Läsperiod 2                                                                         |
+| 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)                        |                                                                                     |
+| 18 Nov          | Carlos           | [Hackathon: Implementing Normalization-by-Evaluation](Abstracts.2021.NbE#Exercises) |                                                                                     |
+| 25 Nov          | Andreas          | Normalization-by-Evaluation for the Simply-Typed Lambda Calculus                    |                                                                                     |
+| 2 Dec           | Thierry          |                                                                                     | TBD (Nachi)                                                                         |
+|                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) -->               |                                                                                     |
+| 28 Okt          |                  |                                                                                     | Tentamensvecka                                                                      |
+| 21 Okt          | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                                       | Uppskjuten                                                                          |
+| 7&ndash;14 Okt  |                  |                                                                                     |                                                                                     |
+| 30 Sep          | Carlos and Nachi | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                               |                                                                                     |
+| 23 Sep          | Andreas          | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                                 |                                                                                     |
+| 16 Sep          | Sandro           | [STLC–CCC (Part I)](Abstracts.2021.STLCCC#part-i)                                   |                                                                                     |
+| 13&ndash;14 Sep |                  |                                                                                     | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
+| 9 Sep           | Warrick          | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                              | MSc thesis                                                                          |
+| 2 Sep           |                  |                                                                                     | Läsperiod 1                                                                         |
 
 ### Planning
 
