@@ -16,3 +16,7 @@ Normalization is typically achieved for terms in a language by reducing them in 
 ## Bibliography
 
 - Olivier Danvy, [From Reduction-Based to Reduction-Free Normalization](https://link.springer.com/chapter/10.1007/978-3-642-04652-0_3)
+
+## Exercises
+
+- [Newman's Lemma](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/reduction/exercises/NewmansLemma.agda): Any locally confluent well-founded relation is confluent.
