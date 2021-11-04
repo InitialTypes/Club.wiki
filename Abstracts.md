@@ -72,7 +72,7 @@
 ## [Academic year 2021/22](Home#schedule-of-the-academic-year-202122)
 
 * Warrick Macmillan, [On the Grammar of Proof](Abstracts.2021.ProofGrammar)
-* Sandro Stucki, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2021.STLCCC)
+* Sandro Stucki and Andreas Abel, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2021.STLCCC)
 * Nachiappan Valliappan, [Reduction-based Normalization](Abstracts.2021.Reduction)
 * Carlos Tomé Cortiñas, [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)
 * Andreas Abel, [Normalization-by-Evaluation for the Simply-typed Lambda Calculus](Abstracts.2021.NbE.STLC)
