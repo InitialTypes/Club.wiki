@@ -4,9 +4,18 @@
 
 ## Abstract
 
-Normalization is typically achieved for terms in a language by reducing them in accordance with a set of re-write rules. What is reduction? What is a re-write rule? How does one implement a normalizer using reduction? Why would anybody implement a normalizer (let alone using reduction)? The goal of this session is to answer these questions, and provide a recap on reduction-based normalization (*) and basic concepts in term rewriting. We will use a language for simple arithmetic expressions as the object of study and implement a normalizer for it in Agda. 
+Normalization is typically achieved for terms in a language by reducing them in accordance with a set of rewrite rules. What is reduction? What is a rewrite rule? How does one implement a normalizer using reduction? Why would anybody implement a normalizer (let alone using reduction)? The goal of this session is to answer these questions, and provide a recap on reduction-based normalization (*) and basic concepts in term rewriting. We will use a language for simple arithmetic expressions as the object of study and implement a normalizer for it in Agda. 
 
 (*) Often simply called "normalization". The emphasis "reduction-based" goes to highlight the difference from the so-called "reduction-free" technique Normalization-by-Evaluation.
+
+## Code and Exercises
+
+- [Code](https://github.com/InitialTypes/Club/blob/master/lectures/reduction/Nat.agda) from talk
+- [Prove](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/reduction/exercises/NewmansLemma.agda)
+  [Newman's diamond
+  lemma](https://en.wikipedia.org/wiki/Newman%27s_lemma): Any locally
+  confluent well-founded relation is confluent.
+
 
 ## References
 
@@ -18,10 +27,3 @@ Normalization is typically achieved for terms in a language by reducing them in 
 - Olivier Danvy, [From Reduction-Based to Reduction-Free Normalization](https://link.springer.com/chapter/10.1007/978-3-642-04652-0_3)
 - A. Jeremy J. Dick, [An Introduction to Knuth-Bendix Completion](https://doi.org/10.1093/comjnl/34.1.2)
 - Gérard P. Huet, [Confluent Reductions: Abstract Properties and Applications to Term Rewriting Systems](https://doi.org/10.1145/322217.322230)
-
-## Exercises
-
-- [Prove](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/reduction/exercises/NewmansLemma.agda)
-  [Newman's diamond
-  lemma](https://en.wikipedia.org/wiki/Newman%27s_lemma): Any locally
-  confluent well-founded relation is confluent.
