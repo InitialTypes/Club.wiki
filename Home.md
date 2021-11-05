@@ -20,6 +20,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 18 Nov          | Carlos           | [Hackathon: Implementing Normalization-by-Evaluation](Abstracts.2021.NbE#Exercises) |                                                                                     |
 | 25 Nov          | Andreas          | [Normalization-by-Evaluation for STLC](Abstracts.2021.NbE.STLC)                     |                                                                                     |
 | 2 Dec           | Thierry          |                                                                                     | TBD (Nachi)                                                                         |
+| 9 Dec           | Szumi            | Quotient inductive-inductive Types in the setoid model                              | TBC (Nachi)                                                                         |
 |                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) -->               |                                                                                     |
 | 4 Nov           | Nachi            | [Reduction-based Normalization](Abstracts.2021.Reduction)                           | Läsperiod 2                                                                         |
 | 28 Okt          |                  |                                                                                     | Tentamensvecka                                                                      |
