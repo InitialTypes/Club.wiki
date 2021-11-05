@@ -15,8 +15,8 @@ Normalization is typically achieved for terms in a language by reducing them in 
   [Newman's diamond
   lemma](https://en.wikipedia.org/wiki/Newman%27s_lemma): Any locally
   confluent well-founded relation is confluent.
-- Exercise: Prove that a relation is [confluent](https://en.wikipedia.org/wiki/Confluence_(abstract_rewriting)#General_case_and_theory) if and only if it satisfies the [Church-Rosser property](https://en.wikipedia.org/wiki/Confluence_(abstract_rewriting)#Church%E2%80%93Rosser_property)
-
+- Exercise: Prove that a relation is confluent if and only if it satisfies the [Church-Rosser property](https://en.wikipedia.org/wiki/Confluence_(abstract_rewriting)#Church%E2%80%93Rosser_property).
+- Exercise: Prove that a weakly normalizing and confluent relation need not be terminating (also called _strongly normalizing_ or _noetherian_). 
 
 ## References
 
