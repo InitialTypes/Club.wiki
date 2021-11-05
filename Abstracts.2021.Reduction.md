@@ -16,7 +16,12 @@ Normalization is typically achieved for terms in a language by reducing them in 
 ## Bibliography
 
 - Olivier Danvy, [From Reduction-Based to Reduction-Free Normalization](https://link.springer.com/chapter/10.1007/978-3-642-04652-0_3)
+- A. Jeremy J. Dick, [An Introduction to Knuth-Bendix Completion](https://doi.org/10.1093/comjnl/34.1.2)
+- Gérard P. Huet, [Confluent Reductions: Abstract Properties and Applications to Term Rewriting Systems](https://doi.org/10.1145/322217.322230)
 
 ## Exercises
 
-- [Newman's Lemma](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/reduction/exercises/NewmansLemma.agda): Any locally confluent well-founded relation is confluent.
+- [Prove](https://raw.githubusercontent.com/InitialTypes/Club/master/lectures/reduction/exercises/NewmansLemma.agda)
+  [Newman's diamond
+  lemma](https://en.wikipedia.org/wiki/Newman%27s_lemma): Any locally
+  confluent well-founded relation is confluent.
