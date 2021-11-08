@@ -45,7 +45,7 @@
 
 ## Resources
 
-*(TBA)*
+1. Peter Dybjer. [Slides from the course on Normalization by Evaluation.](https://www.cse.chalmers.se/~peterd/slides/Leicester.pdf) MGS, 2009.
 
 ## Bibliography
 
