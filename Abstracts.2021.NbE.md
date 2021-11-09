@@ -49,7 +49,7 @@ monoids. Below you can find a detailed outline of the talk.
 
 ## Resources
 
-1. Peter Dybjer. [Slides from the course on Normalization by Evaluation.](https://www.cse.chalmers.se/~peterd/slides/Leicester.pdf) MGS, 2009.
+- Haskell [code](https://github.com/InitialTypes/Club/blob/wip-abstracts-2021-nbe/lectures/demystifying-nbe/free-monoids.hs)
 
 ## Bibliography
 
@@ -64,3 +64,10 @@ monoids. Below you can find a detailed outline of the talk.
    Monoidal Categories from a Proof of Normalization for
    Monoids.](https://doi.org/10.1007/3-540-61780-9_61) TYPES 1995,
    pp. 47-61, 1995.
+4. Peter Dybjer. [Normalization by
+   Evaluation.](https://www.cse.chalmers.se/~peterd/slides/Leicester.pdf)
+   Notes: Slides for a
+   [course](https://www.cs.le.ac.uk/events/mgs2009/courses/courses.html#anchorPeter)
+   at [Midlands Graduate School in the Foundations of Computing
+   Science (MGS)](https://www.cs.nott.ac.uk/MGS/)
+   [2009](https://www.cs.le.ac.uk/events/mgs2009/), Leicester, UK.
