@@ -64,7 +64,11 @@ monoids. Below you can find a detailed outline of the talk.
    Monoidal Categories from a Proof of Normalization for
    Monoids.](https://doi.org/10.1007/3-540-61780-9_61) TYPES 1995,
    pp. 47-61, 1995.
-4. Peter Dybjer. [Normalization by
+4. Thorsten Altenkirch, Martin Hofmann, Thomas Streicher.
+   [Categorical Reconstruction of a Reduction Free Normalization
+   Proof.](https://doi.org/10.1007/3-540-60164-3_27) Category Theory
+   and Computer Science 1995, pp. 182-199, 1995.
+5. Peter Dybjer. [Normalization by
    Evaluation.](https://www.cse.chalmers.se/~peterd/slides/Leicester.pdf)
    Notes: Slides for a
    [course](https://www.cs.le.ac.uk/events/mgs2009/courses/courses.html#anchorPeter)
