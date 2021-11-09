@@ -4,6 +4,10 @@
 
 ## Abstract
 
+In this talk I will present the technique of Normalization by Evaluation 
+through the somewhat simple example of normalization for the theory of free 
+monoids. Below you can find a detailed outline of the talk.
+
 1. Examples of normal forms:
    1. Multiplication on natural numbers with variables:
       `x2 * (x3 * (x58 * (x102 * 57)))`
