@@ -23,6 +23,10 @@ Normalization is typically achieved for terms in a language by reducing them in 
 7. Consider the group axioms `(x + y) + z = x + (y + z)`, `0 + x = x`, and `−x + x = 0`. Prove the *right* inverse and unit laws for group expressions.
 8. Prove the [normalization function](https://github.com/InitialTypes/Club/blob/master/lectures/reduction/Nat.agda#L161) for arithmetic expressions terminating.
 
+## Related Talks
+
+- Carlos Tomé Cortiñas, [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)
+
 ## References
 
 - Franz Baader and Tobias Nipkow, [Term Rewriting and All That (Chapters 1-3)](https://www.cambridge.org/core/books/term-rewriting-and-all-that/71768055278D0DEF4FFC74722DE0D707)

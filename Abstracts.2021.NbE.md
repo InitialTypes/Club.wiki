@@ -40,6 +40,10 @@ monoids. Below you can find a detailed outline of the talk.
    3. Putting things together: a normalization function for formal
       monoid expressions
 
+## Material
+
+- Haskell [code](https://github.com/InitialTypes/Club/blob/wip-abstracts-2021-nbe/lectures/demystifying-nbe/FreeMonoids.hs)
+
 ## Exercises
 
 1. NbE for free monoids using difference lists
@@ -47,9 +51,9 @@ monoids. Below you can find a detailed outline of the talk.
 3. Free monoids with variables
 4. *(TBD)*
 
-## Resources
+## Related Talks
 
-- Haskell [code](https://github.com/InitialTypes/Club/blob/wip-abstracts-2021-nbe/lectures/demystifying-nbe/FreeMonoids.hs)
+- Nachiappan Valliappan, [Reduction-based Normalization](Abstracts.2021.Reduction)
 
 ## Bibliography
 
