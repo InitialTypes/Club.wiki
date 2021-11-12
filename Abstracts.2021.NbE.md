@@ -49,7 +49,7 @@ monoids. Below you can find a detailed outline of the talk.
 
 ## Resources
 
-- Haskell [code](https://github.com/InitialTypes/Club/blob/wip-abstracts-2021-nbe/lectures/demystifying-nbe/free-monoids.hs)
+- Haskell [code](https://github.com/InitialTypes/Club/blob/wip-abstracts-2021-nbe/lectures/demystifying-nbe/FreeMonoids.hs)
 
 ## Bibliography
 
