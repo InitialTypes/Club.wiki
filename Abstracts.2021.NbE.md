@@ -10,7 +10,7 @@ monoids. Below you can find a detailed outline of the talk.
 
 1. Examples of normal forms:
    1. Multiplication on natural numbers with variables:
-      `x2 * (x3 * (x58 * (x102 * 57)))`
+      `x2^2 * (x3^1 * (x58^4 * (x102^1 * 57)))`
    2. Disjunctive normal forms of <em>classical</em> propositional
       logic:
       `(A ∧ B) ∨ ((¬A ∧ B) ∨ (¬A ∧ ¬B))` (full) or `¬A ∨ B` (prime)
