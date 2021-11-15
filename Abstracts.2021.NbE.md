@@ -51,7 +51,7 @@ NbE for:
 1. Free monoids using difference lists
 2. Free commutative monoids
 3. Free monoids with variables
-4. Arithmetic expressions with variables
+4. Simple arithmetic expressions with variables
 
 ## Related Talks
 
