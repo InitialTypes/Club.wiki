@@ -46,10 +46,12 @@ monoids. Below you can find a detailed outline of the talk.
 
 ## Exercises
 
-1. NbE for free monoids using difference lists
+NbE for:
+
+1. Free monoids using difference lists
 2. Free commutative monoids
 3. Free monoids with variables
-4. *(TBD)*
+4. Arithmetic expressions with variables
 
 ## Related Talks
 
