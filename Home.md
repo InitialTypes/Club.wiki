@@ -47,8 +47,10 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 #### To be confirmed
 
-| Date | Leader | Topic | Remark |
-| ---  | ---    | ---   | ---    |
+| Date            | Leader         | Topic                                                                   | Remark        |
+| ---             | ---            | ---                                                                     | ---           |
+| Vinter–vår 2022 | Matthew Daggit | Designing a Dependently-Typed Language for Machine Learning Verfication | TBD (Warrick) |
+| Vinter–vår 2022 | Peter Dybjer   | On the Meaning Explanations of Type Theory                              | TBD (Warrick) |
 
 #### Proposed talks
 
