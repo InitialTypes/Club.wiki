@@ -53,6 +53,15 @@ evaluation for:
 2. Free commutative monoids
 3. Free monoids with variables
 4. Simple arithmetic expressions with variables
+5. Free Boolean algebras
+   * Ayberk's extension
+     [suggestion](https://lists.chalmers.se/mailman/private/initial-types/2021-November/000343.html):
+     normalize up to equisatisfiability instead of (logical)
+     equivalence
+   * Andreas' extension
+     [suggestion](https://lists.chalmers.se/mailman/private/initial-types/2021-November/000346.html):
+     normalize to (acyclic directed) graphs that are not necessarily
+     trees to allow for sharing of subterms
 
 ### Template
 
