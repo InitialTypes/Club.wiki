@@ -6,7 +6,7 @@
 
 ## Abstract
 
-TL;DR _We demonstrate normalization-by-evaluation for the STLC, i.e.,
+TL;DR _We demonstrate normalization-by-evaluation (NbE) for STLC, i.e.,
 how to get a normalization function from an implementation of a Kripke
 model for IPL in Agda._
 
@@ -70,13 +70,13 @@ in a constructive meta theory, such as Agda, we can obtain a
 normalization procedure by composition of the soundness and
 completeness arguments: From a proof of _A_ we get an element of _⟦A⟧_
 from which we extract a normal proof of _A_.  This procedure is called
-normalization-by-evaluation.  By the Curry-Howard-Correspondence between IPL and simply-typed lambda calculus, we obtain a normalizer for STLC.
+NbE.  By the Curry–Howard correspondence between IPL and STLC, we obtain a normalizer for STLC.
 
 In the lecture I want to spell out the argument for the negative
 fragment of IPL first (_⊤_, _∧_, _⇒_), and time-permitting also for
 the positive connectives (_⊥_, _∨_).
 
-(*) The completeness proof of IPL for Kripke models is constructive for the negative fragment, but requires classical arguments for the positive connective.  The concept of Kripke model can be refined to _Beth model_ by adding a _cover_ relation between world sets.  The completeness proof of IPL for Beth models can be carried out constructively. Consequently, when implementing NbE for full IPL, we need to use a Beth model or a equivalent formulation of coverage in our semantics.
+(*) The completeness proof of IPL for Kripke models is constructive for the negative fragment, but requires classical arguments for the positive connectives.  The concept of Kripke model can be refined to _Beth model_ by adding a _cover_ relation between world sets.  The completeness proof of IPL for Beth models can be carried out constructively. Consequently, when implementing NbE for full IPL, we need to use a Beth model or an equivalent formulation of coverage in our semantics.
 
 ## Lecture material
 
