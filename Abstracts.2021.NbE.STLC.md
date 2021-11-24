@@ -83,7 +83,7 @@ the positive connectives (_⊥_, _∨_).
 
 ## References
 
-[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen,
+[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen_,
     Mathematische Zeitschrift, 1935.
     English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
 
