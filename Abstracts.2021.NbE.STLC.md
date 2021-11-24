@@ -32,7 +32,7 @@ proof could conclude by the _modus ponens_ rule, given proofs of _A ⇒
 Even for the simple case of _A=⊤_ we are now left with refuting _⊤ ⇒
 ⊥_ which is no more simple then _⊥_.
 
-Gerhard Gentzen solved this problem in the 1930s by normalization [1].
+Gerhard Gentzen solved this problem in the 1930s by normalization<a name="Gentzen35-up">[<a href="#Gentzen35">1</a>]</a>.
 In the case of IPL, this states that every provable proposition also
 has a proof in normal form.  And normal forms are much more suited to
 analysis; it is easy to argue that there is no normal proof of _⊥_.
@@ -58,7 +58,7 @@ follows since _⟦⊥⟧w_ is never true.
 
 Models give us a concept of _truth_ of a proposition, and allow us to
 study the _completeness_ of our logical system: Is every _true_
-formula also _provable_?  IPL is actually complete for Kripke models (*).
+formula also _provable_?  IPL is actually complete for Kripke models<sup><a name="Footnote1-up"><a href="#Footnote1">1</a></a></sup>.
 So if a proposition _A_ is valid in all Kripke models, then also in
 the model where the set _W_ of worlds are lists _Γ_ of hypotheses
 (i.e., contexts), and _Γ' ≤ Γ_ holds if _Γ_ is a sublist of _Γ'_.  By
@@ -76,7 +76,9 @@ In the lecture I want to spell out the argument for the negative
 fragment of IPL first (_⊤_, _∧_, _⇒_), and time-permitting also for
 the positive connectives (_⊥_, _∨_).
 
-(*) The completeness proof of IPL for Kripke models is constructive for the negative fragment, but requires classical arguments for the positive connectives.  The concept of Kripke model can be refined to _Beth model_ by adding a _cover_ relation between world sets.  The completeness proof of IPL for Beth models can be carried out constructively. Consequently, when implementing NbE for full IPL, we need to use a Beth model or an equivalent formulation of coverage in our semantics.
+<!-- ## Footnotes -->
+
+1. <a name="Footnote1"><a href="#Footnote1-up">^</a></a> The completeness proof of IPL for Kripke models is constructive for the negative fragment, but requires classical arguments for the positive connectives.  The concept of Kripke model can be refined to _Beth model_ by adding a _cover_ relation between world sets.  The completeness proof of IPL for Beth models can be carried out constructively. Consequently, when implementing NbE for full IPL, we need to use a Beth model or an equivalent formulation of coverage in our semantics.
 
 ## Lecture material
 
@@ -85,9 +87,9 @@ the positive connectives (_⊥_, _∨_).
 
 ## References
 
-[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen_,
-    Mathematische Zeitschrift, 1935.
-    English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
+1. <a name="Gentzen35"><a href="#Gentzen35-up">^</a></a> Gerhard Gentzen, _Untersuchungen über das logische Schließen_,
+   Mathematische Zeitschrift, 1935.
+   English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
 
 ## Other resources
 
