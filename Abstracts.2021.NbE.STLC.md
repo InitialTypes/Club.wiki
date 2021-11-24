@@ -40,7 +40,7 @@ analysis; it is easy to argue that there is no normal proof of _⊥_.
 But consistency can also be shown model-theoretically.  In the case of
 classical propositional logic, one model is the Tarski semantics which
 assigns to each proposition its truth value (basically, truth-table
-semantics).  For IPL, this model is not _sound_ as it validates
+semantics).  For IPL, this model is sound but not adequate as it validates
 e.g. the law of excluded middle which is not provable in IPL.
 
 Instead, IPL is interpreted in _Kripke models_.  A Kripke model is
@@ -58,7 +58,7 @@ follows since _⟦⊥⟧w_ is never true.
 
 Models give us a concept of _truth_ of a proposition, and allow us to
 study the _completeness_ of our logical system: Is every _true_
-formula also _provable_?  IPL is actually complete for Kripke models.
+formula also _provable_?  IPL is actually complete for Kripke models (*).
 So if a proposition _A_ is valid in all Kripke models, then also in
 the model where the set _W_ of worlds are lists _Γ_ of hypotheses
 (i.e., contexts), and _Γ' ≤ Γ_ holds if _Γ_ is a sublist of _Γ'_.  By
@@ -75,6 +75,8 @@ normalization-by-evaluation.  By the Curry-Howard-Correspondence between IPL and
 In the lecture I want to spell out the argument for the negative
 fragment of IPL first (_⊤_, _∧_, _⇒_), and time-permitting also for
 the positive connectives (_⊥_, _∨_).
+
+(*) The completeness proof of IPL for Kripke models is constructive for the negative fragment, but requires classical arguments for the positive connective.  The concept of Kripke model can be refined to _Beth model_ by adding a _cover_ relation between world sets.  The completeness proof of IPL for Beth models can be carried out constructively. Consequently, when implementing NbE for full IPL, we need to use a Beth model or a equivalent formulation of coverage in our semantics.
 
 ## Lecture material
 
