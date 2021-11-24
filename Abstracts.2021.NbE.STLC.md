@@ -81,6 +81,12 @@ the positive connectives (_⊥_, _∨_).
 * [PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)
 * [Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)
 
+## References
+
+[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen,
+    Mathematische Zeitschrift, 1935.
+    English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
+
 ## Other resources
 
 Related ITC talks:
@@ -91,12 +97,6 @@ Related ITC talks:
 Related implementations:
 - Andras Kovacs, [A Machine-Checked Correctness Proof of Normalization by Evaluation for Simply Typed Lambda Calculus](https://github.com/AndrasKovacs/stlc-nbe)
 - Andreas Abel, [Normalization by Evaluation for IPL, Call-By-Push-Value, and Polarized Lambda Calculus (without soundness)](https://github.com/andreasabel/ipl)
-
-## References
-
-[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen,
-    Mathematische Zeitschrift, 1935.
-    English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
 
 ## Bibliography
 
