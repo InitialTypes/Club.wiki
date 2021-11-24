@@ -1,15 +1,87 @@
-# Normalization-by-Evaluation for the Simply-typed Lambda Calculus
+# On Consistency, Models, and Normalization for Intuitionistic Propositional Logic (IPL)
+
+### With Application to Normalization for the Simply-Typed Lambda Calculus (STLC)
 
 *by Andreas Abel*
 
 ## Abstract
 
-TBD
+TL;DR _We demonstrate normalization-by-evaluation for the STLC, i.e.,
+how to get a normalization function from an implementation of a Kripke
+model for IPL in Agda._
 
-## Resources
+The discipline of logic, in its foundational flavor, is concerned with
+formalizing reasoning, by identifying a formal language of
+_propositions_ and a set of _inference rules_ that allow us to prove
+propositions.  Thus formed _logical systems_ should enjoy certain
+properties; their study is often referred to as _meta-theory_.  Of
+utmost importance is the property of _consistency_, stating that not
+every proposition is provable.
 
-Related reading:
-- Andreas, [Normalization by Evaluation for Intuitionistic Propositional Logic](https://andreasabel.github.io/ipl/nbeSum.pdf)
+We shall focus on the logical system of _intuitionistic propositional
+logic_ (IPL) where propositions are constructed from propositional
+variables _P_ and the atomic proposition _⊤_ (truth) and _⊥_
+(falsity/absurdity) via the logical connectives _∧_ (conjunction), _∨_
+(disjunction) and _⇒_ (implication).  Consistency there means that
+absurdity _⊥_ is unprovable.
+
+A direct stab at consistency for IPL, by analysing all potential
+proofs of _⊥_, must unfortunately fail.  For instance, a potential
+proof could conclude by the _modus ponens_ rule, given proofs of _A ⇒
+⊥_ and _A_ for some proposition _A_ which can be arbitrarily complex.
+Even for the simple case of _A=⊤_ we are now left with refuting _⊤ ⇒
+⊥_ which is no more simple then _⊥_.
+
+Gerhard Gentzen solved this problem in the 1930s by normalization [1].
+In the case of IPL, this states that every provable proposition also
+has a proof in normal form.  And normal forms are much more suited to
+analysis; it is easy to argue that there is no normal proof of _⊥_.
+
+But consistency can also be shown model-theoretically.  In the case of
+classical propositional logic, one model is the Tarski semantics which
+assigns to each proposition its truth value (basically, truth-table
+semantics).  For IPL, this model is not _sound_ as it validates
+e.g. the law of excluded middle which is not provable in IPL.
+
+Instead, IPL is interpreted in _Kripke models_.  A Kripke model is
+parametrized by a preorder _W_ of _worlds_ where _w' ≤ w_ can be
+thought of as "_w'_ is a future of _w_" and formulas _A_ are
+interpreted as truth values _⟦A⟧w_ relative to a world _w_.  The
+interpretation is monotone in the sense that _⟦A⟧w_ implies _⟦A⟧w'_
+when _w' ≤ w_, so "knowledge does not disappear", or "statements can
+only become more true in the future".  Implication _A ⇒ B_ is interpreted as _⟦A⇒B⟧w
+= ∀w'≤w. ⟦A⟧w' ⇒ ⟦B⟧w'_, giving implication its intuitionistic flavor
+and refuting excluded middle.  Absurdity _⊥_ is interpreted as "false"
+in any world.  The fundamental theorem states that any provable
+formula is true in all worlds of all Kripke models; thus consistency
+follows since _⟦⊥⟧w_ is never true.
+
+Models give us a concept of _truth_ of a proposition, and allow us to
+study the _completeness_ of our logical system: Is every _true_
+formula also _provable_?  IPL is actually complete for Kripke models.
+So if a proposition _A_ is valid in all Kripke models, then also in
+the model where the set _W_ of worlds are lists _Γ_ of hypotheses
+(i.e., contexts), and _Γ' ≤ Γ_ holds if _Γ_ is a sublist of _Γ'_.  By
+induction on the proposition _A_, we can extract an even _normal_
+proof of _A_ from _⟦A⟧_.
+
+By formulating the soundness and completeness proofs for Kripke models
+in a constructive meta theory, such as Agda, we can obtain a
+normalization procedure by composition of the soundness and
+completeness arguments: From a proof of _A_ we get an element of _⟦A⟧_
+from which we extract a normal proof of _A_.  This procedure is called
+normalization-by-evaluation.  By the Curry-Howard-Correspondence between IPL and simply-typed lambda calculus, we obtain a normalizer for STLC.
+
+In the lecture I want to spell out the argument for the negative
+fragment of IPL first (_⊤_, _∧_, _⇒_), and time-permitting also for
+the positive connectives (_⊥_, _∨_).
+
+## Lecture material
+
+* [PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)
+* [Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)
+
+## Other resources
 
 Related ITC talks:
 - Andreas, [From Normalization by Evaluation to Call-By-Push-Value](Abstracts.2020.NbE.CBPV)
@@ -22,7 +94,9 @@ Related implementations:
 
 ## References
 
-TBD
+[1] Gerhard Gentzen, _Untersuchungen über das logische Schließen,
+    Mathematische Zeitschrift, 1935.
+    English translation PDF: https://www.cs.cmu.edu/~crary/819-f09/Gentzen35.pdf
 
 ## Bibliography
 
