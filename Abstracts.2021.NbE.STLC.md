@@ -114,7 +114,7 @@ Related implementations:
   J. Symb. Log. 41(1), pp. 159-166, 1976. _Notes:_ Intuitionistic
   logic with positive formulas `⊥` and `A ∨ B`, Kripke models with
   "exploding nodes".
-<!-- - Anne Sjerp Troelstra, Dirk van Dalen. Constructivism in Mathematics,
+  <!-- - Anne Sjerp Troelstra, Dirk van Dalen. Constructivism in Mathematics,
   An Introduction, Volume 1 and 2. Studies in Logic and the
   Foundations of Mathematics 121 and 123, North-Holland Publishing
   Co., Amsterdam, 1988. -->
@@ -126,3 +126,6 @@ Related implementations:
   [Normalization by Evaluation for Typed Lambda Calculus with
   Coproducts.](https://doi.org/10.1109/LICS.2001.932506) LICS 2001,
   pp. 303-310, 2001.
+- Guram Bezhanishvili, Wesley H. Holliday. [A Semantic Hierarchy for
+  Intuitionistic Logic.](https://doi.org/10.1016/j.indag.2019.01.001)
+  Indagationes Mathematicae 30(3), pp. 403-469, 2019.
