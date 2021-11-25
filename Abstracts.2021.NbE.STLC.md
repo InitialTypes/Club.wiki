@@ -84,10 +84,12 @@ the positive connectives (_⊥_, _∨_).
 
 * <a name="Handout">[PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)</a>
 * [Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)
+* <a name="Notes">[Markdown Notes](https://github.com/InitialTypes/Club/blob/master/lectures/ipl/nbe-ipl.md)</a>
 
 ## Exercises
 
 * Solve one of the 19 exercises on <a href="#Handout">the handout</a>
+* Solve the exercise and question in <a href="#Notes">the notes</a> in [section "Application of Kripke models: IPL is non-classical"](https://github.com/InitialTypes/Club/blob/master/lectures/ipl/nbe-ipl.md#application-of-kripke-models-ipl-is-non-classical)
 * Give a Kripke model that refutes the law of excluded middle, double-negation elimination, and Peirce's law _((A ⇒ B) ⇒ A) ⇒ A)_
 * Give a Kripke model that refutes the Gödel–Dummett law _(A ⇒ B) ∨ (B ⇒ A)_
 * Show that IPL has the finite-model property and conclude that IPL is decidable
