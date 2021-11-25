@@ -94,8 +94,9 @@ the positive connectives (_⊥_, _∨_).
 * Give a Kripke model that refutes the Gödel–Dummett law _(A ⇒ B) ∨ (B ⇒ A)_
 * Show that IPL has the finite-model property and conclude that IPL is decidable
 * Show that IPL has the disjunction property and conclude (again) that the law of excluded middle is not a theorem of IPL
-<!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is not idempotent -->
-<!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is strong but not product-preserving -->
+  <!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is not idempotent -->
+  <!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is strong but not product-preserving -->
+* Show that evaluation in the universal model followed by the completeness proof produces βη-equal proof terms, that is _[_norm_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#5843) t =<sub>β-η</sub> t_
 
 ## References
 
