@@ -82,8 +82,18 @@ the positive connectives (_⊥_, _∨_).
 
 ## Lecture material
 
-* [PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)
+* <a name="Handout">[PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)</a>
 * [Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)
+
+## Exercises
+
+* Solve one of the 19 exercises on <a href="#Handout">the handout</a>
+* Give a Kripke model that refutes the law of excluded middle, double-negation elimination, and Peirce's law _((A ⇒ B) ⇒ A) ⇒ A)_
+* Give a Kripke model that refutes the Gödel–Dummett law _(A ⇒ B) ∨ (B ⇒ A)_
+* Show that IPL has the finite-model property and conclude that IPL is decidable
+* Show that IPL has the disjunction property and conclude (again) that the law of excluded middle is not a theorem of IPL
+<!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is not idempotent -->
+<!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is strong but not product-preserving -->
 
 ## References
 
