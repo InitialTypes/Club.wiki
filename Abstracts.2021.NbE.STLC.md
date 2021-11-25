@@ -96,7 +96,7 @@ the positive connectives (_⊥_, _∨_).
 * Show that IPL has the disjunction property and conclude (again) that the law of excluded middle is not a theorem of IPL
   <!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is not idempotent -->
   <!-- * Show that the monad [_Cover_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#290) is strong but not product-preserving -->
-* Show that evaluation in the universal model followed by the completeness proof produces βη-equal proof terms, that is _[_norm_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#5843) t =<sub>βη</sub> t_
+* Show that evaluation in the universal model followed by the completeness proof produces _βη_-equal proof terms, that is _[_norm_](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html#5843) t =<sub>βη</sub> t_
 
 ## References
 
