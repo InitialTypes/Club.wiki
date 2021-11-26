@@ -83,7 +83,7 @@ the positive connectives (_⊥_, _∨_).
 ## Lecture material
 
 * <a name="Handout">[PDF Handout](https://andreasabel.github.io/ipl/nbeSum.pdf)</a>
-* [Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)
+* <a name="Code">[Agda HTML listing](https://andreasabel.github.io/ipl/html/NfModelCaseTree.html)</a> (for full IPL, including the positive connectives)
 * <a name="Notes">[Markdown Notes](https://github.com/InitialTypes/Club/blob/master/lectures/ipl/nbe-ipl.md)</a>
 
 ## Exercises
