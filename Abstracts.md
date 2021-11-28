@@ -76,6 +76,7 @@
 * Nachiappan Valliappan, [Reduction-based Normalization](Abstracts.2021.Reduction)
 * Carlos Tomé Cortiñas, [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)
 * Andreas Abel, [On Consistency, Models, and Normalization for IPL](Abstracts.2021.NbE.STLC)
+* Thierry Coquand, [Canonicity and normalisation for dependent type theory](Abstracts.2021.Norm.DTT)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
 
 <!--
