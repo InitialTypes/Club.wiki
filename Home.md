@@ -40,7 +40,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | Sep   | Nachi           | Simply-typed September              |              |
 | Oct   | <!-- Carlos --> | <!-- Operational October -->        |              |
 | Nov   | Nachi           | Normalization November (aka N-cube) |              |
-| Dec   | Sandro          | Dependent December                  |              |
+| Dec   | <!-- Sandro --> | Dependent December                  |              |
 | Jan   | Sandro          | Judgemental January                 | TBC (Sandro) |
 
 <!--
