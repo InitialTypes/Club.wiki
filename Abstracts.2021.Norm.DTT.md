@@ -8,6 +8,10 @@ The first part will consist of some historical remarks about the problem of norm
 
 I will then go through the various proofs from Martin-Löf (between 1971 and 1979), and what were the remaining problems, and then present a general technique for handling these problems. If time allows, I also will show how this technique applies when one adds modal operations.
 
+## Lecture material
+
+* [Slides](https://www.cse.chalmers.se/~coquand/canorm1.pdf)
+
 ## Bibliography
 
 1. Per Martin-Löf. [A theory of types.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/martin-loef1971%20-%20A%20Theory%20of%20Types.pdf)
