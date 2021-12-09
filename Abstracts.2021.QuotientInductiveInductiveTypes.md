@@ -14,6 +14,17 @@ signatures.
 
 ## References
 
+- Gabe Dijkstra. [Quotient inductive-inductive
+  definitions.](http://eprints.nottingham.ac.uk/42317/) 2017.
+- Thorsten Altenkirch, Paolo Capriotti, Gabe Dijkstra, Nicolai Kraus
+  and Fredrik Nordvall Forsberg. [Quotient Inductive-Inductive
+  Types.](https://doi.org/10.1007/978-3-319-89366-2_16) 2018.
+- Ambrus Kaposi, András Kovács and Thorsten Altenkirch. [Constructing
+  quotient inductive-inductive
+  types.](https://doi.org/10.1145/3290315) 2019.
+- András Kovács and Ambrus Kaposi. [Large and Infinitary Quotient
+  Inductive-Inductive
+  Types.](https://doi.org/10.1145/3373718.3394770) 2021.
 - Ambrus Kaposi and Zongpu (Szumi) Xie. [Quotient inductive-inductive
   types in the setoid
   model](http://real.mtak.hu/130779/1/TYPES21%20-%20Quotient%20inductive-inductive%20types%20in%20the%20setoid%20model%20%28Kaposi%20and%20Xie%29.pdf). 2021.
