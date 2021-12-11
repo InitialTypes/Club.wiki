@@ -14,6 +14,14 @@ signatures.
 
 ## References
 
+- Michael Gordon Abbott, Thorsten Altenkirch, Neil Ghani. [Containers:
+  Constructing strictly positive
+  types.](https://doi.org/10.1016/j.tcs.2005.06.002) 2005.
+- Thorsten Altenkirch, Neil Ghani, Peter G. Hancock, Conor McBride,
+  Peter Morris. Indexed
+  containers. [2009](https://doi.org/10.1109/LICS.2009.33),
+  [2015](https://doi.org/10.1017/S095679681500009X).
+
 - Gabe Dijkstra. [Quotient inductive-inductive
   definitions.](http://eprints.nottingham.ac.uk/42317/) 2017.
 - Thorsten Altenkirch, Paolo Capriotti, Gabe Dijkstra, Nicolai Kraus
