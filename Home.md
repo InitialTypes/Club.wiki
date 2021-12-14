@@ -13,26 +13,37 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 # Schedule of the academic year 2021/22
 
+## LP3/4 (Jan&ndash;Jun 2021):
+
+| Date   | Leader | Topic                                                                 | Remark         |
+| ---    | ---    | ---                                                                   | ---            |
+| 20 Jan |        |                                                                       | Läsperiod 3    |
+| 17 Mar |        |                                                                       | Tentamensvecka |
+| 24 Mar |        |                                                                       | Läsperiod 4    |
+| 2 Jun  |        |                                                                       | Tentamensvecka |
+|        |        | <!-- above: upcoming (earliest first), below: past (latest first) --> |                |
+
 ## LP1/2 (Sep&ndash;Dec 2021):
 
-| Date            | Leader           | Topic                                                                                                                                                                                                  | Remark                                                                              |
-| ---             | ---              | ---                                                                                                                                                                                                    | ---                                                                                 |
-|                 |                  | <!-- above: upcoming (earliest first), below: past (latest first) -->                                                                                                                                  |                                                                                     |
-| 9 Dec           | Szumi Xie        | [Quotient inductive-inductive types](Abstracts.2021.QuotientInductiveInductiveTypes) | Analysen                                                                         |
-| 2 Dec           | Thierry          | [Canonicity and normalisation for dependent type theory](Abstracts.2021.Norm.DTT)                                                                                                                                                                                                       |                                                                                     |
-| 25 Nov          | Andreas          | [On Consistency, Models, and Normalization for IPL](Abstracts.2021.NbE.STLC)                                                                                                                                        |                                                                                     |
-| 18 Nov          | Carlos           | [Hackathon: Implementing Normalization-by-Evaluation](Abstracts.2021.NbE#Exercises)                                                                                                                    |                                                                                     |
-| 11 Nov          | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)                                                                                                                                           |                                                                                     |
-| 4 Nov           | Nachi            | [Reduction-based Normalization](Abstracts.2021.Reduction)                                                                                                                                              | Läsperiod 2                                                                         |
-| 28 Okt          |                  |                                                                                                                                                                                                        | Tentamensvecka                                                                      |
-| 21 Okt          | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                                                                                                                                                          | Uppskjuten                                                                          |
-| 7&ndash;14 Okt  |                  |                                                                                                                                                                                                        |                                                                                     |
-| 30 Sep          | Carlos and Nachi | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                                                                                                                                                  |                                                                                     |
-| 23 Sep          | Andreas          | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                                                                                                                                                    |                                                                                     |
-| 16 Sep          | Sandro           | [STLC–CCC (Part I)](Abstracts.2021.STLCCC#part-i)                                                                                                                                                      |                                                                                     |
-| 13&ndash;14 Sep |                  |                                                                                                                                                                                                        | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
-| 9 Sep           | Warrick          | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                                                                                                                                                 | MSc thesis                                                                          |
-| 2 Sep           |                  |                                                                                                                                                                                                        | Läsperiod 1                                                                         |
+| Date               | Leader           | Topic                                                                                | Remark                                                                              |
+| ---                | ---              | ---                                                                                  | ---                                                                                 |
+| 13 Jan             |                  |                                                                                      | Tentamensvecka                                                                      |
+| 16 Dec&ndash;6 Jan |                  |                                                                                      |                                                                                     |
+| 9 Dec              | Szumi Xie        | [Quotient inductive-inductive types](Abstracts.2021.QuotientInductiveInductiveTypes) | Analysen                                                                            |
+| 2 Dec              | Thierry          | [Canonicity and normalisation for dependent type theory](Abstracts.2021.Norm.DTT)    | Analysen                                                                            |
+| 25 Nov             | Andreas          | [On Consistency, Models, and Normalization for IPL](Abstracts.2021.NbE.STLC)         |                                                                                     |
+| 18 Nov             | Carlos           | [Hackathon: Implementing Normalization-by-Evaluation](Abstracts.2021.NbE#Exercises)  |                                                                                     |
+| 11 Nov             | Carlos           | [Normalization-by-Evaluation by Example](Abstracts.2021.NbE)                         |                                                                                     |
+| 4 Nov              | Nachi            | [Reduction-based Normalization](Abstracts.2021.Reduction)                            | Läsperiod 2                                                                         |
+| 28 Okt             |                  |                                                                                      | Tentamensvecka                                                                      |
+| 21 Okt             | <s>Carlos</s>    | <s>Normalization-by-Evaluation by Example</s>                                        | Uppskjuten                                                                          |
+| 7&ndash;14 Okt     |                  |                                                                                      |                                                                                     |
+| 30 Sep             | Carlos and Nachi | [STLC–CCC (Part III)](Abstracts.2021.STLCCC#part-iii)                                |                                                                                     |
+| 23 Sep             | Andreas          | [STLC–CCC (Part II)](Abstracts.2021.STLCCC#part-ii)                                  |                                                                                     |
+| 16 Sep             | Sandro           | [STLC–CCC (Part I)](Abstracts.2021.STLCCC#part-i)                                    |                                                                                     |
+| 13&ndash;14 Sep    |                  |                                                                                      | [Proof and Computation](https://www.mathematik.uni-muenchen.de/~schwicht/pcv21.php) |
+| 9 Sep              | Warrick          | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                               | MSc thesis                                                                          |
+| 2 Sep              |                  |                                                                                      | Läsperiod 1                                                                         |
 
 ### Planning
 
