@@ -15,13 +15,16 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP3/4 (Jan&ndash;Jun 2021):
 
-| Date   | Leader | Topic                                                                 | Remark         |
-| ---    | ---    | ---                                                                   | ---            |
-| 20 Jan |        |                                                                       | Läsperiod 3    |
-| 17 Mar |        |                                                                       | Tentamensvecka |
-| 24 Mar |        |                                                                       | Läsperiod 4    |
-| 2 Jun  |        |                                                                       | Tentamensvecka |
-|        |        | <!-- above: upcoming (earliest first), below: past (latest first) --> |                |
+| Date   | Leader         | Topic                                                                            | Remark         |
+| ---    | ---            | ---                                                                              | ---            |
+| 20 Jan |                |                                                                                  | Läsperiod 3    |
+| 27 Jan |                |                                                                                  |                |
+| 3 Feb  |                |                                                                                  |                |
+| 10 Feb | Matthew Daggit | Designing a <!-- Dependently-Typed --> Language for Machine-Learning Verfication | TBC (Warrick)  |
+| 17 Mar |                |                                                                                  | Tentamensvecka |
+| 24 Mar |                |                                                                                  | Läsperiod 4    |
+| 2 Jun  |                |                                                                                  | Tentamensvecka |
+|        |                | <!-- above: upcoming (earliest first), below: past (latest first) -->            |                |
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
@@ -61,7 +64,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date            | Leader         | Topic                                                                   | Remark        |
 | ---             | ---            | ---                                                                     | ---           |
-| Vinter–vår 2022 | Matthew Daggit | Designing a Dependently-Typed Language for Machine-Learning Verfication | TBD (Warrick) |
 | Vinter–vår 2022 | Peter Dybjer   | On the Meaning Explanations of Type Theory                              | TBD (Warrick) |
 
 #### Proposed talks
