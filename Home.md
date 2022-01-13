@@ -18,8 +18,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | Date   | Leader         | Topic                                                                            | Remark         |
 | ---    | ---            | ---                                                                              | ---            |
 | 20 Jan |                |                                                                                  | Läsperiod 3    |
-| 27 Jan | Peter Dybjer   | Martin-Löf's Meaning Explanations                                                |  TBC           |
-| 3 Feb  | Warrick        | Paper : Backprop as a functor by Fong & Spivak                                   |  TBC           |
+| 27 Jan | Peter          | Martin-Löf's Meaning Explanations                                                | TBC (Warrick)  |
+| 3 Feb  | Warrick        | [Backprop as Functor](https://arxiv.org/abs/1711.10455)                          | TBC (Warrick)  |
 | 10 Feb | Matthew Daggit | Designing a <!-- Dependently-Typed --> Language for Machine-Learning Verfication | TBC (Warrick)  |
 | 17 Mar |                |                                                                                  | Tentamensvecka |
 | 24 Mar |                |                                                                                  | Läsperiod 4    |
@@ -50,21 +50,20 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ### Planning
 
-| Month | Organizer       | Topic                               | Remark       |
-| ---   | ---             | ---                                 | ---          |
-| Sep   | Nachi           | Simply-typed September              |              |
-| Oct   | <!-- Carlos --> | <!-- Operational October -->        |              |
-| Nov   | Nachi           | Normalization November (aka N-cube) |              |
-| Dec   | <!-- Sandro --> | Dependent December                  |              |
-| Jan   | Sandro          | Judgemental January                 | TBC (Sandro) |
+| Month | Organizer       | Topic                               | Remark |
+| ---   | ---             | ---                                 | ---    |
+| Sep   | Nachi           | Simply-typed September              |        |
+| Oct   | <!-- Carlos --> | <!-- Operational October -->        |        |
+| Nov   | Nachi           | Normalization November (aka N-cube) |        |
+| Dec   | <!-- Sandro --> | Dependent December                  |        |
+| Jan   | <!-- Sandro --> | Judgemental January                 |        |
 
 <!--
 
 #### To be confirmed
 
-| Date            | Leader         | Topic                                                                   | Remark        |
-| ---             | ---            | ---                                                                     | ---           |
-| Vinter–vår 2022 | Peter Dybjer   | On the Meaning Explanations of Type Theory                              | TBD (Warrick) |
+| Date | Leader | Topic | Remark |
+| ---  | ---    | ---   | ---    |
 
 #### Proposed talks
 
