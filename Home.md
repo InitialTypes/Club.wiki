@@ -18,8 +18,8 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | Date   | Leader         | Topic                                                                            | Remark         |
 | ---    | ---            | ---                                                                              | ---            |
 | 20 Jan |                |                                                                                  | Läsperiod 3    |
-| 27 Jan |                |                                                                                  |                |
-| 3 Feb  |                |                                                                                  |                |
+| 27 Jan | Peter Dybjer   | Martin-Löf's Meaning Explanations                                                |  TBC           |
+| 3 Feb  | Warrick        | Paper : Backprop as a functor by Fong & Spivak                                   |  TBC           |
 | 10 Feb | Matthew Daggit | Designing a <!-- Dependently-Typed --> Language for Machine-Learning Verfication | TBC (Warrick)  |
 | 17 Mar |                |                                                                                  | Tentamensvecka |
 | 24 Mar |                |                                                                                  | Läsperiod 4    |
