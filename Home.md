@@ -13,7 +13,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 # Schedule of the academic year 2021/22
 
-## LP3/4 (Jan&ndash;Jun 2021):
+## LP3/4 (Jan&ndash;Jun 2022):
 
 | Date   | Leader         | Topic                                                                            | Remark         |
 | ---    | ---            | ---                                                                              | ---            |
