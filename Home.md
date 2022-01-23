@@ -17,7 +17,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date   | Leader         | Topic                                                                            | Remark         |
 | ---    | ---            | ---                                                                              | ---            |
-| 20 Jan |                |                                                                                  | Läsperiod 3    |
 | 27 Jan | Peter          | Martin-Löf's Meaning Explanations                                                | TBC (Warrick)  |
 | 3 Feb  | Warrick        | [Backprop as Functor](https://arxiv.org/abs/1711.10455)                          | TBC (Warrick)  |
 | 10 Feb | Matthew Daggit | Designing a <!-- Dependently-Typed --> Language for Machine-Learning Verfication | TBC (Warrick)  |
@@ -25,6 +24,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 24 Mar |                |                                                                                  | Läsperiod 4    |
 | 2 Jun  |                |                                                                                  | Tentamensvecka |
 |        |                | <!-- above: upcoming (earliest first), below: past (latest first) -->            |                |
+| 20 Jan |                |                                                                                  | Läsperiod 3    |
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
