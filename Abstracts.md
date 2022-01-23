@@ -78,6 +78,7 @@
 * Andreas Abel, [On Consistency, Models, and Normalization for IPL](Abstracts.2021.NbE.STLC)
 * Thierry Coquand, [Canonicity and normalisation for dependent type theory](Abstracts.2021.Norm.DTT)
 * Szumi Xie, [Quotient inductive-inductive types](Abstracts.2021.QuotientInductiveInductiveTypes)
+* Peter Dybjer, [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
 
 <!--
