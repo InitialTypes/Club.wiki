@@ -24,6 +24,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 24 Mar |                |                                                                                  | Läsperiod 4    |
 | 2 Jun  |                |                                                                                  | Tentamensvecka |
 |        |                | <!-- above: upcoming (earliest first), below: past (latest first) -->            |                |
+| 27 Jan |                |                                                                                  |                |
 | 20 Jan |                |                                                                                  | Läsperiod 3    |
 
 ## LP1/2 (Sep&ndash;Dec 2021):
