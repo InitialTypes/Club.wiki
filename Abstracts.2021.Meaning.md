@@ -1,10 +1,25 @@
-# Martin-Löf's Meaning Explanations
+# Martin-Löf's Meaning Explanations for Intuitionistic Type Theory
 
 *by Peter Dybjer*
 
 ## Abstract
 
-*TBA*
+At the LMPS conference in Hannover in 1979 Martin-Löf presented his
+seminal paper “Constructive Mathematics and Computer Programming”<a
+name="ref-1-up">[<a href="#ref-1">1</a>]</a>. In this paper there is
+not only a new version of intuitionistic type theory but also
+so-called “meaning explanations” for this theory. These represent an
+important contribution to the foundations of intuitionistic logic and
+constructive mathematics. They clarify the Brouwer–Heyting–Kolmogorov
+interpretation and also generalize it and not only explain the meaning
+of the logical constants but also provide a conception of what a
+constructive mathematical object is in general. The meaning
+explanations can be viewed both metamathematically, as a certain kind
+of model construction in the tradition of Kleene realizability, and
+philosophically, as a “premathematical” discussion of the direct,
+intuitive semantics of type theory. In this talk I will discuss both
+aspects, and also present some Agda code towards the formalization of
+the meaning explanations.
 
 ## Lecture material
 
@@ -16,7 +31,8 @@
 
 ## Bibliography
 
-1. Per Martin-Löf. [Constructive Mathematics and Computer
+1. <a name="ref-1"><a href="#ref-1-up">^</a></a> Per
+   Martin-Löf. [Constructive Mathematics and Computer
    Programming.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/Constructive-mathematics-and-computer-programming-1979.pdf)
    Logic, Methodology and Philosophy of Science VI (Hannover, 1979),
    pp. 153–175. Studies in Logic and the Foundations of Mathematics
