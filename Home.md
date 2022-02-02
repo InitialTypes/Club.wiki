@@ -17,7 +17,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date   | Leader         | Topic                                                                            | Remark         |
 | ---    | ---            | ---                                                                              | ---            |
-| 3 Feb  | Peter          | [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)                      | TBC (Warrick)  |
+| 3 Feb  | Peter          | [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)                      |                |
 | 10 Feb | Matthew Daggit | Designing a <!-- Dependently-Typed --> Language for Machine-Learning Verfication | TBC (Warrick)  |
 | 17 Feb | Warrick        | [Backprop as Functor](https://arxiv.org/abs/1711.10455)                          | TBC (Warrick)  |
 | 17 Mar |                |                                                                                  | Tentamensvecka |
@@ -49,17 +49,17 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 9 Sep              | Warrick          | [On the Grammar of Proof](Abstracts.2021.ProofGrammar)                               | MSc thesis                                                                          |
 | 2 Sep              |                  |                                                                                      | Läsperiod 1                                                                         |
 
+<!--
+
 ### Planning
 
 | Month | Organizer       | Topic                               | Remark |
 | ---   | ---             | ---                                 | ---    |
 | Sep   | Nachi           | Simply-typed September              |        |
-| Oct   | <!-- Carlos --> | <!-- Operational October -->        |        |
+| Oct   | <!-- Carlos ->  | <!-- Operational October ->         |        |
 | Nov   | Nachi           | Normalization November (aka N-cube) |        |
-| Dec   | <!-- Sandro --> | Dependent December                  |        |
-| Jan   | <!-- Sandro --> | Judgemental January                 |        |
-
-<!--
+| Dec   | <!-- Sandro ->  | Dependent December                  |        |
+| Jan   | <!-- Sandro ->  | <!-- Judgemental January ->         |        |
 
 #### To be confirmed
 
