@@ -23,7 +23,7 @@ the meaning explanations.
 
 ## Lecture material
 
-*TBA*
+* [Slides](https://github.com/InitialTypes/Club/blob/master/lectures/meaning-explanations/MeaningExplanations-220203.pdf)
 
 ## Related talks
 
