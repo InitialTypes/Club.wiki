@@ -33,7 +33,7 @@ the meaning explanations.
 
 1. <a name="ref-1"><a href="#ref-1-up">^</a></a> Per
    Martin-Löf. [Constructive Mathematics and Computer
-   Programming.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/Constructive-mathematics-and-computer-programming-1979.pdf)
+   Programming.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/MartinLöf1979.pdf)
    Logic, Methodology and Philosophy of Science VI (Hannover, 1979),
    pp. 153–175. Studies in Logic and the Foundations of Mathematics
    104, 1982.

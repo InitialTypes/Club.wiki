@@ -37,7 +37,7 @@ I will then go through the various proofs from Martin-Löf (between 1971 and 197
    pp. 81–109. Studies in Logic and the Foundations of Mathematics
    82, 1975.
 6. Per Martin-Löf. [Constructive mathematics and computer
-   programming.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/Constructive-mathematics-and-computer-programming-1979.pdf)
+   programming.](https://raw.githubusercontent.com/michaelt/martin-lof/master/pdfs/MartinLöf1979.pdf)
    Logic, Methodology and Philosophy of Science VI (Hannover, 1979),
    pp. 153–175. Studies in Logic and the Foundations of Mathematics
    104, 1982.
