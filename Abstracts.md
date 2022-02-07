@@ -79,6 +79,7 @@
 * Thierry Coquand, [Canonicity and normalisation for dependent type theory](Abstracts.2021.Norm.DTT)
 * Szumi Xie, [Quotient inductive-inductive types](Abstracts.2021.QuotientInductiveInductiveTypes)
 * Peter Dybjer, [Martin-Löf's Meaning Explanations for Intuitionistic Type Theory](Abstracts.2021.Meaning)
+* Matthew Daggit, [Designing a Dependently-Typed Language for Machine-Learning Verification](Abstracts.2021.ML.Verification)
 <!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
 
 <!--
