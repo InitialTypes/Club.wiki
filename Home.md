@@ -17,12 +17,12 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date   | Leader         | Topic                                                                 | Remark         |
 | ---    | ---            | ---                                                                   | ---            |
-| 10 Feb | Matthew Daggit | [Interfacing NN verifiers with ITPs](Abstracts.2021.ML.Verification)  |                |
 | 17 Feb | Warrick        | [Backprop as Functor](https://arxiv.org/abs/1711.10455)               | TBC (Warrick)  |
 | 17 Mar |                |                                                                       | Tentamensvecka |
 | 24 Mar |                |                                                                       | Läsperiod 4    |
 | 2 Jun  |                |                                                                       | Tentamensvecka |
 |        |                | <!-- above: upcoming (earliest first), below: past (latest first) --> |                |
+| 10 Feb | Matthew Daggit | [Interfacing NN verifiers with ITPs](Abstracts.2021.ML.Verification)  |                |
 | 3 Feb  | Peter          | [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)           |                |
 | 27 Jan |                |                                                                       |                |
 | 20 Jan |                |                                                                       | Läsperiod 3    |
