@@ -17,7 +17,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date   | Leader         | Topic                                                                 | Remark         |
 | ---    | ---            | ---                                                                   | ---            |
-| 17 Feb | Warrick        | [Backprop as Functor](https://arxiv.org/abs/1711.10455)               | TBC (Warrick)  |
+| 17 Feb | <s>Warrick</s> | <s>[Backprop as Functor](https://arxiv.org/abs/1711.10455)</s>        | Inställd       |
 | 24 Feb |                |                                                                       |                |
 | 3 Mar  |                |                                                                       |                |
 | 10 Mar |                |                                                                       |                |
