@@ -9,7 +9,7 @@ Verification of neural networks is currently a hot topic in automated theorem pr
 In this talk I will present [Vehicle](https://github.com/vehicle-lang/vehicle), a dependently typed domain-specific language for formalising properties of black-box neural network components. The Vehicle compiler translates specifications down to problems for the neural network verifier [Marabou](https://github.com/NeuralNetworkVerification/Marabou), before automatically generating a file containing an Agda version of the spec. Proofs about the larger system may then be built on top of this Agda interface. I will demonstrate the methodology by proving that a simple neural-network enhanced car controller will always stay on the road.
 
 ## Video Recording
-Was lost, but a similar one was given a few weeks later at the Herriot-Watt University LAIV Seminar, visible [here](https://www.youtube.com/watch?v=1tBpTxcG6Eo).
+Zoom recording was lost, but a similar talk was given a few weeks later at the Herriot-Watt University LAIV Seminar, visible [here](https://www.youtube.com/watch?v=1tBpTxcG6Eo).
 
 ## Bibliography
 
