@@ -15,21 +15,23 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 ## LP3/4 (Jan&ndash;Jun 2022):
 
-| Date                | Leader         | Topic                                                                 | Remark                                                      |
-| ---                 | ---            | ---                                                                   | ---                                                         |
-| 24 Mar              |                |                                                                       | Läsperiod 4                                                 |
-| 31 Mar              |                |                                                                       |                                                             |
-| 7 Apr               |                |                                                                       |                                                             |
-| 14 Apr              |                |                                                                       | [MGS22](https://www.cs.nott.ac.uk/~psznk/events/mgs22.html) |
-| 2 Jun               |                |                                                                       | Tentamensvecka                                              |
-|                     |                | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                             |
-| 17 Mar              |                |                                                                       | Tentamensvecka                                              |
-| 24 Feb&ndash;10 Mar |                |                                                                       |                                                             |
-| 17 Feb              | <s>Warrick</s> | <s>[Backprop as Functor](https://arxiv.org/abs/1711.10455)</s>        | Inställd                                                    |
-| 10 Feb              | Matthew Daggit | [Interfacing NN verifiers with ITPs](Abstracts.2021.ML.Verification)  |                                                             |
-| 3 Feb               | Peter          | [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)           |                                                             |
-| 27 Jan              |                |                                                                       |                                                             |
-| 20 Jan              |                |                                                                       | Läsperiod 3                                                 |
+| Date                | Leader         | Topic                                                                 | Remark                                                                                                      |
+| ---                 | ---            | ---                                                                   | ---                                                                                                         |
+| 5 Maj&ndash;12 Maj  |                |                                                                       | [AIMXXXV](https://wiki.portal.chalmers.se/agda/Main/AIMXXXV)                                                |
+| 2 Jun               |                |                                                                       | Tentamensvecka                                                                                              |
+| Jul&ndash;Aug       |                |                                                                       | [HoTTEST Summer School 2022](https://uwo.ca/math/faculty/kapulkin/seminars/hottest_summer_school_2022.html) |
+|                     |                | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                                             |
+| 21 Apr&ndash;28 Apr |                |                                                                       |                                                                                                             |
+| 14 Apr              |                |                                                                       | [MGS22](https://www.cs.nott.ac.uk/~psznk/events/mgs22.html)                                                 |
+| 31 Mar&ndash;7 Apr  |                |                                                                       |                                                                                                             |
+| 24 Mar              |                |                                                                       | Läsperiod 4                                                                                                 |
+| 17 Mar              |                |                                                                       | Tentamensvecka                                                                                              |
+| 24 Feb&ndash;10 Mar |                |                                                                       |                                                                                                             |
+| 17 Feb              | <s>Warrick</s> | <s>[Backprop as Functor](https://arxiv.org/abs/1711.10455)</s>        | Inställd                                                                                                    |
+| 10 Feb              | Matthew Daggit | [Interfacing NN verifiers with ITPs](Abstracts.2021.ML.Verification)  |                                                                                                             |
+| 3 Feb               | Peter          | [Martin-Löf's Meaning Explanations](Abstracts.2021.Meaning)           |                                                                                                             |
+| 27 Jan              |                |                                                                       |                                                                                                             |
+| 20 Jan              |                |                                                                       | Läsperiod 3                                                                                                 |
 
 ## LP1/2 (Sep&ndash;Dec 2021):
 
