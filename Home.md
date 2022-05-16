@@ -17,7 +17,6 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 | Date                | Leader         | Topic                                                                 | Remark                                                                                                      |
 | ---                 | ---            | ---                                                                   | ---                                                                                                         |
-| 5 Maj&ndash;12 Maj  |                |                                                                       | [AIMXXXV](https://wiki.portal.chalmers.se/agda/Main/AIMXXXV)                                                |
 | 2 Jun               |                |                                                                       | Tentamensvecka                                                                                              |
 | 9 Jun&ndash;30 Jun  |                |                                                                       |                                                                                                             |
 | 7 Jul&ndash;18 Aug  |                |                                                                       | [HoTTEST Summer School 2022](https://uwo.ca/math/faculty/kapulkin/seminars/hottest_summer_school_2022.html) |
@@ -25,6 +24,7 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 | 1 Sep&ndash;22 Sep  |                |                                                                       |                                                                                                             |
 | 29 Sep              |                |                                                                       | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc22.php)                           |
 |                     |                | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                                             |
+| 5 Maj&ndash;12 Maj  |                |                                                                       | [AIMXXXV](https://wiki.portal.chalmers.se/agda/Main/AIMXXXV)                                                |
 | 21 Apr&ndash;28 Apr |                |                                                                       |                                                                                                             |
 | 14 Apr              |                |                                                                       | [MGS22](https://www.cs.nott.ac.uk/~psznk/events/mgs22.html)                                                 |
 | 31 Mar&ndash;7 Apr  |                |                                                                       |                                                                                                             |
