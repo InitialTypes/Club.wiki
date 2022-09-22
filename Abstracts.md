@@ -69,7 +69,7 @@
 * Andreas Abel, [Parametricity](Abstracts.2020.Parametricity)
 * Warrick Macmillan, [Modeling Programming Languages in Grammatical Framework](Abstracts.2020.PLGrammars)
 
-## [Academic year 2021/22](Home#schedule-of-the-academic-year-202122)
+## [Academic year 2021/22](Schedule.2021)
 
 * Warrick Macmillan, [On the Grammar of Proof](Abstracts.2021.ProofGrammar)
 * Sandro Stucki and Andreas Abel, [Simply-Typed &lambda;-Calculus and Cartesian Closed Categories](Abstracts.2021.STLCCC)
@@ -80,7 +80,10 @@
 * Szumi Xie, [Quotient inductive-inductive types](Abstracts.2021.QuotientInductiveInductiveTypes)
 * Peter Dybjer, [Martin-Löf's Meaning Explanations for Intuitionistic Type Theory](Abstracts.2021.Meaning)
 * Matthew Daggit, [Interfacing neural network verifiers with interactive theorem provers](Abstracts.2021.ML.Verification)
-<!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2021.Proof) -->
+
+## [Academic year 2022/23](Home#schedule-of-the-academic-year-202223)
+
+<!-- * Graham Leigh, [The Unreasonable Effectiveness of Proof](Abstracts.2022.Proof) -->
 
 <!--
 ## Academic year 202X/2(X+1)
