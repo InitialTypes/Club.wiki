@@ -16,13 +16,14 @@ Mailing list: <initial-types@lists.chalmers.se> ([subscribe](https://lists.chalm
 
 <!-- ## LP1/2 (Sep&ndash;Dec 2022): -->
 
-| Date               | Leader | Topic                                                                 | Remark                                                                            |
-| ---                | ---    | ---                                                                   | ---                                                                               |
-| 29 Sep             |        |                                                                       | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc22.php) |
-| 6 Oct&ndash;3 Nov  |        |                                                                       |                                                                                   |
-| 10 Nov             |        |                                                                       | [AIMXXXI](https://wiki.portal.chalmers.se/agda/Main/AIMXXXI)                      |
-|                    |        | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                   |
-| 1 Sep&ndash;22 Sep |        |                                                                       |                                                                                   |
+| Date               | Leader | Topic                                                                 | Remark                                                                              |
+| ---                | ---    | ---                                                                   | ---                                                                                 |
+| 6 Oct&ndash;13 Oct |        |                                                                       | [Types, Thorsten and Theories](https://www.cs.nott.ac.uk/~psznk/events/thorsten60/) |
+| 20 Oct&ndash;3 Nov |        |                                                                       |                                                                                     |
+| 10 Nov             |        |                                                                       | [AIMXXXI](https://wiki.portal.chalmers.se/agda/Main/AIMXXXI)                        |
+|                    |        | <!-- above: upcoming (earliest first), below: past (latest first) --> |                                                                                     |
+| 29 Sep             |        |                                                                       | [Proof and Computation](http://www.mathematik.uni-muenchen.de/~schwicht/pc22.php)   |
+| 1 Sep&ndash;22 Sep |        |                                                                       |                                                                                     |
 
 <!--
 
